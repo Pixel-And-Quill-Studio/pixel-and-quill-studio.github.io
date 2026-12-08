@@ -39,6 +39,7 @@
   "game_line": "— a line from the game",
   "key_facts": "Key facts",
   "fact_genre": "Genre",
+  "fact_content": "Content",
   "fact_platform": "Platform",
   "fact_orientation": "Screen",
   "fact_languages": "Languages",
@@ -114,7 +115,7 @@
     "loss": "A game-over screen in Sentence",
     "woman": "A female inmate in Sentence",
     "win": "A release screen in Sentence",
-    "leaderboard": "The Sentence leaderboard"
+    "leaderboard": "The world leaderboard of a prison in Sentence"
   },
   "qr_caption": "Scan to install on your phone",
   "qr_alt": "QR code for Sentence on Google Play",

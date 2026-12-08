@@ -39,6 +39,7 @@
   "game_line": "— 게임 속 한 줄",
   "key_facts": "주요 정보",
   "fact_genre": "장르",
+  "fact_content": "콘텐츠",
   "fact_platform": "플랫폼",
   "fact_orientation": "화면",
   "fact_languages": "언어",
@@ -115,7 +116,7 @@
     "loss": "Sentence 게임 오버 화면",
     "woman": "Sentence의 여성 수감자",
     "win": "Sentence 출소 화면",
-    "leaderboard": "Sentence 리더보드"
+    "leaderboard": "Sentence의 교도소별 세계 순위"
   },
   "qr_caption": "스캔해서 휴대폰에 설치하세요",
   "qr_alt": "Google Play의 Sentence QR 코드",

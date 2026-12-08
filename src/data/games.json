@@ -21,15 +21,15 @@
         "pl": "Przetrwaj za kratami"
       },
       "pitch": {
-        "en": "Swipe card game: pick your prison, your inmate, and survive as many days as you can.",
-        "fr": "Jeu de cartes à glisser : choisis ta prison, ton détenu, et tiens le plus de jours possible.",
-        "es": "Juego de cartas para deslizar: elige tu prisión y tu recluso, y aguanta tantos días como puedas.",
-        "pt-BR": "Jogo de cartas de deslizar: escolha sua prisão e seu detento, e sobreviva o máximo de dias que conseguir.",
-        "de": "Wisch-Kartenspiel: Wähle dein Gefängnis und deinen Häftling und überlebe so viele Tage wie möglich.",
-        "it": "Gioco di carte da scorrere: scegli il carcere e il detenuto, e sopravvivi più giorni che puoi.",
-        "ja": "スワイプ式カードゲーム：刑務所と受刑者を選び、できるだけ長く生き延びよう。",
-        "ko": "스와이프 카드 게임: 교도소와 수감자를 고르고, 최대한 오래 버텨라.",
-        "pl": "Karcianka z przesuwaniem: wybierz więzienie i postać, a potem przetrwaj jak najwięcej dni."
+        "en": "Swipe, choose, survive: your prison sentence, one card at a time.",
+        "fr": "Glisse, choisis, survis : ta peine en prison, une carte à la fois.",
+        "es": "Desliza, elige, sobrevive: tu condena en prisión, una carta a la vez.",
+        "pt-BR": "Deslize, escolha, sobreviva: sua pena na prisão, uma carta por vez.",
+        "de": "Wischen, wählen, überleben: deine Haftstrafe, Karte für Karte.",
+        "it": "Scorri, scegli, sopravvivi: la tua pena in carcere, una carta alla volta.",
+        "ja": "スワイプで選び、刑期を生き抜け。1日1枚のカードが運命を変える。",
+        "ko": "스와이프로 선택하고 형기를 버텨라. 하루 한 장의 카드가 운명을 바꾼다.",
+        "pl": "Przesuwaj, wybieraj, przetrwaj: wyrok w więzieniu, karta po karcie."
       },
       "description": {
         "en": [
@@ -80,11 +80,11 @@
       },
       "tagline": {
         "en": "You’ve just been locked up. Survive as many days as you can.",
-        "fr": "Tu viens d’être incarcéré. Survis le plus de jours possible.",
+        "fr": "La porte vient de se refermer sur toi. Survis le plus de jours possible.",
         "es": "Acabas de entrar en prisión. Sobrevive tantos días como puedas.",
-        "pt-BR": "Você acaba de ser preso. Sobreviva o máximo de dias que puder.",
+        "pt-BR": "A porta acaba de se fechar atrás de você. Sobreviva o máximo de dias que puder.",
         "de": "Du bist gerade eingesperrt worden. Überlebe so viele Tage wie möglich.",
-        "it": "Sei appena finito dentro. Sopravvivi più giorni che puoi.",
+        "it": "La porta si è appena chiusa alle tue spalle. Sopravvivi più giorni che puoi.",
         "ja": "投獄されたばかりのあなた。できるだけ長く生き延びよう。",
         "ko": "방금 수감되었다. 최대한 오래 버텨라.",
         "pl": "Właśnie trafiasz za kraty. Przetrwaj jak najwięcej dni."
@@ -94,63 +94,63 @@
           "One day, one card, two choices: swipe left or right",
           "Valmont Prison is free; 5 more prisons can be unlocked, each with its exclusive inmate",
           "Play as a man or a woman, in single-sex prisons",
-          "Google Play Games achievements and one leaderboard per prison",
+          "Google Play Games achievements and a world leaderboard for every prison",
           "In English, French, Spanish, Brazilian Portuguese, German, Italian, Japanese, Korean and Polish, for ages 13 and up"
         ],
         "fr": [
           "Un jour, une carte, deux choix : glisse à gauche ou à droite",
           "La maison d’arrêt de Valmont est gratuite ; 5 autres prisons se débloquent, chacune avec son détenu exclusif",
           "Joue en homme ou en femme, dans des prisons non mixtes",
-          "Succès Google Play Jeux et un classement par prison",
+          "Succès Google Play Jeux et un classement mondial pour chaque prison",
           "En anglais, français, espagnol, portugais du Brésil, allemand, italien, japonais, coréen et polonais, à partir de 13 ans"
         ],
         "es": [
           "Un día, una carta, dos opciones: desliza a la izquierda o a la derecha",
           "La prisión de Valmont es gratis; se pueden desbloquear 5 prisiones más, cada una con su recluso exclusivo",
           "Juega como hombre o como mujer, en prisiones no mixtas",
-          "Logros de Google Play Juegos y una clasificación por prisión",
+          "Logros de Google Play Juegos y una clasificación mundial para cada prisión",
           "En inglés, francés, español, portugués de Brasil, alemán, italiano, japonés, coreano y polaco, a partir de 13 años"
         ],
         "pt-BR": [
           "Um dia, uma carta, duas escolhas: deslize para a esquerda ou para a direita",
           "A prisão de Valmont é grátis; mais 5 prisões podem ser desbloqueadas, cada uma com seu detento exclusivo",
           "Jogue como homem ou como mulher, em prisões não mistas",
-          "Conquistas do Google Play Games e um placar por prisão",
+          "Conquistas do Google Play Games e uma classificação mundial para cada prisão",
           "Em inglês, francês, espanhol, português do Brasil, alemão, italiano, japonês, coreano e polonês, a partir de 13 anos"
         ],
         "de": [
           "Ein Tag, eine Karte, zwei Entscheidungen: nach links oder rechts wischen",
           "Gefängnis Valmont ist kostenlos; 5 weitere Gefängnisse lassen sich freischalten, jedes mit seinem exklusiven Häftling",
           "Spiele als Mann oder als Frau, in nach Geschlechtern getrennten Gefängnissen",
-          "Erfolge in Google Play Spiele und eine Bestenliste pro Gefängnis",
+          "Erfolge in Google Play Spiele und eine Weltrangliste für jedes Gefängnis",
           "Auf Englisch, Französisch, Spanisch, brasilianischem Portugiesisch, Deutsch, Italienisch, Japanisch, Koreanisch und Polnisch, ab 13 Jahren"
         ],
         "it": [
           "Un giorno, una carta, due scelte: scorri a sinistra o a destra",
           "Il carcere di Valmont è gratuito; si possono sbloccare altre 5 carceri, ognuna con il suo detenuto esclusivo",
           "Gioca come uomo o come donna, in carceri non miste",
-          "Obiettivi di Google Play Giochi e una classifica per ogni carcere",
+          "Obiettivi di Google Play Giochi e una classifica mondiale per ogni carcere",
           "In inglese, francese, spagnolo, portoghese brasiliano, tedesco, italiano, giapponese, coreano e polacco, dai 13 anni in su"
         ],
         "ja": [
           "1日1枚のカード、2つの選択肢：左か右にスワイプ",
           "ヴァルモン刑務所は無料。さらに5つの刑務所を解放でき、それぞれに専用の受刑者がいる",
           "男性でも女性でもプレイ可能、刑務所は男女別",
-          "Google Play Games の実績と、刑務所ごとのランキング",
+          "Google Play Games の実績と、刑務所ごとの世界ランキング",
           "日本語、韓国語、英語、フランス語、スペイン語、ブラジルポルトガル語、ドイツ語、イタリア語、ポーランド語に対応、13歳以上向け"
         ],
         "ko": [
           "하루에 카드 한 장, 선택지 두 개: 왼쪽이나 오른쪽으로 스와이프",
           "발몽 교도소는 무료, 5곳의 교도소를 추가로 잠금 해제할 수 있으며 각각 전용 수감자가 있음",
           "남성 또는 여성으로 플레이, 교도소는 성별로 분리",
-          "Google Play 게임즈 업적과 교도소별 리더보드",
+          "Google Play 게임즈 업적과 교도소별 세계 순위",
           "한국어, 일본어, 영어, 프랑스어, 스페인어, 브라질 포르투갈어, 독일어, 이탈리아어, 폴란드어 지원, 13세 이상"
         ],
         "pl": [
           "Jeden dzień, jedna karta, dwa wybory: przesuń w lewo albo w prawo",
           "Areszt Valmont jest darmowy; 5 kolejnych więzień do odblokowania, każde z ekskluzywnym więźniem",
           "Graj jako mężczyzna lub kobieta, w więzieniach męskich i kobiecych",
-          "Osiągnięcia Google Play Games i osobny ranking dla każdego więzienia",
+          "Osiągnięcia Google Play Games i światowy ranking każdego więzienia",
           "Po angielsku, francusku, hiszpańsku, portugalsku (Brazylia), niemiecku, włosku, japońsku, koreańsku i polsku, od 13 lat"
         ]
       },
@@ -167,6 +167,20 @@
             "ja": "Reigns風スワイプカード、刑務所サバイバル",
             "ko": "Reigns 스타일 스와이프 카드, 교도소 서바이벌",
             "pl": "Karty z przesuwaniem w stylu Reigns, przetrwanie w więzieniu"
+          }
+        },
+        {
+          "key": "content",
+          "value": {
+            "en": "Over 3,000 cards, 6 prisons, 11 inmates",
+            "fr": "Plus de 3 000 cartes, 6 prisons, 11 détenus",
+            "es": "Más de 3 000 cartas, 6 prisiones, 11 personajes",
+            "pt-BR": "Mais de 3.000 cartas, 6 prisões, 11 personagens",
+            "de": "Über 3.000 Karten, 6 Gefängnisse, 11 Figuren",
+            "it": "Oltre 3.000 carte, 6 carceri, 11 personaggi",
+            "ja": "3,000枚を超えるカード、6つの刑務所、11人の受刑者",
+            "ko": "3,000장이 넘는 카드, 교도소 6곳, 수감자 11명",
+            "pl": "Ponad 3000 kart, 6 więzień, 11 postaci"
           }
         },
         {
@@ -242,15 +256,15 @@
         {
           "key": "leaderboards",
           "value": {
-            "en": "Google Play Games, one per prison",
-            "fr": "Google Play Jeux, un par prison",
-            "es": "Google Play Juegos, una por prisión",
-            "pt-BR": "Google Play Games, um por prisão",
-            "de": "Google Play Spiele, eine pro Gefängnis",
-            "it": "Google Play Giochi, una per carcere",
-            "ja": "Google Play Games、刑務所ごとに1つ",
-            "ko": "Google Play 게임즈, 교도소마다 하나",
-            "pl": "Google Play Games, osobny dla każdego więzienia"
+            "en": "Google Play Games, a world leaderboard per prison",
+            "fr": "Google Play Jeux, un classement mondial par prison",
+            "es": "Google Play Juegos, una clasificación mundial por prisión",
+            "pt-BR": "Google Play Games, uma classificação mundial por prisão",
+            "de": "Google Play Spiele, eine Weltrangliste pro Gefängnis",
+            "it": "Google Play Giochi, una classifica mondiale per carcere",
+            "ja": "Google Play Games、刑務所ごとの世界ランキング",
+            "ko": "Google Play 게임즈, 교도소별 세계 순위",
+            "pl": "Google Play Games, światowy ranking dla każdego więzienia"
           }
         },
         {
@@ -496,11 +510,11 @@
       },
       "hero_tagline": {
         "en": "You’ve just been locked up.\nSurvive as long as you can.",
-        "fr": "Tu viens d’être incarcéré.\nTiens le plus longtemps possible.",
+        "fr": "La porte vient de se refermer sur toi.\nTiens le plus longtemps possible.",
         "es": "Acabas de entrar en prisión.\nAguanta todo lo que puedas.",
-        "pt-BR": "Você acaba de ser preso.\nAguente o máximo que puder.",
+        "pt-BR": "A porta acaba de se fechar atrás de você.\nAguente o máximo que puder.",
         "de": "Du wurdest gerade eingesperrt.\nHalte so lange durch, wie du kannst.",
-        "it": "Sei appena finito dentro.\nSopravvivi il più a lungo possibile.",
+        "it": "La porta si è appena chiusa alle tue spalle.\nSopravvivi il più a lungo possibile.",
         "ja": "投獄されたばかりのあなた。\nできるだけ長く生き延びよう。",
         "ko": "방금 수감되었다.\n최대한 오래 버텨라.",
         "pl": "Właśnie trafiasz za kraty.\nPrzetrwaj jak najdłużej."
@@ -590,15 +604,15 @@
         {
           "src": "assets/games/sentence/shots/{lang2}/leaderboard.webp",
           "caption": {
-            "en": "One leaderboard per prison",
-            "fr": "Un classement par prison",
-            "es": "Una clasificación por prisión",
-            "pt-BR": "Um placar por prisão",
-            "de": "Eine Bestenliste pro Gefängnis",
-            "it": "Una classifica per ogni carcere",
-            "ja": "刑務所ごとのランキング",
-            "ko": "교도소별 리더보드",
-            "pl": "Osobny ranking dla każdego więzienia"
+            "en": "A world leaderboard for every prison",
+            "fr": "Le classement mondial de chaque prison",
+            "es": "La clasificación mundial de cada prisión",
+            "pt-BR": "A classificação mundial de cada prisão",
+            "de": "Die Weltrangliste jedes Gefängnisses",
+            "it": "La classifica mondiale di ogni carcere",
+            "ja": "刑務所ごとの世界ランキング",
+            "ko": "교도소별 세계 순위",
+            "pl": "Światowy ranking każdego więzienia"
           }
         }
       ],
@@ -682,15 +696,15 @@
           "name": "Vauclair",
           "free": false,
           "text": {
-            "en": "A 17th-century fortress living its last months before it closes.",
-            "fr": "Une forteresse du XVIIe siècle qui vit ses derniers mois avant sa fermeture.",
-            "es": "Una fortaleza del siglo XVII en sus últimos meses antes de cerrar.",
-            "pt-BR": "Uma fortaleza do século XVII vivendo seus últimos meses antes de fechar.",
-            "de": "Eine Festung aus dem 17. Jahrhundert in ihren letzten Monaten vor der Schließung.",
-            "it": "Una fortezza del XVII secolo che vive i suoi ultimi mesi prima della chiusura.",
-            "ja": "閉鎖前の最後の数か月を迎えた17世紀の要塞。",
-            "ko": "폐쇄를 앞두고 마지막 몇 달을 보내는 17세기 요새.",
-            "pl": "Twierdza z XVII wieku przeżywa ostatnie miesiące przed zamknięciem."
+            "en": "A 17th-century fortress, slowly emptying out.",
+            "fr": "Une forteresse du XVIIe siècle qui se vide peu à peu.",
+            "es": "Una fortaleza del siglo XVII que se va vaciando poco a poco.",
+            "pt-BR": "Uma fortaleza do século XVII que vai se esvaziando aos poucos.",
+            "de": "Eine Festung aus dem 17. Jahrhundert, die sich nach und nach leert.",
+            "it": "Una fortezza del XVII secolo che si svuota poco a poco.",
+            "ja": "少しずつ空になっていく17世紀の要塞。",
+            "ko": "조금씩 비어 가는 17세기 요새.",
+            "pl": "Twierdza z XVII wieku, która powoli pustoszeje."
           }
         }
       ],

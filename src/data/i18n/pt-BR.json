@@ -39,6 +39,7 @@
   "game_line": "— uma fala do jogo",
   "key_facts": "Ficha do jogo",
   "fact_genre": "Gênero",
+  "fact_content": "Conteúdo",
   "fact_platform": "Plataforma",
   "fact_orientation": "Tela",
   "fact_languages": "Idiomas",
@@ -115,7 +116,7 @@
     "loss": "Uma tela de fim de jogo em Sentence",
     "woman": "Uma detenta em Sentence",
     "win": "Uma tela de libertação em Sentence",
-    "leaderboard": "O ranking de Sentence"
+    "leaderboard": "A classificação mundial de uma prisão em Sentence"
   },
   "qr_caption": "Escaneie para instalar no seu celular",
   "qr_alt": "Código QR do Sentence no Google Play",

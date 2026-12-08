@@ -39,6 +39,7 @@
   "game_line": "— ゲームの一節",
   "key_facts": "基本情報",
   "fact_genre": "ジャンル",
+  "fact_content": "収録内容",
   "fact_platform": "プラットフォーム",
   "fact_orientation": "画面",
   "fact_languages": "言語",
@@ -115,7 +116,7 @@
     "loss": "Sentence のゲームオーバー画面",
     "woman": "Sentence の女性受刑者",
     "win": "Sentence の釈放画面",
-    "leaderboard": "Sentence のランキング"
+    "leaderboard": "Sentence の刑務所ごとの世界ランキング"
   },
   "qr_caption": "スキャンしてスマホにインストール",
   "qr_alt": "Google Play の Sentence へのQRコード",

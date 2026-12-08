@@ -39,6 +39,7 @@
   "game_line": "— cytat z gry",
   "key_facts": "Najważniejsze informacje",
   "fact_genre": "Gatunek",
+  "fact_content": "Zawartość",
   "fact_platform": "Platforma",
   "fact_orientation": "Ekran",
   "fact_languages": "Języki",
@@ -114,7 +115,7 @@
     "loss": "Ekran przegranej w Sentence",
     "woman": "Więźniarka w Sentence",
     "win": "Ekran wyjścia na wolność w Sentence",
-    "leaderboard": "Ranking w Sentence"
+    "leaderboard": "Światowy ranking więzienia w Sentence"
   },
   "legal_binding_note": "Tłumaczenie ma charakter wyłącznie informacyjny. Moc prawną ma jedynie francuska wersja tego dokumentu:",
   "qr_caption": "Zeskanuj, aby zainstalować na telefonie",
