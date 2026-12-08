@@ -4,7 +4,7 @@
 **SIREN:** 131 995 391 — **SIRET:** 131 995 391 00011 — **Codice APE:** 6201Z (programmazione informatica)  
 **Indirizzo:** 138 avenue Victor Hugo, 75016 Parigi, Francia  
 **Contatto:** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**Ultimo aggiornamento:** 17 novembre 2026
+**Ultimo aggiornamento:** 8 dicembre 2026
 
 ## 1. Editore e ambito di applicazione
 Pixel & Quill Studio («l'editore») è il nome commerciale di Styvens Wentz, imprenditore individuale (EI). La presente informativa si applica a questo sito e a **tutti i giochi pubblicati da Pixel & Quill Studio**, presenti e futuri. Styvens Wentz EI è il titolare del trattamento descritto di seguito, salvo quando un fornitore di piattaforma (ad esempio Google per Google Play Giochi, Google Play Billing e AdMob) agisce come titolare autonomo per i propri servizi.
@@ -59,6 +59,32 @@ Puoi **modificare o revocare il consenso in qualsiasi momento** dalle impostazio
 ### 4.5 Email inviate all'editore
 Se scrivi a Pixel & Quill Studio, il tuo indirizzo email e il tuo messaggio sono usati solo per risponderti.
 
+### 4.6 Misurazione dell’audience nei giochi (Google Analytics per Firebase)
+Alcuni giochi, tra cui **Sentence**, utilizzano **Google Analytics per Firebase**, fornito da **Google Ireland Limited**, per capire come viene usato il gioco e migliorarlo.
+
+**Quando avviene la misurazione.** Inizia solo dopo il passaggio di consenso pubblicitario (UMP) all’avvio del gioco, e soltanto se la fascia d’età dichiarata è di **15 anni o più**. Non viene effettuata alcuna misurazione per i giocatori sotto i 15 anni né quando l’età non è nota. Nello Spazio economico europeo, nel Regno Unito e in Svizzera è inoltre necessario che tu abbia accettato, nel modulo UMP, l’archiviazione o l’accesso a informazioni sul dispositivo e la misurazione delle prestazioni dei contenuti: senza questo consenso non viene inviato nulla. Al di fuori di queste regioni non viene mostrato alcun modulo. Le condizioni vengono ricontrollate a ogni ritorno nel gioco.
+
+**Cosa viene inviato.** Pochi eventi: l’apertura del gioco (con l’indicazione se proviene dal promemoria giornaliero), l’inizio e la fine di una partita (personaggio giocato, prigione, numero di giorni resistiti, tipo di finale, se il personaggio è stato rilasciato o meno). A questi si aggiungono i dati che Google Analytics per Firebase raccoglie automaticamente: un identificatore di istanza dell’app (proprio dell’installazione, non collegato a un account), le sessioni e il tempo di utilizzo, il modello del dispositivo, la versione del sistema e dell’app, la lingua e una posizione approssimativa dedotta dall’indirizzo IP (mascherato).
+
+**Cosa non viene inviato.** Il nome da detenuto che inserisci, il tuo account Google o Play Giochi, la tua fascia d’età, qualsiasi identificatore utente e l’ID pubblicitario (la sua raccolta da parte di Google Analytics è disattivata). I segnali di consenso di Google relativi all’uso dei dati a fini pubblicitari e alla personalizzazione degli annunci sono sempre negati.
+
+**Finalità e conservazione.** Produrre statistiche complessive sull’uso del gioco e sui ricavi pubblicitari. Questi dati non vengono venduti. Google li conserva per il periodo limitato impostato nell’account Google Analytics dell’editore.
+
+**Base giuridica e scelte.** Dove si applica il modulo UMP, la misurazione si basa sul tuo consenso (art. 6, par. 1, lett. a, del GDPR e norme ePrivacy). Puoi modificare o revocare questa scelta in qualsiasi momento nel gioco: *Impostazioni → Privacy e annunci → Gestisci le preferenze sugli annunci*. Maggiori informazioni: [Informativa sulla privacy di Google](https://policies.google.com/privacy) e [Privacy e sicurezza in Firebase](https://firebase.google.com/support/privacy).
+
+### 4.7 Segnalazioni degli arresti anomali nei giochi (Firebase Crashlytics)
+Alcuni giochi, tra cui **Sentence**, utilizzano **Firebase Crashlytics**, fornito da **Google Ireland Limited**, per rilevare e correggere gli arresti anomali.
+
+**Quando viene inviata una segnalazione.** Quando un gioco si arresta in modo anomalo (compreso un arresto del motore di gioco), Crashlytics registra una segnalazione sul dispositivo senza inviarla. La segnalazione viene inviata solo a un avvio successivo, dopo il passaggio di consenso pubblicitario (UMP), e soltanto se la fascia d’età dichiarata è di **15 anni o più**. Nello Spazio economico europeo, nel Regno Unito e in Svizzera è inoltre necessario che tu abbia accettato, nel modulo UMP, le stesse finalità della misurazione dell’audience (punto 4.6): l’archiviazione o l’accesso a informazioni sul dispositivo e la misurazione delle prestazioni dei contenuti. Al di fuori di queste regioni non viene mostrato alcun modulo. Se queste condizioni non sono soddisfatte, le segnalazioni in sospeso vengono eliminate dal dispositivo senza essere inviate. Un arresto avvenuto prima del passaggio di consenso, o durante un avvio precedente, può quindi essere inviato a un avvio successivo se nel frattempo le condizioni sono soddisfatte.
+
+**Cosa viene inviato.** Lo stato tecnico del gioco al momento dell’arresto: la traccia di esecuzione (indirizzi e nomi delle funzioni del programma), il tipo di errore o di segnale e, per gli arresti del motore, dati tecnici in formato minidump che Google conserva solo il tempo necessario per elaborarli; la data e l’ora dell’arresto; l’identificatore e la versione dell’app; il sistema e la sua versione; il modello del dispositivo, l’architettura del processore, la memoria RAM e lo spazio di archiviazione; l’indicazione se il dispositivo è rootato, l’orientamento dello schermo e se il gioco era o meno in background. A questi si aggiungono un identificatore di installazione di Crashlytics, l’identificatore di installazione di Firebase e un identificatore di sessione casuale, propri dell’installazione e non collegati a un account. Quando la misurazione dell’audience (punto 4.6) è attiva, gli ultimi eventi di gioco descritti in quel punto possono accompagnare la segnalazione.
+
+**Cosa non viene inviato.** Il gioco non aggiunge alle segnalazioni alcun identificatore utente, alcun dato personalizzato e alcun registro: né il nome da detenuto che inserisci, né il tuo account Google o Play Giochi, né la tua fascia d’età, né l’ID pubblicitario.
+
+**Finalità e conservazione.** Diagnosticare e correggere gli arresti anomali e misurarne la frequenza. Questi dati non vengono venduti né usati per la pubblicità. Secondo la documentazione di Firebase, Crashlytics conserva le tracce degli arresti, i dati estratti dai minidump e gli identificatori associati per 90 giorni, poi ne avvia l’eliminazione.
+
+**Base giuridica e scelte.** Dove si applica il modulo UMP, l’invio delle segnalazioni si basa sul tuo consenso (art. 6, par. 1, lett. a, del GDPR e norme ePrivacy). Puoi modificare o revocare questa scelta in qualsiasi momento nel gioco: *Impostazioni → Privacy e annunci → Gestisci le preferenze sugli annunci*. Le segnalazioni non ancora inviate vengono allora eliminate al più tardi all’avvio successivo. Maggiori informazioni: [Informativa sulla privacy di Google](https://policies.google.com/privacy) e [Privacy e sicurezza in Firebase](https://firebase.google.com/support/privacy).
+
 ## 5. Finalità e basi giuridiche (GDPR)
 | Finalità | Base giuridica |
 |---|---|
@@ -69,11 +95,17 @@ Se scrivi a Pixel & Quill Studio, il tuo indirizzo email e il tuo messaggio sono
 | Annunci non personalizzati, sicurezza e prevenzione delle frodi | Legittimo interesse (art. 6, par. 1, lett. f GDPR) a finanziare giochi gratuiti |
 | Risposta alle tue email | Legittimo interesse (art. 6, par. 1, lett. f GDPR) |
 | Misurazione dell’audience del sito (Google Analytics 4) | Consenso (art. 6, par. 1, lett. a GDPR e norme ePrivacy) |
+| Misurazione dell’audience nei giochi (Google Analytics per Firebase) | Consenso (art. 6, par. 1, lett. a, GDPR e norme ePrivacy) |
+| Segnalazioni degli arresti anomali nei giochi (Firebase Crashlytics) | Consenso (art. 6, par. 1, lett. a, GDPR e norme ePrivacy) |
 
 ## 6. Destinatari e trasferimenti
 Gli unici destinatari sono i servizi di piattaforma e pubblicitari usati dal gioco interessato, attualmente i servizi di **Google** (Google Ireland Limited / Google LLC: Play Giochi, Play Billing, AdMob e UMP), nonché i partner pubblicitari di AdMob nei limiti del tuo consenso. Alcuni dati possono essere trasferiti al di fuori dell'Unione europea (in particolare negli Stati Uniti); Google tutela questi trasferimenti con le clausole contrattuali tipo della Commissione europea e con il Data Privacy Framework UE–USA. Se un gioco futuro userà un altro fornitore, questo sarà indicato nella pagina del gioco e nella presente informativa. La verifica degli acquisti è svolta da **Cloudflare, Inc.** (Cloudflare Workers), in qualità di responsabile del trattamento per conto dell'editore; Cloudflare tutela i trasferimenti fuori dall'Unione europea con le clausole contrattuali tipo e l'EU-US Data Privacy Framework.
 
 Quando la misurazione dell’audience di questo sito è stata accettata, **Google Ireland Limited / Google LLC** (Google Analytics 4) è anch’esso destinatario, alle condizioni descritte al punto 3.
+
+Quando la misurazione dell’audience di un gioco è attiva (punto 4.6), **Google Ireland Limited / Google LLC** (Google Analytics per Firebase) è anche destinatario dei dati descritti in quel punto, con le stesse garanzie di trasferimento indicate sopra.
+
+Quando l’invio delle segnalazioni di arresto anomalo di un gioco è consentito (punto 4.7), **Google Ireland Limited / Google LLC** (Firebase Crashlytics) è anche destinatario dei dati descritti in quel punto, con le stesse garanzie di trasferimento indicate sopra.
 
 ## 7. Conservazione
 - Salvataggio locale: finché non disinstalli il gioco o ne cancelli i dati.
@@ -83,6 +115,8 @@ Quando la misurazione dell’audience di questo sito è stata accettata, **Googl
 - Email inviate all'editore: per il tempo necessario a gestire la tua richiesta, poi al massimo 3 anni.
 - Cookie di misurazione dell’audience (`_ga`, `_ga_*`): al massimo 13 mesi, e solo se hai accettato.
 - Scelta relativa alla misurazione dell’audience (archiviazione locale del browser): 6 mesi.
+- Misurazione dell’audience nei giochi (Google Analytics per Firebase): conservata da Google per il periodo limitato impostato nell’account Google Analytics dell’editore.
+- Segnalazioni degli arresti anomali nei giochi (Firebase Crashlytics): sul dispositivo, fino all’invio o all’eliminazione all’avvio successivo; presso Google, 90 giorni secondo la documentazione di Firebase.
 
 ## 8. I tuoi diritti
 Ai sensi del GDPR e della legge francese sulla protezione dei dati, hai diritto di accesso, rettifica, cancellazione, limitazione, opposizione e portabilità, il diritto di revocare il consenso in qualsiasi momento e il diritto di dare istruzioni sulla sorte dei tuoi dati dopo la tua morte. Poiché l'editore non conserva su alcun server dati di gioco che ti riguardano, la maggior parte di questi diritti si esercita direttamente:
@@ -90,11 +124,12 @@ Ai sensi del GDPR e della legge francese sulla protezione dei dati, hai diritto 
 - dalle impostazioni pubblicitarie del gioco (annunci);
 - tramite il tuo account della piattaforma, ad esempio il tuo account Google (servizi di gioco, acquisti, ID pubblicitario);
 - tramite il link «Gestione dei cookie» in fondo a ogni pagina del sito (misurazione dell’audience).
+- dalle impostazioni pubblicitarie del gioco, quando sono proposte nella tua regione (misurazione dell’audience e segnalazioni degli arresti anomali nei giochi);
 
 Per qualsiasi domanda, scrivi all'editore a [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com); riceverai una risposta entro un mese. Se ritieni che i tuoi diritti non siano rispettati, puoi presentare un reclamo alla **CNIL** (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, Francia — [www.cnil.fr](https://www.cnil.fr)) o all'autorità di protezione dei dati del tuo paese (in Italia, il Garante per la protezione dei dati personali).
 
 ## 9. Minori
-Ogni gioco indica la sua età minima nella propria pagina e nella scheda dello store. Pixel & Quill Studio non raccoglie consapevolmente dati di minori di 13 anni. Quando un gioco chiede la tua età al primo avvio, viene conservata solo la fascia d'età, sul dispositivo e, se hai effettuato l'accesso a un servizio di gioco della piattaforma, nel tuo salvataggio nel cloud. Se ritieni che un minore abbia fornito dati, contatta l'editore affinché vengano eliminati.
+Ogni gioco indica la sua età minima nella propria pagina e nella scheda dello store. Pixel & Quill Studio non raccoglie consapevolmente dati di minori di 13 anni. Quando un gioco chiede la tua età al primo avvio, viene conservata solo la fascia d'età, sul dispositivo e, se hai effettuato l'accesso a un servizio di gioco della piattaforma, nel tuo salvataggio nel cloud. Se ritieni che un minore abbia fornito dati, contatta l'editore affinché vengano eliminati. Per i giocatori sotto i 15 anni non viene effettuata alcuna misurazione dell’audience nei giochi (punto 4.6). Per questi giocatori non viene inviata alcuna segnalazione di arresto anomalo (punto 4.7): le segnalazioni registrate sul loro dispositivo vengono eliminate senza essere inviate.
 
 ## 10. Sicurezza
 I salvataggi locali sono cifrati. Le comunicazioni con i servizi della piattaforma sono cifrate (HTTPS). I giochi non richiedono autorizzazioni sensibili (posizione, contatti, fotocamera, microfono), salvo diversa indicazione motivata nella pagina del gioco.

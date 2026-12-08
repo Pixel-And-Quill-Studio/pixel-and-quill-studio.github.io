@@ -4,7 +4,7 @@
 **SIREN:** 131 995 391 — **SIRET:** 131 995 391 00011 — **Kod APE:** 6201Z (programowanie komputerowe)  
 **Adres:** 138 avenue Victor Hugo, 75016 Paris, Francja  
 **Kontakt:** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**Ostatnia aktualizacja:** 17 listopada 2026
+**Ostatnia aktualizacja:** 8 grudnia 2026
 
 ## 1. Wydawca i zakres
 
@@ -70,6 +70,32 @@ Zgodę możesz **zmienić lub wycofać w każdej chwili** w ustawieniach gry (do
 
 Jeśli napiszesz do Pixel & Quill Studio, Twój adres e-mail i treść wiadomości są używane wyłącznie do udzielenia odpowiedzi.
 
+### 4.6 Pomiar oglądalności w grach (Google Analytics dla Firebase)
+Niektóre gry, w tym **Sentence**, korzystają z **Google Analytics dla Firebase**, udostępnianego przez **Google Ireland Limited**, aby zrozumieć, jak gra jest używana, i ją ulepszać.
+
+**Kiedy odbywa się pomiar.** Pomiar rozpoczyna się dopiero po zakończeniu kroku zgody na reklamy (UMP) przy uruchomieniu gry i tylko wtedy, gdy zadeklarowany przedział wiekowy to **15 lat lub więcej**. Dla graczy poniżej 15 lat ani wtedy, gdy wiek nie jest znany, pomiar nie jest prowadzony. W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii musisz ponadto zaakceptować w formularzu UMP przechowywanie informacji na urządzeniu lub dostęp do nich oraz pomiar skuteczności treści: bez tej zgody nic nie jest wysyłane. Poza tymi regionami formularz nie jest wyświetlany. Warunki są sprawdzane ponownie przy każdym powrocie do gry.
+
+**Co jest wysyłane.** Kilka zdarzeń: otwarcie gry (z informacją, czy nastąpiło z codziennego przypomnienia) oraz początek i koniec rozgrywki (grana postać, więzienie, liczba przetrwanych dni, rodzaj zakończenia, czy postać została zwolniona). Dochodzą do tego dane, które Google Analytics dla Firebase zbiera automatycznie: identyfikator instancji aplikacji (przypisany do instalacji, niepowiązany z kontem), sesje i czas korzystania, model urządzenia, wersja systemu i aplikacji, język oraz przybliżona lokalizacja wyprowadzona z (zamaskowanego) adresu IP.
+
+**Co nie jest wysyłane.** Nie jest wysyłana wpisana przez Ciebie nazwa więźnia, Twoje konto Google ani konto Gier Play, Twój przedział wiekowy, żaden identyfikator użytkownika ani identyfikator reklamowy (jego zbieranie przez Google Analytics jest wyłączone). Sygnały zgody Google dotyczące wykorzystania danych do celów reklamowych i personalizacji reklam są zawsze odrzucane.
+
+**Cele i przechowywanie.** Tworzenie ogólnych statystyk dotyczących korzystania z gry i przychodów z reklam. Dane te nie są sprzedawane. Google przechowuje je przez ograniczony okres ustawiony na koncie Google Analytics wydawcy.
+
+**Podstawa prawna i wybory.** Tam, gdzie obowiązuje formularz UMP, pomiar opiera się na Twojej zgodzie (art. 6 ust. 1 lit. a RODO i przepisy ePrivacy). Ten wybór możesz w każdej chwili zmienić lub wycofać w grze: *Ustawienia → Prywatność i reklamy → Zarządzaj ustawieniami reklam*. Więcej informacji: [Polityka prywatności Google](https://policies.google.com/privacy) oraz [Prywatność i bezpieczeństwo w Firebase](https://firebase.google.com/support/privacy).
+
+### 4.7 Raporty o awariach w grach (Firebase Crashlytics)
+Niektóre gry, w tym **Sentence**, korzystają z **Firebase Crashlytics**, udostępnianego przez **Google Ireland Limited**, aby wykrywać i naprawiać awarie.
+
+**Kiedy raport jest wysyłany.** Gdy gra ulega awarii (w tym awarii silnika gry), Crashlytics zapisuje raport na urządzeniu, ale go nie wysyła. Raport jest wysyłany dopiero przy kolejnym uruchomieniu, po zakończeniu kroku zgody na reklamy (UMP) i tylko wtedy, gdy zadeklarowany przedział wiekowy to **15 lat lub więcej**. W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii musisz ponadto zaakceptować w formularzu UMP te same cele co przy pomiarze oglądalności (pkt 4.6): przechowywanie informacji na urządzeniu lub dostęp do nich oraz pomiar skuteczności treści. Poza tymi regionami formularz nie jest wyświetlany. Jeśli te warunki nie są spełnione, oczekujące raporty są usuwane z urządzenia bez wysyłania. Awaria, która wystąpiła przed krokiem zgody lub przy wcześniejszym uruchomieniu, może więc zostać wysłana przy późniejszym uruchomieniu, jeśli warunki są wtedy spełnione.
+
+**Co jest wysyłane.** Stan techniczny gry w chwili awarii: ślad wykonania (adresy i nazwy funkcji programu), rodzaj błędu lub sygnału oraz, w przypadku awarii silnika, dane techniczne w formacie minidump, które Google przechowuje tylko na czas ich przetwarzania; data i godzina awarii; identyfikator i wersja aplikacji; system i jego wersja; model urządzenia, architektura procesora, pamięć RAM i miejsce w pamięci masowej; informacja, czy urządzenie ma uprawnienia root, orientacja ekranu i to, czy gra działała w tle. Dochodzą do tego identyfikator instalacji Crashlytics, identyfikator instalacji Firebase i losowy identyfikator sesji, przypisane do instalacji i niepowiązane z kontem. Gdy pomiar oglądalności (pkt 4.6) jest aktywny, do raportu mogą zostać dołączone ostatnie zdarzenia w grze opisane w tym punkcie.
+
+**Co nie jest wysyłane.** Gra nie dodaje do raportów żadnego identyfikatora użytkownika, żadnych danych niestandardowych ani żadnego dziennika: ani wpisanej przez Ciebie nazwy więźnia, ani Twojego konta Google lub Gier Play, ani Twojego przedziału wiekowego, ani identyfikatora reklamowego.
+
+**Cele i przechowywanie.** Diagnozowanie i naprawianie awarii oraz mierzenie, jak często występują. Dane te nie są sprzedawane ani wykorzystywane do reklam. Zgodnie z dokumentacją Firebase Crashlytics przechowuje ślady awarii, dane wyodrębnione z minidumpów i powiązane identyfikatory przez 90 dni, a następnie rozpoczyna ich usuwanie.
+
+**Podstawa prawna i wybory.** Tam, gdzie obowiązuje formularz UMP, wysyłanie raportów opiera się na Twojej zgodzie (art. 6 ust. 1 lit. a RODO i przepisy ePrivacy). Ten wybór możesz w każdej chwili zmienić lub wycofać w grze: *Ustawienia → Prywatność i reklamy → Zarządzaj ustawieniami reklam*. Raporty, które nie zostały jeszcze wysłane, są wtedy usuwane najpóźniej przy kolejnym uruchomieniu. Więcej informacji: [Polityka prywatności Google](https://policies.google.com/privacy) oraz [Prywatność i bezpieczeństwo w Firebase](https://firebase.google.com/support/privacy).
+
 ## 5. Cele i podstawy prawne (RODO)
 
 | Cel | Podstawa prawna |
@@ -81,12 +107,18 @@ Jeśli napiszesz do Pixel & Quill Studio, Twój adres e-mail i treść wiadomoś
 | Reklamy niespersonalizowane, bezpieczeństwo i przeciwdziałanie oszustwom | Prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO), finansowanie darmowych gier |
 | Odpowiadanie na e-maile | Prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO) |
 | Pomiar oglądalności strony (Google Analytics 4) | Zgoda (art. 6 ust. 1 lit. a RODO oraz przepisy ePrivacy) |
+| Pomiar oglądalności w grach (Google Analytics dla Firebase) | Zgoda (art. 6 ust. 1 lit. a RODO i przepisy ePrivacy) |
+| Raporty o awariach w grach (Firebase Crashlytics) | Zgoda (art. 6 ust. 1 lit. a RODO i przepisy ePrivacy) |
 
 ## 6. Odbiorcy i przekazywanie danych
 
 Jedynymi odbiorcami są usługi platformy i reklamy używane przez daną grę, obecnie usługi **Google** (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob i UMP), a także partnerzy reklamowi AdMob w granicach Twojej zgody. Niektóre dane mogą być przekazywane poza Unię Europejską (w szczególności do Stanów Zjednoczonych); Google opiera te transfery na standardowych klauzulach umownych Komisji Europejskiej oraz na unijno-amerykańskim Data Privacy Framework. Jeśli przyszła gra będzie korzystać z innego dostawcy, zostanie to wskazane na stronie gry i w tej polityce. Weryfikację zakupów zapewnia **Cloudflare, Inc.** (Cloudflare Workers), podmiot przetwarzający działający na rzecz wydawcy; Cloudflare opiera transfery poza Unię Europejską na standardowych klauzulach umownych oraz na Data Privacy Framework UE–USA.
 
 Gdy pomiar oglądalności tej strony został zaakceptowany, **Google Ireland Limited / Google LLC** (Google Analytics 4) jest również odbiorcą, na warunkach opisanych w punkcie 3.
+
+Gdy pomiar oglądalności w grze jest aktywny (pkt 4.6), odbiorcą danych opisanych w tym punkcie jest także **Google Ireland Limited / Google LLC** (Google Analytics dla Firebase), z takimi samymi zabezpieczeniami przekazywania jak wyżej.
+
+Gdy wysyłanie raportów o awariach gry jest dozwolone (pkt 4.7), odbiorcą danych opisanych w tym punkcie jest także **Google Ireland Limited / Google LLC** (Firebase Crashlytics), z takimi samymi zabezpieczeniami przekazywania jak wyżej.
 
 ## 7. Okres przechowywania
 
@@ -97,6 +129,8 @@ Gdy pomiar oglądalności tej strony został zaakceptowany, **Google Ireland Lim
 - E-maile wysyłane do wydawcy: przez czas potrzebny do rozpatrzenia sprawy, a następnie maksymalnie 3 lata.
 - Pliki cookie pomiaru oglądalności (`_ga`, `_ga_*`): maksymalnie 13 miesięcy, tylko jeśli wyrazisz zgodę.
 - Wybór dotyczący pomiaru oglądalności (local storage przeglądarki): 6 miesięcy.
+- Pomiar oglądalności w grach (Google Analytics dla Firebase): Google przechowuje dane przez ograniczony okres ustawiony na koncie Google Analytics wydawcy.
+- Raporty o awariach w grach (Firebase Crashlytics): na urządzeniu do czasu wysłania lub usunięcia przy kolejnym uruchomieniu; u Google przez 90 dni zgodnie z dokumentacją Firebase.
 
 ## 8. Twoje prawa
 
@@ -105,12 +139,13 @@ Zgodnie z RODO i francuską ustawą Informatique et Libertés przysługują Ci p
 - w ustawieniach reklamowych gry (reklamy);
 - przez konto platformy, na przykład konto Google (usługi gamingowe, zakupy, identyfikator reklamowy);
 - przez link „Ustawienia plików cookie” na dole każdej strony (pomiar oglądalności).
+- w ustawieniach reklam w grze, jeśli są dostępne w Twoim regionie (pomiar oglądalności i raporty o awariach w grach);
 
 W razie pytań napisz do wydawcy na adres [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com); odpowiedź jest udzielana w ciągu miesiąca. Jeśli uznasz, że Twoje prawa nie są przestrzegane, możesz złożyć skargę do **CNIL** (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07 — [www.cnil.fr](https://www.cnil.fr)) lub do organu ochrony danych w swoim kraju.
 
 ## 9. Dzieci
 
-Każda gra podaje minimalny wiek na swojej stronie i w karcie sklepu. Pixel & Quill Studio świadomie nie zbiera danych dotyczących dzieci poniżej 13. roku życia. Gdy gra pyta o wiek przy pierwszym uruchomieniu, przechowywany jest wyłącznie przedział wiekowy: na urządzeniu oraz, jeśli zalogujesz się do usługi gamingowej platformy, w Twoim zapisie w chmurze. Jeśli uważasz, że dziecko przekazało jakieś dane, skontaktuj się z wydawcą, aby je usunąć.
+Każda gra podaje minimalny wiek na swojej stronie i w karcie sklepu. Pixel & Quill Studio świadomie nie zbiera danych dotyczących dzieci poniżej 13. roku życia. Gdy gra pyta o wiek przy pierwszym uruchomieniu, przechowywany jest wyłącznie przedział wiekowy: na urządzeniu oraz, jeśli zalogujesz się do usługi gamingowej platformy, w Twoim zapisie w chmurze. Jeśli uważasz, że dziecko przekazało jakieś dane, skontaktuj się z wydawcą, aby je usunąć. Dla graczy poniżej 15 lat nie jest prowadzony pomiar oglądalności w grach (pkt 4.6). Dla tych graczy nie jest wysyłany żaden raport o awarii (pkt 4.7): raporty zapisane na ich urządzeniu są usuwane bez wysyłania.
 
 ## 10. Bezpieczeństwo
 
