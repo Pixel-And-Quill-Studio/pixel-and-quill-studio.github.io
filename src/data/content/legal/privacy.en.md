@@ -4,7 +4,7 @@
 **SIREN:** 131 995 391 — **SIRET:** 131 995 391 00011 — **APE code:** 6201Z (computer programming)  
 **Address:** 138 avenue Victor Hugo, 75016 Paris, France  
 **Contact:** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**Last updated:** December 8, 2026
+**Last updated:** December 15, 2026
 
 ## 1. Publisher and scope
 Pixel & Quill Studio (“the publisher”) is the trade name of Styvens Wentz, an individual entrepreneur (EI). This policy applies to this website and to **all the games published by Pixel & Quill Studio**, present and future. Styvens Wentz EI is the data controller for the processing described below, except where a platform provider (for example Google for Google Play Games, Google Play Billing and AdMob) acts as an independent controller for its own services.
@@ -47,6 +47,8 @@ Purchases are made through the app store (for example **Google Play Billing**). 
 
 ### 4.4 Advertising and consent
 Free games may show ads served by **Google AdMob** (for example banners, interstitials and optional rewarded ads). AdMob may process your device's advertising ID, your IP address, technical information (model, OS, language) and ad interaction data, in order to serve and measure ads and to prevent fraud.
+
+In **Sentence**, AdMob may also serve ads provided by partner networks, through AdMob mediation: **Unity Ads** (Unity Technologies, [Unity privacy policy](https://unity.com/legal/privacy-policy)), **Meta Audience Network** (Meta Platforms, [Meta privacy policy](https://www.facebook.com/privacy/policy/)) and **Liftoff Monetize** (Liftoff, formerly Vungle, [Liftoff privacy policy](https://liftoff.ai/privacy-policy/)). These partners may process the same categories of data as AdMob (advertising ID, IP address, technical information, ad interactions). They receive your consent choice collected by the UMP form; for players under 15, the game applies the same restrictions as for AdMob (non-personalised ads).
 
 In the European Economic Area, the United Kingdom and Switzerland, a consent form (**Google User Messaging Platform – UMP**, compliant with the IAB TCF framework) is shown at first launch:
 - if you **accept**, **personalised ads** may be shown;
@@ -99,7 +101,7 @@ Some games, including **Sentence**, use **Firebase Crashlytics**, provided by **
 | Crash reports in the games (Firebase Crashlytics) | Consent (Art. 6(1)(a) GDPR and ePrivacy rules) |
 
 ## 6. Recipients and transfers
-The only recipients are the platform and advertising services used by the game concerned, currently **Google** services (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob and UMP), as well as AdMob's advertising partners to the extent of your consent. Some data may be transferred outside the European Union (notably to the United States); Google safeguards these transfers with the European Commission's standard contractual clauses and the EU–US Data Privacy Framework. If a future game uses another provider, it will be listed on that game's page and in this policy. Purchase checks are handled by **Cloudflare, Inc.** (Cloudflare Workers), acting as the publisher's processor; Cloudflare safeguards transfers outside the European Union with the standard contractual clauses and the EU–US Data Privacy Framework.
+The only recipients are the platform and advertising services used by the game concerned, currently **Google** services (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob and UMP), as well as AdMob's advertising partners (in Sentence: Unity Ads, Meta Audience Network and Liftoff Monetize) to the extent of your consent. Some data may be transferred outside the European Union (notably to the United States); Google safeguards these transfers with the European Commission's standard contractual clauses and the EU–US Data Privacy Framework. If a future game uses another provider, it will be listed on that game's page and in this policy. Purchase checks are handled by **Cloudflare, Inc.** (Cloudflare Workers), acting as the publisher's processor; Cloudflare safeguards transfers outside the European Union with the standard contractual clauses and the EU–US Data Privacy Framework.
 
 When audience measurement on this website has been accepted, **Google Ireland Limited / Google LLC** (Google Analytics 4) is also a recipient, under the conditions described in section 3.
 

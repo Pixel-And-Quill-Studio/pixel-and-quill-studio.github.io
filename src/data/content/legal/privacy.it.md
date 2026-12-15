@@ -4,7 +4,7 @@
 **SIREN:** 131 995 391 — **SIRET:** 131 995 391 00011 — **Codice APE:** 6201Z (programmazione informatica)  
 **Indirizzo:** 138 avenue Victor Hugo, 75016 Parigi, Francia  
 **Contatto:** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**Ultimo aggiornamento:** 8 dicembre 2026
+**Ultimo aggiornamento:** 15 dicembre 2026
 
 ## 1. Editore e ambito di applicazione
 Pixel & Quill Studio («l'editore») è il nome commerciale di Styvens Wentz, imprenditore individuale (EI). La presente informativa si applica a questo sito e a **tutti i giochi pubblicati da Pixel & Quill Studio**, presenti e futuri. Styvens Wentz EI è il titolare del trattamento descritto di seguito, salvo quando un fornitore di piattaforma (ad esempio Google per Google Play Giochi, Google Play Billing e AdMob) agisce come titolare autonomo per i propri servizi.
@@ -47,6 +47,8 @@ Gli acquisti avvengono tramite lo store delle app (ad esempio **Google Play Bill
 
 ### 4.4 Pubblicità e consenso
 I giochi gratuiti possono mostrare annunci forniti da **Google AdMob** (ad esempio banner, annunci interstitial e annunci con premio facoltativi). AdMob può trattare l'ID pubblicitario del tuo dispositivo, il tuo indirizzo IP, informazioni tecniche (modello, sistema operativo, lingua) e dati di interazione con gli annunci, per fornire e misurare gli annunci e prevenire le frodi.
+
+In **Sentence**, AdMob può anche fornire annunci offerti da reti partner, tramite la mediazione di AdMob: **Unity Ads** (Unity Technologies, [informativa sulla privacy di Unity](https://unity.com/legal/privacy-policy)), **Meta Audience Network** (Meta Platforms, [normativa sulla privacy di Meta](https://www.facebook.com/privacy/policy/)) e **Liftoff Monetize** (Liftoff, in precedenza Vungle, [informativa sulla privacy di Liftoff](https://liftoff.ai/privacy-policy/)). Questi partner possono trattare le stesse categorie di dati di AdMob (ID pubblicitario, indirizzo IP, informazioni tecniche, interazioni con gli annunci). Ricevono la tua scelta di consenso raccolta dal modulo UMP; per i giocatori minori di 15 anni si applicano le stesse limitazioni previste per AdMob (annunci non personalizzati).
 
 Nello Spazio economico europeo, nel Regno Unito e in Svizzera, al primo avvio viene mostrato un modulo di consenso (**Google User Messaging Platform – UMP**, conforme al framework IAB TCF):
 - se **accetti**, possono essere mostrati **annunci personalizzati**;
@@ -99,7 +101,7 @@ Alcuni giochi, tra cui **Sentence**, utilizzano **Firebase Crashlytics**, fornit
 | Segnalazioni degli arresti anomali nei giochi (Firebase Crashlytics) | Consenso (art. 6, par. 1, lett. a, GDPR e norme ePrivacy) |
 
 ## 6. Destinatari e trasferimenti
-Gli unici destinatari sono i servizi di piattaforma e pubblicitari usati dal gioco interessato, attualmente i servizi di **Google** (Google Ireland Limited / Google LLC: Play Giochi, Play Billing, AdMob e UMP), nonché i partner pubblicitari di AdMob nei limiti del tuo consenso. Alcuni dati possono essere trasferiti al di fuori dell'Unione europea (in particolare negli Stati Uniti); Google tutela questi trasferimenti con le clausole contrattuali tipo della Commissione europea e con il Data Privacy Framework UE–USA. Se un gioco futuro userà un altro fornitore, questo sarà indicato nella pagina del gioco e nella presente informativa. La verifica degli acquisti è svolta da **Cloudflare, Inc.** (Cloudflare Workers), in qualità di responsabile del trattamento per conto dell'editore; Cloudflare tutela i trasferimenti fuori dall'Unione europea con le clausole contrattuali tipo e l'EU-US Data Privacy Framework.
+Gli unici destinatari sono i servizi di piattaforma e pubblicitari usati dal gioco interessato, attualmente i servizi di **Google** (Google Ireland Limited / Google LLC: Play Giochi, Play Billing, AdMob e UMP), nonché i partner pubblicitari di AdMob (in Sentence: Unity Ads, Meta Audience Network e Liftoff Monetize) nei limiti del tuo consenso. Alcuni dati possono essere trasferiti al di fuori dell'Unione europea (in particolare negli Stati Uniti); Google tutela questi trasferimenti con le clausole contrattuali tipo della Commissione europea e con il Data Privacy Framework UE–USA. Se un gioco futuro userà un altro fornitore, questo sarà indicato nella pagina del gioco e nella presente informativa. La verifica degli acquisti è svolta da **Cloudflare, Inc.** (Cloudflare Workers), in qualità di responsabile del trattamento per conto dell'editore; Cloudflare tutela i trasferimenti fuori dall'Unione europea con le clausole contrattuali tipo e l'EU-US Data Privacy Framework.
 
 Quando la misurazione dell’audience di questo sito è stata accettata, **Google Ireland Limited / Google LLC** (Google Analytics 4) è anch’esso destinatario, alle condizioni descritte al punto 3.
 

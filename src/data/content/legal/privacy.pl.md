@@ -4,7 +4,7 @@
 **SIREN:** 131 995 391 — **SIRET:** 131 995 391 00011 — **Kod APE:** 6201Z (programowanie komputerowe)  
 **Adres:** 138 avenue Victor Hugo, 75016 Paris, Francja  
 **Kontakt:** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**Ostatnia aktualizacja:** 8 grudnia 2026
+**Ostatnia aktualizacja:** 15 grudnia 2026
 
 ## 1. Wydawca i zakres
 
@@ -57,6 +57,8 @@ Zakupy są realizowane przez sklep z aplikacjami (na przykład **Google Play Bil
 ### 4.4 Reklamy i zgoda
 
 Darmowe gry mogą wyświetlać reklamy dostarczane przez **Google AdMob** (na przykład banery, reklamy pełnoekranowe i opcjonalne reklamy z nagrodą). AdMob może przetwarzać reklamowy identyfikator urządzenia, adres IP, informacje techniczne (model, system, język) oraz dane o interakcji z reklamami, aby je wyświetlać, mierzyć i zapobiegać oszustwom.
+
+W grze **Sentence** AdMob może też wyświetlać reklamy dostarczane przez sieci partnerskie, za pośrednictwem mediacji AdMob: **Unity Ads** (Unity Technologies, [polityka prywatności Unity](https://unity.com/legal/privacy-policy)), **Meta Audience Network** (Meta Platforms, [polityka prywatności Meta](https://www.facebook.com/privacy/policy/)) i **Liftoff Monetize** (Liftoff, dawniej Vungle, [polityka prywatności Liftoff](https://liftoff.ai/privacy-policy/)). Partnerzy ci mogą przetwarzać te same kategorie danych co AdMob (reklamowy identyfikator, adres IP, informacje techniczne, interakcje z reklamami). Otrzymują Twój wybór dotyczący zgody zebrany przez formularz UMP; dla graczy poniżej 15 lat obowiązują te same ograniczenia co w AdMob (reklamy niespersonalizowane).
 
 W Europejskim Obszarze Gospodarczym, w Wielkiej Brytanii i w Szwajcarii przy pierwszym uruchomieniu pojawia się formularz zgody (**Google User Messaging Platform – UMP**, zgodny z ramami IAB TCF):
 - jeśli **zaakceptujesz**, mogą być wyświetlane **reklamy spersonalizowane**;
@@ -112,7 +114,7 @@ Niektóre gry, w tym **Sentence**, korzystają z **Firebase Crashlytics**, udost
 
 ## 6. Odbiorcy i przekazywanie danych
 
-Jedynymi odbiorcami są usługi platformy i reklamy używane przez daną grę, obecnie usługi **Google** (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob i UMP), a także partnerzy reklamowi AdMob w granicach Twojej zgody. Niektóre dane mogą być przekazywane poza Unię Europejską (w szczególności do Stanów Zjednoczonych); Google opiera te transfery na standardowych klauzulach umownych Komisji Europejskiej oraz na unijno-amerykańskim Data Privacy Framework. Jeśli przyszła gra będzie korzystać z innego dostawcy, zostanie to wskazane na stronie gry i w tej polityce. Weryfikację zakupów zapewnia **Cloudflare, Inc.** (Cloudflare Workers), podmiot przetwarzający działający na rzecz wydawcy; Cloudflare opiera transfery poza Unię Europejską na standardowych klauzulach umownych oraz na Data Privacy Framework UE–USA.
+Jedynymi odbiorcami są usługi platformy i reklamy używane przez daną grę, obecnie usługi **Google** (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob i UMP), a także partnerzy reklamowi AdMob (w grze Sentence: Unity Ads, Meta Audience Network i Liftoff Monetize) w granicach Twojej zgody. Niektóre dane mogą być przekazywane poza Unię Europejską (w szczególności do Stanów Zjednoczonych); Google opiera te transfery na standardowych klauzulach umownych Komisji Europejskiej oraz na unijno-amerykańskim Data Privacy Framework. Jeśli przyszła gra będzie korzystać z innego dostawcy, zostanie to wskazane na stronie gry i w tej polityce. Weryfikację zakupów zapewnia **Cloudflare, Inc.** (Cloudflare Workers), podmiot przetwarzający działający na rzecz wydawcy; Cloudflare opiera transfery poza Unię Europejską na standardowych klauzulach umownych oraz na Data Privacy Framework UE–USA.
 
 Gdy pomiar oglądalności tej strony został zaakceptowany, **Google Ireland Limited / Google LLC** (Google Analytics 4) jest również odbiorcą, na warunkach opisanych w punkcie 3.
 

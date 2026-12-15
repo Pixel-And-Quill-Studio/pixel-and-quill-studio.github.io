@@ -4,7 +4,7 @@
 **SIREN：** 131 995 391 — **SIRET：** 131 995 391 00011 — **APEコード：** 6201Z（コンピュータプログラミング）  
 **所在地：** 138 avenue Victor Hugo, 75016 Paris, France  
 **連絡先：** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**最終更新日：** 2026年12月8日
+**最終更新日：** 2026年12月15日
 
 ## 1. 発行者と適用範囲
 Pixel & Quill Studio（以下「発行者」）は、個人事業主（EI）である Styvens Wentz の屋号です。本ポリシーは、本ウェブサイトおよび **Pixel & Quill Studio が現在および将来に発行するすべてのゲーム** に適用されます。以下に記載する処理について、Styvens Wentz EI がデータ管理者となります。ただし、プラットフォーム提供者（例：Google Play Games、Google Play Billing、AdMob における Google）が自社のサービスについて独立した管理者として行動する場合を除きます。
@@ -47,6 +47,8 @@ Pixel & Quill Studio（以下「発行者」）は、個人事業主（EI）で�
 
 ### 4.4 広告と同意
 無料ゲームでは、**Google AdMob** が配信する広告（例：バナー、インタースティシャル、任意のリワード広告）が表示されることがあります。AdMob は、広告の配信と効果測定、不正防止のために、端末の広告ID、IPアドレス、技術情報（機種、OS、言語）、広告とのやり取りのデータを処理することがあります。
+
+**Sentence** では、AdMob のメディエーションを通じて、パートナーネットワークが提供する広告が表示されることもあります。対象は **Unity Ads**（Unity Technologies、[Unity のプライバシーポリシー](https://unity.com/legal/privacy-policy)）、**Meta Audience Network**（Meta Platforms、[Meta のプライバシーポリシー](https://www.facebook.com/privacy/policy/)）、**Liftoff Monetize**（Liftoff、旧 Vungle、[Liftoff のプライバシーポリシー](https://liftoff.ai/privacy-policy/)）です。これらのパートナーは、AdMob と同じ種類のデータ（広告ID、IPアドレス、技術情報、広告とのやり取り）を処理することがあります。パートナーには UMP のフォームで取得した同意の選択が伝えられ、15歳未満のプレイヤーには AdMob と同じ制限（非パーソナライズ広告）が適用されます。
 
 欧州経済領域、英国、スイスでは、初回起動時に同意フォーム（IAB TCF フレームワークに準拠した **Google User Messaging Platform – UMP**）が表示されます。
 - **同意する** と、**パーソナライズ広告** が表示されることがあります。
@@ -99,7 +101,7 @@ Pixel & Quill Studio にメールを送った場合、メールアドレスと�
 | ゲーム内のクラッシュレポート（Firebase Crashlytics） | 同意（GDPR 第6条1項(a)および ePrivacy の規則） |
 
 ## 6. 受領者と移転
-受領者は、該当するゲームが使用するプラットフォームおよび広告サービス、現時点では **Google** のサービス（Google Ireland Limited / Google LLC：Play Games、Play Billing、AdMob、UMP）、および同意の範囲内での AdMob の広告パートナーのみです。一部のデータは欧州連合外（特に米国）に移転されることがあります。Google は、欧州委員会の標準契約条項と EU-米国データプライバシーフレームワークによってこれらの移転を保護しています。将来のゲームが別の提供者を使用する場合は、そのゲームのページと本ポリシーに記載します。購入の確認は、発行者の処理者として **Cloudflare, Inc.**（Cloudflare Workers）が行います。Cloudflare は、標準契約条項と EU-米国データプライバシーフレームワークによって、欧州連合外への移転を保護しています。
+受領者は、該当するゲームが使用するプラットフォームおよび広告サービス、現時点では **Google** のサービス（Google Ireland Limited / Google LLC：Play Games、Play Billing、AdMob、UMP）、および同意の範囲内での AdMob の広告パートナー（Sentence では Unity Ads、Meta Audience Network、Liftoff Monetize）のみです。一部のデータは欧州連合外（特に米国）に移転されることがあります。Google は、欧州委員会の標準契約条項と EU-米国データプライバシーフレームワークによってこれらの移転を保護しています。将来のゲームが別の提供者を使用する場合は、そのゲームのページと本ポリシーに記載します。購入の確認は、発行者の処理者として **Cloudflare, Inc.**（Cloudflare Workers）が行います。Cloudflare は、標準契約条項と EU-米国データプライバシーフレームワークによって、欧州連合外への移転を保護しています。
 
 本ウェブサイトのオーディエンス測定に同意した場合、**Google Ireland Limited / Google LLC**（Google Analytics 4）も、第3項に記載の条件で受領者となります。
 
