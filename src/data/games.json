@@ -742,62 +742,73 @@
       },
       "subtitle": {
         "en": "Turn-based heist",
-        "fr": "Casse au tour par tour",
+        "fr": "Braquage au tour par tour",
         "es": "Atracos por turnos",
         "pt-BR": "Assaltos por turnos",
         "de": "Rundenbasierter Heist",
-        "it": "Colpo a turni",
+        "it": "Colpi a turni",
         "ja": "ターン制強盗ゲーム",
-        "ko": "턴제 강도 게임",
-        "pl": "Turowy skok"
+        "ko": "턴제 하이스트 게임",
+        "pl": "Turowa gra o skokach"
+      },
+      "hero_tagline": {
+        "en": "One last job.\nThen we quit.",
+        "fr": "Un dernier coup.\nEt on raccroche.",
+        "es": "Un último golpe.\nY lo dejamos.",
+        "pt-BR": "Um último golpe.\nE a gente para.",
+        "de": "Ein letzter Coup.\nDann ist Schluss.",
+        "it": "Un ultimo colpo.\nE poi si smette.",
+        "ja": "最後の一仕事。\nそれで足を洗う。",
+        "ko": "마지막 한탕.\n그리고 끝.",
+        "pl": "Ostatni skok.\nI kończymy."
       },
       "pitch": {
-        "en": "Build a crew, plan the job and pull it off room by room, one turn at a time.",
-        "fr": "Monte ton équipe, prépare le coup et mène-le pièce par pièce, un tour à la fois.",
-        "es": "Forma tu banda, prepara el golpe y llévalo a cabo sala por sala, turno a turno.",
-        "pt-BR": "Monte sua equipe, planeje o golpe e execute-o sala por sala, um turno de cada vez.",
-        "de": "Stell deine Crew zusammen, plane den Coup und zieh ihn Raum für Raum durch, Zug um Zug.",
-        "it": "Forma una banda, pianifica il colpo e mettilo a segno stanza dopo stanza, un turno alla volta.",
-        "ja": "クルーを集め、計画を立て、部屋から部屋へ、1ターンずつ仕事をやり遂げよう。",
-        "ko": "크루를 꾸리고, 작전을 계획하고, 방에서 방으로 한 턴씩 해치워라.",
-        "pl": "Zbierz ekipę, zaplanuj robotę i przeprowadź ją pokój po pokoju, tura po turze."
+        "en": "Recruit a crew, plan the heist on the blueprint and pull it off room by room, one turn at a time.",
+        "fr": "Recrute ton équipe, prépare le casse sur le plan et mène-le pièce par pièce, un tour à la fois.",
+        "es": "Recluta a tu banda, planifica el atraco sobre el plano y ejecútalo sala por sala, turno a turno.",
+        "pt-BR": "Recrute sua equipe, planeje o assalto na planta e execute-o sala por sala, um turno de cada vez.",
+        "de": "Stell deine Crew zusammen, plane den Coup auf dem Bauplan und zieh ihn Raum für Raum durch, Zug um Zug.",
+        "it": "Forma la tua banda, pianifica il colpo sulla planimetria e portalo a termine stanza dopo stanza, un turno alla volta.",
+        "ja": "クルーを雇い、見取り図で計画を練り、1ターンずつ部屋を突破して最後の大仕事を成し遂げろ。",
+        "ko": "크루를 모집하고 설계도 위에서 작전을 짜고, 한 턴씩 방을 돌파해 마지막 한탕을 완수하라.",
+        "pl": "Zbierz ekipę, zaplanuj skok na planie budynku i przeprowadź go pomieszczenie po pomieszczeniu, tura po turze."
       },
       "description": {
         "en": [
-          "One Last Heist is a turn-based heist game by Pixel & Quill Studio. Hire a crew of specialists, scout and plan each job, then play it room by room, choosing Stealth, Tech, Force or Con with the real odds always shown.",
-          "Split the loot, keep the crew loyal, and keep the police off your back long enough to pull off the city’s last job."
+          "One Last Heist is a turn-based heist strategy game with roguelite careers. Recruit specialists across eight roles, scout each target on the blueprint, pick your gear and play the robbery room by room — choosing Stealth, Tech, Force or Con with the real odds always shown.",
+          "Every night brings a hand-written dilemma, every choice leaves a trace, and the police are never far behind. Split the loot, keep your crew loyal and build your reputation from a small jewellery job all the way to one of five final heists that end your career, won or lost."
         ],
         "fr": [
-          "One Last Heist est un jeu de casse au tour par tour signé Pixel & Quill Studio. Recrute une équipe de spécialistes, prépare chaque coup, puis mène-le pièce par pièce en choisissant discrétion, technique, force ou baratin, avec les vraies chances affichées.",
-          "Partage le butin, garde la loyauté de l’équipe et échappe à la police assez longtemps pour tenter le dernier coup de la ville."
+          "One Last Heist est un jeu de braquage et de stratégie au tour par tour aux carrières façon roguelite. Recrute des spécialistes répartis en huit rôles, repère chaque cible sur le plan d’architecte, choisis ton matériel puis mène le casse pièce par pièce — en Discrétion, Technique, Force ou Ruse, avec les vraies chances toujours affichées.",
+          "Chaque nuit apporte un dilemme écrit à la main, chaque choix laisse une trace et la police n’est jamais loin. Partage le butin, garde ton équipe loyale et bâtis ta réputation du petit cambriolage jusqu’à l’un des cinq coups finals qui concluent ta carrière, gagnée ou perdue."
         ],
         "es": [
-          "One Last Heist es un juego de atracos por turnos de Pixel & Quill Studio. Contrata a una banda de especialistas, estudia y prepara cada golpe y llévalo a cabo sala por sala eligiendo sigilo, técnica, fuerza o engaño, siempre con las probabilidades reales a la vista.",
-          "Reparte el botín, mantén leal a tu banda y esquiva a la policía el tiempo suficiente para intentar el último gran golpe de la ciudad."
+          "One Last Heist es un juego de atracos y estrategia por turnos con carreras roguelite. Recluta especialistas en ocho roles, estudia cada objetivo sobre el plano, elige el equipo y ejecuta el golpe sala por sala — con Sigilo, Técnica, Fuerza o Engaño, viendo siempre las probabilidades reales.",
+          "Cada noche trae un dilema escrito a mano, cada decisión deja huella y la policía nunca está lejos. Reparte el botín, mantén leal a la banda y forja tu reputación desde un pequeño golpe hasta uno de los cinco golpes finales que cierran tu carrera, ganada o perdida."
         ],
         "pt-BR": [
-          "One Last Heist é um jogo de assaltos por turnos da Pixel & Quill Studio. Contrate uma equipe de especialistas, investigue e planeje cada golpe e execute-o sala por sala escolhendo furtividade, tecnologia, força ou lábia, sempre com as chances reais à vista.",
-          "Divida o butim, mantenha a equipe leal e despiste a polícia por tempo suficiente para tentar o último grande golpe da cidade."
+          "One Last Heist é um jogo de assaltos e estratégia por turnos com carreiras no estilo roguelite. Recrute especialistas em oito funções, estude cada alvo na planta, escolha o equipamento e execute o golpe sala por sala — usando Furtividade, Técnica, Força ou Lábia, com as chances reais sempre visíveis.",
+          "Cada noite traz um dilema escrito à mão, cada escolha deixa rastros e a polícia nunca está longe. Divida o lucro, mantenha a equipe leal e construa sua reputação de um pequeno roubo até um dos cinco golpes finais que encerram sua carreira, com vitória ou derrota."
         ],
         "de": [
-          "One Last Heist ist ein rundenbasiertes Heist-Spiel von Pixel & Quill Studio. Heuere eine Crew aus Spezialisten an, kundschafte jeden Coup aus, plane ihn und zieh ihn Raum für Raum durch – mit Schleichen, Technik, Gewalt oder Täuschung und immer mit den echten Erfolgschancen vor Augen.",
-          "Teile die Beute, halte deine Crew bei der Stange und bleib der Polizei lange genug vom Hals, um den letzten großen Coup der Stadt zu wagen."
+          "One Last Heist ist ein rundenbasiertes Heist-Strategiespiel mit Roguelite-Karrieren. Heuere Spezialisten in acht Rollen an, kundschafte jedes Ziel auf dem Bauplan aus, wähle deine Ausrüstung und spiele den Coup Raum für Raum — mit Heimlichkeit, Technik, Gewalt oder Täuschung, immer mit den echten Erfolgschancen.",
+          "Jede Nacht bringt ein handgeschriebenes Dilemma, jede Entscheidung hinterlässt Spuren und die Polizei ist nie weit weg. Teile die Beute, halte deine Crew loyal und arbeite dich vom kleinen Juwelier bis zu einem der fünf finalen Coups hoch, die deine Karriere beenden — ob Triumph oder Sturz."
         ],
         "it": [
-          "One Last Heist è un gioco di colpi a turni di Pixel & Quill Studio. Recluta una banda di specialisti, esplora e pianifica ogni colpo, poi giocalo stanza dopo stanza scegliendo Furtività, Tecnica, Forza o Raggiro, con le probabilità reali sempre in vista.",
-          "Dividi il bottino, mantieni leale la banda e tieni la polizia lontana abbastanza a lungo da mettere a segno l'ultimo colpo della città."
+          "One Last Heist è un gioco di rapine e strategia a turni con carriere roguelite. Recluta specialisti in otto ruoli, studia ogni obiettivo sulla planimetria, scegli l’equipaggiamento e affronta il colpo stanza dopo stanza — con Furtività, Tecnica, Forza o Raggiri, mostrando sempre le vere probabilità.",
+          "Ogni notte porta un dilemma scritto a mano, ogni scelta lascia una traccia e la polizia non è mai lontana. Dividi il bottino, tieni fedele la banda e costruisci la tua reputazione da una piccola gioielleria fino a uno dei cinque colpi finali che chiudono la carriera, vinta o persa."
         ],
         "ja": [
-          "One Last Heist は Pixel & Quill Studio のターン制強盗ゲーム。スペシャリストのクルーを雇い、仕事ごとに下見と計画を行い、部屋から部屋へと進めていく。隠密、技術、力、詐術から選び、本当の成功率が常に表示される。",
-          "分け前を分配し、クルーの忠誠心を保ち、警察の目をかわしながら、街で最後の大仕事をやり遂げよう。"
+          "One Last Heistは、ローグライト風のキャリアを進めるターン制強盗ストラテジーゲーム。8つの役割に分かれたスペシャリストを雇い、見取り図で標的を下見し、装備を整えて部屋ごとに大仕事を突破する。潜入・技術・力・話術から選び、本当の成功率が常に表示される。",
+          "毎晩のように手書きのジレンマが訪れ、すべての選択が痕跡を残し、警察の足音が迫る。稼ぎを分け合ってクルーの忠誠を守り、小さな宝石店からキャリアの行方を決める5つの「最後の大仕事」まで成り上がれ。"
         ],
         "ko": [
-          "One Last Heist는 Pixel & Quill Studio의 턴제 강도 게임입니다. 전문가 크루를 고용하고, 작전마다 정찰하고 계획한 뒤, 방에서 방으로 진행합니다. 은신, 기술, 힘, 속임수 중에서 고르며 실제 성공 확률이 항상 표시됩니다.",
-          "전리품을 나누고, 크루의 충성심을 지키고, 경찰을 따돌리며 도시의 마지막 한탕을 성공시키세요."
+          "One Last Heist는 로그라이트 방식의 커리어를 진행하는 턴제 하이스트 전략 게임입니다. 8개 역할의 전문가를 영입하고, 설계도 위에서 목표를 정찰하고, 장비를 챙겨 방마다 작전을 돌파하세요. 잠입·기술·힘·사기 중 하나를 고르며 실제 성공 확률이 항상 표시됩니다.",
+          "매일 밤 손수 쓴 딜레마가 찾아오고 모든 선택이 흔적을 남기며, 경찰은 언제나 가까이 있습니다. 전리품을 나누고 크루의 충성심을 지키며, 작은 보석상 털이부터 커리어의 승패를 가르는 다섯 가지 마지막 한탕까지 명성을 쌓으세요."
         ],
         "pl": [
-          "One Last Heist to turowa gra o skokach od Pixel & Quill Studio. Zatrudnij ekipę specjalistów, zrób rozpoznanie i zaplanuj każdą robotę, a potem rozegraj ją pokój po pokoju, wybierając Ukrycie, Technikę, Siłę lub Blef, zawsze z widocznymi prawdziwymi szansami.",
-          "Podziel łup, utrzymaj lojalność ekipy i trzymaj policję z daleka na tyle długo, by przeprowadzić ostatnią robotę w mieście."
+          "One Last Heist to turowa gra strategiczna o skokach z karierami w stylu roguelite. Rekrutuj specjalistów w ośmiu rolach, rozpoznaj każdy cel na planie budynku, dobierz sprzęt i przeprowadź napad pomieszczenie po pomieszczeniu — wybierając Skrytość, Technikę, Siłę lub Podstęp, zawsze z prawdziwymi szansami powodzenia.",
+          "Każdej nocy czeka ręcznie napisany dylemat, każdy wybór zostawia ślad, a policja nigdy nie jest daleko. Podziel łup, zadbaj o lojalność ekipy i buduj reputację od drobnego włamania aż po jeden z pięciu finałowych skoków, które kończą karierę zwycięstwem lub klęską."
         ]
       },
       "tagline": {
@@ -811,102 +822,239 @@
         "ko": "마지막 한탕, 그리고 손 씻는다. 다들 그렇게 말하지.",
         "pl": "Ostatnia robota i kończymy. Tak mówią wszyscy."
       },
+      "carousel": [
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/home.webp",
+          "caption": {
+            "en": "Your HQ: daily intel, crew and weekly contract",
+            "fr": "Ta planque : infos du jour, équipe et contrat de la semaine",
+            "es": "Tu guarida: pistas del día, banda y contrato semanal",
+            "pt-BR": "Seu QG: informações do dia, equipe e contrato semanal",
+            "de": "Dein Unterschlupf: Tagesinfos, Crew und Wochenauftrag",
+            "it": "Il tuo covo: notizie del giorno, banda e contratto settimanale",
+            "ja": "拠点画面：今日の情報、クルー、今週の契約",
+            "ko": "아지트: 오늘의 정보, 크루, 이번 주 계약",
+            "pl": "Twoja kryjówka: wieści dnia, ekipa i kontrakt tygodnia"
+          }
+        },
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/crew.webp",
+          "caption": {
+            "en": "Recruit specialists with talents, vices and loyalty",
+            "fr": "Recrute des spécialistes aux talents, vices et loyauté propres",
+            "es": "Recluta especialistas con talentos, vicios y lealtad",
+            "pt-BR": "Recrute especialistas com talentos, vícios e lealdade",
+            "de": "Rekrutiere Spezialisten mit Talenten, Lastern und Loyalität",
+            "it": "Recluta specialisti con talenti, vizi e lealtà",
+            "ja": "才能・弱点・忠誠心を持つスペシャリストを雇う",
+            "ko": "재능과 약점, 충성심을 지닌 전문가 영입",
+            "pl": "Rekrutuj specjalistów z talentami, wadami i lojalnością"
+          }
+        },
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/planning.webp",
+          "caption": {
+            "en": "Plan the heist on the blueprint: intel, gear and orders",
+            "fr": "Prépare le casse sur le plan : infos, matériel et ordres du jour",
+            "es": "Planifica sobre el plano: pistas, equipo y órdenes del día",
+            "pt-BR": "Planeje na planta: informações, equipamento e ordens",
+            "de": "Plane auf dem Bauplan: Infos, Ausrüstung und Tagesbefehle",
+            "it": "Pianifica sulla planimetria: info, attrezzatura e ordini",
+            "ja": "見取り図で計画：情報収集、装備、1日の指示",
+            "ko": "설계도 위 작전 계획: 정보, 장비, 일일 지시",
+            "pl": "Zaplanuj skok na planie: rozpoznanie, sprzęt i rozkazy"
+          }
+        },
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/event.webp",
+          "caption": {
+            "en": "Every night, a hand-written dilemma with real consequences",
+            "fr": "Chaque nuit, un dilemme écrit à la main et de vraies conséquences",
+            "es": "Cada noche, un dilema escrito a mano con consecuencias reales",
+            "pt-BR": "Toda noite, um dilema escrito à mão com consequências reais",
+            "de": "Jede Nacht ein handgeschriebenes Dilemma mit echten Folgen",
+            "it": "Ogni notte un dilemma scritto a mano con conseguenze reali",
+            "ja": "毎晩訪れる手書きのジレンマと本当の代償",
+            "ko": "매일 밤 찾아오는 손수 쓴 딜레마와 선택의 대가",
+            "pl": "Każdej nocy ręcznie napisany dylemat i realne konsekwencje"
+          }
+        },
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/casefile.webp",
+          "caption": {
+            "en": "Study the case file before you go in",
+            "fr": "Étudie le dossier avant de lancer le casse",
+            "es": "Estudia el expediente antes de entrar",
+            "pt-BR": "Estude o dossiê antes de entrar em ação",
+            "de": "Prüfe die Akte, bevor es losgeht",
+            "it": "Studia il fascicolo prima di entrare in azione",
+            "ja": "決行前に事件ファイルで安全度と装備を確認",
+            "ko": "돌입 전 사건 파일로 보안과 장비 점검",
+            "pl": "Sprawdź akta przed rozpoczęciem skoku"
+          }
+        },
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/heist.webp",
+          "caption": {
+            "en": "Run the robbery room by room with the real odds shown",
+            "fr": "Mène le braquage pièce par pièce, avec les vraies chances affichées",
+            "es": "Ejecuta el golpe sala por sala con probabilidades reales",
+            "pt-BR": "Execute o golpe sala por sala com as chances reais",
+            "de": "Zieh den Coup Raum für Raum durch, mit echten Chancen",
+            "it": "Affronta il colpo stanza dopo stanza con le vere probabilità",
+            "ja": "本当の成功率を見ながら部屋ごとに突破する",
+            "ko": "실제 성공 확률을 보며 방마다 돌파",
+            "pl": "Przeprowadź skok pomieszczenie po pomieszczeniu"
+          }
+        },
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/payout.webp",
+          "caption": {
+            "en": "Split the loot — keep the crew loyal, or take the lion’s share",
+            "fr": "Partage le butin — garde l’équipe loyale ou prends la part du lion",
+            "es": "Reparte el botín: cuida la lealtad o quédate la mayor parte",
+            "pt-BR": "Divida o lucro: mantenha a lealdade ou fique com a maior parte",
+            "de": "Teile die Beute — halte die Crew loyal oder nimm den Löwenanteil",
+            "it": "Dividi il bottino: tieni la banda fedele o prendi la parte del leone",
+            "ja": "稼ぎの分配：仲間の忠誠を守るか、ボス取りにするか",
+            "ko": "전리품 분배: 팀의 충성심을 지킬지, 보스 몫을 챙길지",
+            "pl": "Podziel łup — zadbaj o lojalność lub zabierz lwią część"
+          }
+        },
+        {
+          "src": "assets/games/one-last-heist/shots/{lang2}/leaderboard.webp",
+          "caption": {
+            "en": "Weekly Contract and world leaderboards",
+            "fr": "Contrat de la semaine et classements mondiaux",
+            "es": "Contrato semanal y clasificaciones mundiales",
+            "pt-BR": "Contrato semanal e rankings mundiais",
+            "de": "Wochenauftrag und weltweite Ranglisten",
+            "it": "Contratto della settimana e classifiche mondiali",
+            "ja": "今週の契約と世界ランキング",
+            "ko": "이번 주 계약과 세계 순위표",
+            "pl": "Kontrakt tygodnia i światowe rankingi"
+          }
+        }
+      ],
       "features": {
         "en": [
-          "Hire specialists, from hackers and safecrackers to drivers and con artists, each with skills, traits and vices",
-          "Plan each job over several days: scouting, bribes and gear",
-          "Play the heist room by room with Stealth, Tech, Force or Con, with the real odds shown",
-          "Split the loot, watch your crew’s loyalty and keep the heat down",
-          "Targets from a small pawnshop all the way to the city’s last job",
-          "A guided first job with Victor, a retired fence",
-          "In English and French"
+          "48 targets across Europe — from a local jeweller to a salt mine near Salzburg, a data bunker in Frankfurt, a masked ball in Venice, Budapest, Amsterdam and the Côte d’Azur — including 5 final heists that end your career",
+          "13 specialists across 8 roles (hacker, safecracker, driver, con artist, muscle, cat burglar, demolition expert and forger), each with skills, vices and loyalty",
+          "Plan each job on the blueprint: scout for intel, give daily orders, pick from 30 gear items and keep police heat down",
+          "Play the heist room by room using Stealth, Tech, Force or Con, with the real odds always shown",
+          "Over 40,000 hand-written text variants (night events, crew remarks, reports and epilogues) so no line repeats within 10 heists",
+          "Split the loot fairly or keep the lion’s share — and live with your crew’s reaction",
+          "Contract of the week (same job, same crew, one scored attempt), global leaderboards and 30 achievements with Google Play Games",
+          "A guided first heist with Victor, your mentor, plus a field manual with tables and an odds calculator"
         ],
         "fr": [
-          "Recrute des spécialistes, hackers, perceurs de coffres, chauffeurs ou manipulateurs, chacun avec ses talents, ses traits et ses vices",
-          "Prépare chaque coup sur plusieurs jours : repérages, pots-de-vin et matériel",
-          "Mène le casse pièce par pièce en discrétion, technique, force ou baratin, avec les vraies chances affichées",
-          "Partage le butin, surveille la loyauté de l’équipe et fais baisser la pression policière",
-          "Des cibles allant d’un petit prêteur sur gages jusqu’au dernier coup de la ville",
-          "Un premier coup guidé avec Victor, un receleur à la retraite",
-          "En anglais et en français"
+          "48 cibles à travers l’Europe — d’une bijouterie de quartier à une mine de sel près de Salzbourg, un bunker de données à Francfort, un bal masqué à Venise, Budapest, Amsterdam ou la Côte d’Azur — dont 5 coups finals qui concluent ta carrière",
+          "13 spécialistes répartis en 8 rôles (hacker, perceur de coffres, chauffeur, manipulateur, gros bras, monte-en-l’air, démolisseur et faussaire), chacun avec ses talents, ses vices et sa loyauté",
+          "Prépare chaque casse sur le plan d’architecte : repérages, ordres du jour, 30 objets de matériel et gestion de la chaleur policière",
+          "Mène le braquage pièce par pièce en Discrétion, Technique, Force ou Ruse, avec les vraies chances toujours affichées",
+          "Plus de 40 000 variantes de textes écrites à la main (événements de nuit, remarques de l’équipe, comptes rendus et épilogues), sans répétition avant 10 casses",
+          "Partage le butin équitablement ou garde la part du lion — et assume la réaction de ton équipe",
+          "Contrat de la semaine (même coup, même équipe, une seule tentative notée), classements mondiaux et 30 réalisations avec Google Play Jeux",
+          "Un premier casse guidé avec Victor, ton mentor, et un manuel de terrain avec tableaux et calculateur de chances"
         ],
         "es": [
-          "Contrata a especialistas, desde hackers y revientacajas hasta conductores y estafadores, cada uno con sus habilidades, rasgos y vicios",
-          "Prepara cada golpe durante varios días: reconocimiento, sobornos y equipo",
-          "Lleva a cabo el atraco sala por sala con sigilo, técnica, fuerza o engaño, viendo las probabilidades reales",
-          "Reparte el botín, cuida la lealtad de tu banda y mantén a raya la presión policial",
-          "Objetivos que van desde una pequeña casa de empeños hasta el último golpe de la ciudad",
-          "Un primer golpe guiado con Victor, un perista retirado",
-          "En inglés y francés"
+          "48 objetivos por toda Europa — de una joyería a una mina de sal cerca de Salzburgo, un búnker de datos en Fráncfort, un baile de máscaras en Venecia, Budapest, Ámsterdam o la Costa Azul — incluidos 5 golpes finales que cierran tu carrera",
+          "13 especialistas en 8 roles (hacker, reventador de cajas, conductor, estafador, matón, ladrón acróbata, experto en demoliciones y falsificador), cada uno con habilidades, vicios y lealtad",
+          "Planifica cada atraco sobre el plano: recopila pistas, da órdenes diarias, elige entre 30 objetos de equipo y mantén baja la presión policial",
+          "Ejecuta el golpe sala por sala con Sigilo, Técnica, Fuerza o Engaño, con las probabilidades reales siempre visibles",
+          "Más de 40 000 variantes de texto escritas a mano (dilemas nocturnos, comentarios de la banda, informes y epílogos), sin repetir una frase en 10 golpes",
+          "Reparte el botín de forma justa o quédate la mayor parte, y asume las consecuencias",
+          "Contrato semanal (mismo golpe, misma banda, un único intento puntuado), clasificaciones mundiales y 30 logros con Google Play Juegos",
+          "Un primer atraco guiado con Victor, tu mentor, más un manual de campo con tablas y calculadora de probabilidades"
         ],
         "pt-BR": [
-          "Contrate especialistas, de hackers e arrombadores de cofres a motoristas e vigaristas, cada um com suas habilidades, traços e vícios",
-          "Planeje cada golpe ao longo de vários dias: reconhecimento, subornos e equipamento",
-          "Execute o assalto sala por sala com furtividade, tecnologia, força ou lábia, vendo as chances reais",
-          "Divida o butim, fique de olho na lealdade da equipe e mantenha a pressão policial baixa",
-          "Alvos que vão de uma pequena casa de penhores até o último golpe da cidade",
-          "Um primeiro golpe guiado com Victor, um receptador aposentado",
-          "Em inglês e francês"
+          "48 alvos pela Europa — de uma joalheria a uma mina de sal perto de Salzburgo, um bunker de dados em Frankfurt, um baile de máscaras em Veneza, Budapeste, Amsterdã e a Côte d’Azur — incluindo 5 golpes finais que encerram sua carreira",
+          "13 especialistas em 8 funções (hacker, arrombador de cofres, motorista, golpista, brutamontes, escalador, especialista em demolição e falsificador), cada um com habilidades, vícios e lealdade",
+          "Planeje cada assalto na planta: faça reconhecimento, dê ordens diárias, escolha entre 30 itens de equipamento e controle a pressão policial",
+          "Execute o golpe sala por sala com Furtividade, Técnica, Força ou Lábia, com as chances reais sempre visíveis",
+          "Mais de 40.000 variantes de texto escritas à mão (dilemas noturnos, falas da equipe, relatórios e epílogos), sem repetir frases por 10 golpes",
+          "Divida o lucro igualmente ou fique com a maior parte — e encare a reação da equipe",
+          "Contrato da semana (mesmo golpe, mesma equipe, uma tentativa valendo pontos), rankings mundiais e 30 conquistas com o Google Play Games",
+          "Um primeiro golpe guiado com Victor, seu mentor, e um manual de campo com tabelas e calculadora de probabilidades"
         ],
         "de": [
-          "Heuere Spezialisten an – von Hackern und Safeknackern bis zu Fahrern und Trickbetrügern –, jeder mit eigenen Fähigkeiten, Eigenschaften und Lastern",
-          "Plane jeden Coup über mehrere Tage: Auskundschaften, Bestechung und Ausrüstung",
-          "Zieh den Coup Raum für Raum durch – mit Schleichen, Technik, Gewalt oder Täuschung und mit den echten Erfolgschancen",
-          "Teile die Beute, achte auf die Loyalität deiner Crew und halte den Fahndungsdruck niedrig",
-          "Ziele vom kleinen Pfandhaus bis zum letzten großen Coup der Stadt",
-          "Ein geführter erster Coup mit Victor, einem Hehler im Ruhestand",
-          "Auf Englisch und Französisch"
+          "48 Ziele quer durch Europa — vom Juwelier über ein Salzbergwerk bei Salzburg, einen Datenbunker in Frankfurt und einen Maskenball in Venedig bis nach Budapest, Amsterdam und an die Côte d’Azur — darunter 5 finale Coups, die deine Karriere beenden",
+          "13 Spezialisten in 8 Rollen (Hacker, Tresorknacker, Fahrer, Trickbetrüger, Schläger, Fassadenkletterer, Sprengmeister und Fälscher), jeder mit Talenten, Lastern und Loyalität",
+          "Plane jeden Coup auf dem Bauplan: Infos sammeln, Tagesbefehle verteilen, aus 30 Ausrüstungsgegenständen wählen und die Fahndung niedrig halten",
+          "Spiele den Coup Raum für Raum mit Heimlichkeit, Technik, Gewalt oder Täuschung — die echten Erfolgschancen sind immer sichtbar",
+          "Über 40.000 handgeschriebene Textvarianten (Nachtereignisse, Sprüche der Crew, Berichte und Epiloge), ohne Wiederholung innerhalb von 10 Coups",
+          "Teile die Beute fair oder sichere dir den Löwenanteil — und lebe mit der Reaktion deiner Crew",
+          "Wochenauftrag (derselbe Coup, dieselbe Crew, ein gewerteter Versuch), weltweite Ranglisten und 30 Erfolge über Google Play Spiele",
+          "Ein geführter erster Coup mit deinem Mentor Victor sowie ein Handbuch mit Tabellen und Chancenrechner"
         ],
         "it": [
-          "Recluta specialisti, da hacker e scassinatori ad autisti e truffatori, ognuno con abilità, tratti e vizi",
-          "Pianifica ogni colpo in più giorni: sopralluoghi, mazzette e attrezzatura",
-          "Gioca il colpo stanza dopo stanza con Furtività, Tecnica, Forza o Raggiro, con le probabilità reali in vista",
-          "Dividi il bottino, controlla la lealtà della banda e non attirare l'attenzione",
-          "Obiettivi dal piccolo banco dei pegni fino all'ultimo colpo della città",
-          "Un primo colpo guidato con Victor, un ricettatore in pensione",
-          "In inglese e francese"
+          "48 obiettivi in tutta Europa — dalla gioielleria alla miniera di sale vicino a Salisburgo, un bunker di dati a Francoforte, un ballo in maschera a Venezia, Budapest, Amsterdam e la Costa Azzurra — inclusi 5 colpi finali che chiudono la carriera",
+          "13 specialisti in 8 ruoli (hacker, scassinatore, autista, truffatore, picchiatore, ladro acrobata, esperto di demolizioni e falsario), ciascuno con talenti, vizi e lealtà",
+          "Pianifica ogni colpo sulla planimetria: raccogli informazioni, assegna gli ordini del giorno, scegli tra 30 oggetti e tieni bassa la pressione della polizia",
+          "Affronta la rapina stanza dopo stanza con Furtività, Tecnica, Forza o Raggiri, con le vere probabilità sempre in vista",
+          "Oltre 40.000 varianti di testo scritte a mano (eventi notturni, battute della banda, rapporti ed epiloghi), senza ripetizioni per almeno 10 colpi",
+          "Dividi il bottino in parti uguali o tieni la parte del leone — e affronta le conseguenze sulla lealtà",
+          "Contratto della settimana (stesso colpo, stessa banda, un solo tentativo valido), classifiche mondiali e 30 obiettivi con Google Play Giochi",
+          "Un primo colpo guidato con Victor, il tuo mentore, più un manuale sul campo con tabelle e calcolatore delle probabilità"
         ],
         "ja": [
-          "ハッカー、金庫破り、ドライバー、詐欺師まで、スキル、特性、悪癖を持つスペシャリストを雇おう",
-          "数日かけて仕事を計画：下見、買収、装備",
-          "隠密、技術、力、詐術で部屋ごとに強盗を進め、本当の成功率が表示される",
-          "分け前を分配し、クルーの忠誠心に気を配り、警戒度を抑えよう",
-          "小さな質屋から街で最後の大仕事まで、さまざまなターゲット",
-          "引退した故買屋ヴィクトルと挑む、ガイド付きの最初の仕事",
-          "英語とフランス語に対応"
+          "ヨーロッパ各地に48の標的（宝石店、ザルツブルク近郊の岩塩坑、フランクフルトのデータバンカー、ヴェネツィアの仮面舞踏会、ブダペスト、アムステルダム、コート・ダジュールなど）と、キャリアを締めくくる5つの最後の大仕事",
+          "8つの役割（ハッカー、金庫破り、ドライバー、詐欺師、用心棒、猫泥棒、爆破専門家、偽造屋）にわたる13人のスペシャリスト。それぞれに才能・弱点・忠誠心あり",
+          "見取り図で計画を練る：情報収集、日ごとの指示、30種の装備選択、そして警察のヒート管理",
+          "潜入・技術・力・話術から選び、本当の成功率を確認しながら部屋ごとに突破",
+          "40,000以上の手書きテキストバリエーション（夜のイベント、クルーの掛け合い、報告書、エピローグ）。10回以内の仕事で同じ台詞は戻らない",
+          "稼ぎを山分けするかボス取りにするか — 選択がクルーの忠誠心を揺さぶる",
+          "今週の契約（全員同じ仕事・同じクルー・本番1回勝負）、世界ランキング、Google Play Games の30個の実績",
+          "師匠ヴィクトルと学ぶ最初のチュートリアル仕事と、確率計算機付きの現場マニュアル"
         ],
         "ko": [
-          "해커, 금고털이, 운전수, 사기꾼까지, 기술과 특성과 약점을 가진 전문가를 고용하세요",
-          "며칠에 걸쳐 작전 계획: 정찰, 매수, 장비",
-          "은신, 기술, 힘, 속임수로 방마다 작전을 진행하며 실제 확률이 표시됩니다",
-          "전리품을 나누고, 크루의 충성심을 살피고, 수사망을 피하세요",
-          "작은 전당포부터 도시의 마지막 한탕까지 다양한 타깃",
-          "은퇴한 장물아비 빅토르와 함께하는 안내형 첫 작전",
-          "영어와 프랑스어 지원"
+          "유럽 전역의 48개 목표(보석상, 잘츠부르크 인근 소금 광산, 프랑크푸르트 데이터 벙커, 베네치아 가면무도회, 부다페스트, 암스테르담, 코트다쥐르 등)와 커리어를 마무리하는 5가지 마지막 한탕",
+          "8개 역할(해커, 금고털이, 드라이버, 사기꾼, 해결사, 침입 전문가, 폭파 전문가, 위조범)에 걸친 13명의 전문가 — 각자의 재능, 약점, 충성심",
+          "설계도 위에서 작전 준비: 정찰로 정보 수집, 일일 지시 배정, 30가지 장비 선택, 경찰 주목도 관리",
+          "잠입·기술·힘·사기 중 선택해 실제 성공 확률을 확인하며 방마다 돌파",
+          "40,000개 이상의 손수 쓴 텍스트 변주(야간 돌발 상황, 크루 대사, 보고서, 에필로그) — 10번의 작전 동안 같은 문장이 반복되지 않음",
+          "전리품을 공평하게 나눌지 보스 몫을 챙길지 결정하고 크루의 반응을 감당하라",
+          "이번 주 계약(모두 같은 작전·같은 크루·단 한 번의 점수 도전), 세계 순위표, Google Play 게임즈 업적 30종",
+          "스승 빅토르와 함께하는 첫 작전 가이드와 확률 계산기가 포함된 현장 매뉴얼"
         ],
         "pl": [
-          "Zatrudniaj specjalistów, od hakerów i kasiarzy po kierowców i oszustów, każdy z umiejętnościami, cechami i słabościami",
-          "Planuj każdą robotę przez kilka dni: rozpoznanie, łapówki i sprzęt",
-          "Rozgrywaj skok pokój po pokoju: Ukrycie, Technika, Siła lub Blef, z widocznymi prawdziwymi szansami",
-          "Dziel łup, pilnuj lojalności ekipy i nie przyciągaj uwagi",
-          "Cele od małego lombardu aż po ostatnią robotę w mieście",
-          "Pierwsza robota z przewodnikiem: Victorem, paserem na emeryturze",
-          "Po angielsku i francusku"
+          "48 celów w całej Europie — od lokalnego jubilera po kopalnię soli pod Salzburgiem, bunkier danych we Frankfurcie, bal maskowy w Wenecji, Budapeszt, Amsterdam i Lazurowe Wybrzeże — w tym 5 finałowych skoków kończących karierę",
+          "13 specjalistów w 8 rolach (haker, kasiarz, kierowca, oszust, siłacz, włamywacz, saper i fałszerz), każdy z własnymi talentami, wadami i lojalnością",
+          "Planuj każdy skok na planie budynku: zbieraj informacje, wydawaj rozkazy dnia, wybieraj spośród 30 elementów sprzętu i pilnuj presji policyjnej",
+          "Przeprowadzaj napad pomieszczenie po pomieszczeniu — Skrytością, Techniką, Siłą lub Podstępem — zawsze z widocznymi prawdziwymi szansami",
+          "Ponad 40 000 ręcznie napisanych wariantów tekstu (nocne dylematy, uwagi ekipy, raporty i epilogi), bez powtórek w ciągu 10 skoków",
+          "Podziel łup po równo albo zabierz lwią część — i zmierz się z reakcją ekipy",
+          "Kontrakt tygodnia (ten sam skok, ta sama ekipa, jedna oceniana próba), światowe rankingi i 30 osiągnięć w Grach Google Play",
+          "Pierwszy skok z przewodnikiem u boku mentora Victora oraz podręcznik terenowy z tabelami i kalkulatorem szans"
         ]
       },
       "facts": [
         {
           "key": "genre",
           "value": {
-            "en": "Turn-based heist, crew management",
-            "fr": "Casse au tour par tour, gestion d’équipe",
-            "es": "Atracos por turnos, gestión de banda",
-            "pt-BR": "Assaltos por turnos, gestão de equipe",
-            "de": "Rundenbasierter Heist, Crew-Management",
-            "it": "Colpo a turni, gestione della banda",
-            "ja": "ターン制強盗、クルー管理",
-            "ko": "턴제 강도, 크루 관리",
-            "pl": "Turowy skok, zarządzanie ekipą"
+            "en": "Turn-based heist roguelite, crew management",
+            "fr": "Braquage au tour par tour, roguelite, gestion d’équipe",
+            "es": "Atracos por turnos, roguelite, gestión de banda",
+            "pt-BR": "Assaltos por turnos, roguelite, gestão de equipe",
+            "de": "Rundenbasiertes Heist-Roguelite, Crew-Management",
+            "it": "Rapine a turni, roguelite, gestione della banda",
+            "ja": "ターン制強盗ローグライト、クルー管理",
+            "ko": "턴제 하이스트 로그라이트, 크루 관리",
+            "pl": "Turowy roguelite o skokach, zarządzanie ekipą"
+          }
+        },
+        {
+          "key": "content",
+          "value": {
+            "en": "48 heists (including 5 final heists), 13 specialists, 30 gear items, 40,000+ hand-written text variants",
+            "fr": "48 braquages (dont 5 coups finals), 13 spécialistes, 30 objets de matériel, plus de 40 000 variantes de textes",
+            "es": "48 atracos (5 golpes finales), 13 especialistas, 30 objetos de equipo, más de 40 000 variantes de texto",
+            "pt-BR": "48 assaltos (5 golpes finais), 13 especialistas, 30 itens de equipamento, mais de 40.000 variantes de texto",
+            "de": "48 Coups (davon 5 finale Coups), 13 Spezialisten, 30 Ausrüstungsgegenstände, über 40.000 Textvarianten",
+            "it": "48 colpi (di cui 5 finali), 13 specialisti, 30 oggetti, oltre 40.000 varianti di testo",
+            "ja": "48の強盗（最後の大仕事5種）、13人のスペシャリスト、30種の装備、40,000以上のテキストバリエーション",
+            "ko": "48개 작전(마지막 한탕 5종), 전문가 13명, 장비 30종, 40,000개 이상의 텍스트 변주",
+            "pl": "48 skoków (w tym 5 finałowych), 13 specjalistów, 30 elementów sprzętu, ponad 40 000 wariantów tekstu"
           }
         },
         {
@@ -914,13 +1062,13 @@
           "value": {
             "en": "Android 7.0 and later",
             "fr": "Android 7.0 et versions ultérieures",
-            "es": "Android 7.0 o posterior",
+            "es": "Android 7.0 y posteriores",
             "pt-BR": "Android 7.0 ou superior",
-            "de": "Android 7.0 oder neuer",
-            "it": "Android 7.0 o superiore",
-            "ja": "Android 7.0以降",
+            "de": "Android 7.0 und neuer",
+            "it": "Android 7.0 e versioni successive",
+            "ja": "Android 7.0 以降",
             "ko": "Android 7.0 이상",
-            "pl": "Android 7.0 i nowszy"
+            "pl": "Android 7.0 i nowsze"
           }
         },
         {
@@ -929,26 +1077,40 @@
             "en": "Portrait",
             "fr": "Portrait",
             "es": "Vertical",
-            "pt-BR": "Retrato (vertical)",
+            "pt-BR": "Retrato",
             "de": "Hochformat",
             "it": "Verticale",
             "ja": "縦画面",
             "ko": "세로 화면",
-            "pl": "Pionowa"
+            "pl": "Pionowy"
           }
         },
         {
           "key": "languages",
           "value": {
-            "en": "English, French",
-            "fr": "Anglais, français",
-            "es": "Inglés, francés",
-            "pt-BR": "Inglês, francês",
-            "de": "Englisch, Französisch",
-            "it": "Inglese, francese",
-            "ja": "英語、フランス語",
-            "ko": "영어, 프랑스어",
-            "pl": "Angielski, francuski"
+            "en": "English, French, Spanish, German, Italian (more languages in progress)",
+            "fr": "Anglais, français, espagnol, allemand, italien (autres langues en cours)",
+            "es": "Inglés, francés, español, alemán, italiano (más idiomas en curso)",
+            "pt-BR": "Inglês, francês, espanhol, alemão, italiano (outros idiomas em andamento)",
+            "de": "Englisch, Französisch, Spanisch, Deutsch, Italienisch (weitere Sprachen in Arbeit)",
+            "it": "Inglese, francese, spagnolo, tedesco, italiano (altre lingue in lavorazione)",
+            "ja": "英語、フランス語、スペイン語、ドイツ語、イタリア語（他言語も準備中）",
+            "ko": "영어, 프랑스어, 스페인어, 독일어, 이탈리아어 (추가 언어 준비 중)",
+            "pl": "Angielski, francuski, hiszpański, niemiecki, włoski (kolejne języki w przygotowaniu)"
+          }
+        },
+        {
+          "key": "age",
+          "value": {
+            "en": "13+ (year of birth checked at first launch)",
+            "fr": "13 ans et plus (année de naissance demandée au premier lancement)",
+            "es": "Mayores de 13 años (año de nacimiento comprobado al primer inicio)",
+            "pt-BR": "13 anos ou mais (ano de nascimento verificado na primeira abertura)",
+            "de": "Ab 13 Jahren (Geburtsjahr beim ersten Start abgefragt)",
+            "it": "13+ (anno di nascita richiesto al primo avvio)",
+            "ja": "13歳以上（初回起動時に生まれ年を確認）",
+            "ko": "만 13세 이상 (최초 실행 시 출생 연도 확인)",
+            "pl": "13+ (rok urodzenia sprawdzany przy pierwszym uruchomieniu)"
           }
         }
       ],
@@ -1214,6 +1376,141 @@
               "ja": "クララの肖像、偽造屋",
               "ko": "클라라의 초상, 위조범",
               "pl": "Portret Clary, fałszerki"
+            }
+          },
+          {
+            "src": "assets/games/one-last-heist/vera.webp",
+            "width": 320,
+            "height": 320,
+            "caption": {
+              "en": "Vera · cat burglar",
+              "fr": "Vera · monte-en-l’air",
+              "es": "Vera · ladrona acróbata",
+              "pt-BR": "Vera · escaladora",
+              "de": "Vera · Fassadenkletterin",
+              "it": "Vera · ladra acrobata",
+              "ja": "ヴェラ・猫泥棒",
+              "ko": "베라 · 침입 전문가",
+              "pl": "Vera · włamywaczka"
+            },
+            "alt": {
+              "en": "Portrait of Vera, cat burglar",
+              "fr": "Portrait de Vera, monte-en-l’air",
+              "es": "Retrato de Vera, ladrona acróbata",
+              "pt-BR": "Retrato de Vera, escaladora",
+              "de": "Porträt von Vera, Fassadenkletterin",
+              "it": "Ritratto di Vera, ladra acrobata",
+              "ja": "ヴェラの肖像、猫泥棒",
+              "ko": "베라의 초상, 침입 전문가",
+              "pl": "Portret Very, włamywaczki"
+            }
+          },
+          {
+            "src": "assets/games/one-last-heist/sal.webp",
+            "width": 320,
+            "height": 320,
+            "caption": {
+              "en": "Sal · driver",
+              "fr": "Sal · chauffeur",
+              "es": "Sal · conductor",
+              "pt-BR": "Sal · motorista",
+              "de": "Sal · Fahrer",
+              "it": "Sal · autista",
+              "ja": "サル・ドライバー",
+              "ko": "살 · 드라이버",
+              "pl": "Sal · kierowca"
+            },
+            "alt": {
+              "en": "Portrait of Sal, driver",
+              "fr": "Portrait de Sal, chauffeur",
+              "es": "Retrato de Sal, conductor",
+              "pt-BR": "Retrato de Sal, motorista",
+              "de": "Porträt von Sal, Fahrer",
+              "it": "Ritratto di Sal, autista",
+              "ja": "サルの肖像、ドライバー",
+              "ko": "살의 초상, 드라이버",
+              "pl": "Portret Sala, kierowcy"
+            }
+          },
+          {
+            "src": "assets/games/one-last-heist/delphine.webp",
+            "width": 320,
+            "height": 320,
+            "caption": {
+              "en": "Delphine · con artist",
+              "fr": "Delphine · manipulatrice",
+              "es": "Delphine · estafadora",
+              "pt-BR": "Delphine · golpista",
+              "de": "Delphine · Trickbetrügerin",
+              "it": "Delphine · truffatrice",
+              "ja": "デルフィーヌ・詐欺師",
+              "ko": "델핀 · 사기꾼",
+              "pl": "Delphine · oszustka"
+            },
+            "alt": {
+              "en": "Portrait of Delphine, con artist",
+              "fr": "Portrait de Delphine, manipulatrice",
+              "es": "Retrato de Delphine, estafadora",
+              "pt-BR": "Retrato de Delphine, golpista",
+              "de": "Porträt von Delphine, Trickbetrügerin",
+              "it": "Ritratto di Delphine, truffatrice",
+              "ja": "デルフィーヌの肖像、詐欺師",
+              "ko": "델핀의 초상, 사기꾼",
+              "pl": "Portret Delphine, oszustki"
+            }
+          },
+          {
+            "src": "assets/games/one-last-heist/mei.webp",
+            "width": 320,
+            "height": 320,
+            "caption": {
+              "en": "Mei · hacker",
+              "fr": "Mei · hackeuse",
+              "es": "Mei · hacker",
+              "pt-BR": "Mei · hacker",
+              "de": "Mei · Hackerin",
+              "it": "Mei · hacker",
+              "ja": "メイ・ハッカー",
+              "ko": "메이 · 해커",
+              "pl": "Mei · hakerka"
+            },
+            "alt": {
+              "en": "Portrait of Mei, hacker",
+              "fr": "Portrait de Mei, hackeuse",
+              "es": "Retrato de Mei, hacker",
+              "pt-BR": "Retrato de Mei, hacker",
+              "de": "Porträt von Mei, Hackerin",
+              "it": "Ritratto di Mei, hacker",
+              "ja": "メイの肖像、ハッカー",
+              "ko": "메이의 초상, 해커",
+              "pl": "Portret Mei, hakerki"
+            }
+          },
+          {
+            "src": "assets/games/one-last-heist/abe.webp",
+            "width": 320,
+            "height": 320,
+            "caption": {
+              "en": "Abe · safecracker",
+              "fr": "Abe · perceur de coffres",
+              "es": "Abe · reventador de cajas",
+              "pt-BR": "Abe · arrombador de cofres",
+              "de": "Abe · Tresorknacker",
+              "it": "Abe · scassinatore",
+              "ja": "エイブ・金庫破り",
+              "ko": "에이브 · 금고털이",
+              "pl": "Abe · kasiarz"
+            },
+            "alt": {
+              "en": "Portrait of Abe, safecracker",
+              "fr": "Portrait de Abe, perceur de coffres",
+              "es": "Retrato de Abe, reventador de cajas",
+              "pt-BR": "Retrato de Abe, arrombador de cofres",
+              "de": "Porträt von Abe, Tresorknacker",
+              "it": "Ritratto di Abe, scassinatore",
+              "ja": "エイブの肖像、金庫破り",
+              "ko": "에이브의 초상, 금고털이",
+              "pl": "Portret Abego, kasiarza"
             }
           }
         ]

@@ -80,17 +80,19 @@ const layout = g?.gallery?.layout ? " " + g.gallery.layout : "";
 {kind === "game" && g.carousel && <Fragment><p class="crumb"><a href={url("games", lang)}>{t(lang, "back_games")}</a></p>
 <div class="game-head"><img src={`/${g.icon}`} alt={loc(g.name, lang)} width="120" height="120">
 <div><h1 style="margin:0">{loc(g.name, lang)}</h1><p class="sub">{loc(g.subtitle, lang)}</p><p><span class={`badge ${g.status ?? "coming_soon"}`}>{badgeText(g, lang)}</span></p></div></div>
-<p class="punch small">{loc(g.hero_tagline, lang).split("\n").map((l: string) => <span>{l}</span>)}</p>
+{g.hero_tagline && <p class="punch small">{loc(g.hero_tagline, lang).split("\n").map((l: string) => <span>{l}</span>)}</p>}
 <Carousel g={g} lang={lang} />
 <p class="lead">{loc(g.description, lang)[0]}</p>
-<div class="ctas"><PlayGet g={g} lang={lang} qr={true} /><a class="btn" href="#trailer">▶ {t(lang, "cta_trailer")}</a></div>
-<Prisons g={g} lang={lang} />
-<Trailer g={g} lang={lang} />
-<div class="ctas"><PlayBadge g={g} lang={lang} /></div>
+{g.slug !== "sentence" && loc(g.description, lang).slice(1).map((x: string) => <p>{x}</p>)}
+{(store || g.trailer) && <div class="ctas">{store && <PlayGet g={g} lang={lang} qr={true} />}{g.trailer && <a class="btn" href="#trailer">▶ {t(lang, "cta_trailer")}</a>}</div>}
+{g.prisons && <Prisons g={g} lang={lang} />}
+{g.trailer && <Trailer g={g} lang={lang} />}
+{store && <div class="ctas"><PlayBadge g={g} lang={lang} /></div>}
 <Newsletter lang={lang} />
 <h2>{t(lang, "features")}</h2><ul class="feat">{loc(g.features, lang).map((x: string) => <li>{x}</li>)}</ul>
+{g.slug !== "sentence" && g.gallery && <Fragment><h2>{t(lang, g.gallery.title)}</h2><div class={`gallery${layout}`}>{g.gallery.images.map((im: any) => <figure><img src={`/${im.src}`} alt={loc(im.alt, lang)} width={im.width} height={im.height} loading="lazy"><figcaption>{loc(im.caption, lang)}</figcaption></figure>)}</div></Fragment>}
 <details class="more-info card"><summary>{t(lang, "more_info")}</summary>{g.facts && <Fragment><h3>{t(lang, "key_facts")}</h3><dl class="facts-dl">{g.facts.map((f: any) => <Fragment><dt>{t(lang, "fact_" + f.key)}</dt><dd>{loc(f.value, lang)}</dd></Fragment>)}<dt>{t(lang, "fact_status")}</dt><dd>{statusText(g, lang)}</dd></dl></Fragment>}<Fragment set:html={details} /></details>
-<p class="muted"><a href={url("press", lang)}>{t(lang, "press_title")} →</a></p>
+{g.slug === "sentence" && <p class="muted"><a href={url("press", lang)}>{t(lang, "press_title")} →</a></p>}
 <h2>{t(lang, "legal_docs")}</h2><p class="muted">{t(lang, gameDocs.length ? "game_legal_docs_note" : "legal_docs_note")}</p><div class="links">{gameDocs.map((d) => <a href={url(`${gameKey}:${d}`, lang)}>{t(lang, d)} — {loc(g.name, lang)}</a>)}{["privacy", "terms", "legal"].filter((k) => !gameDocs.includes(k)).map((k) => <a href={url(k, lang)}>{t(lang, k)}</a>)}</div></Fragment>}
 {kind === "game" && !g.carousel && <Fragment><p class="crumb"><a href={url("games", lang)}>{t(lang, "back_games")}</a></p>
 <div class="game-head"><img src={`/${g.icon}`} alt={loc(g.name, lang)} width="120" height="120">
