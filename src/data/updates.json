@@ -2,6 +2,143 @@
   "game": "sentence",
   "releases": [
     {
+      "version": "1.1.0",
+      "date": {
+        "fr": "23 décembre 2026",
+        "en": "December 23, 2026",
+        "de": "23. Dezember 2026",
+        "es": "23 de diciembre de 2026",
+        "it": "23 dicembre 2026",
+        "ja": "2026年12月23日",
+        "ko": "2026년 12월 23일",
+        "pl": "23 grudnia 2026",
+        "pt-BR": "23 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Le Défi de la semaine à Val-Givre et les thèmes des fêtes",
+        "en": "The Weekly Challenge at Val-Givre and the holiday themes",
+        "de": "Die Wochenherausforderung in Val-Givre und die Festtagsthemen",
+        "es": "El Desafío semanal en Val-Givre y los temas festivos",
+        "it": "La Sfida settimanale a Val-Givre e i temi delle feste",
+        "ja": "ヴァル＝ジーヴルの週間チャレンジと季節のテーマ",
+        "ko": "발지브르 주간 챌린지와 명절 테마",
+        "pl": "Wyzwanie tygodnia w Val-Givre i świąteczne motywy",
+        "pt-BR": "O Desafio Semanal em Val-Givre e os temas festivos"
+      },
+      "items": {
+        "fr": [
+          "Le Défi de la semaine ouvre gratuitement les portes du Centre de Haute Montagne de Val-Givre, une prison sous la neige. Chaque lundi, un nouveau défi commence, avec l’un des 4 lots de 200 cartes qui tournent d’une semaine à l’autre (800 cartes dédiées).",
+          "Tous les joueurs reçoivent le même tirage : même prison, même ordre de cartes, essais illimités. Le but est de survivre le plus longtemps possible, jusqu’au 200e jour.",
+          "Chaque semaine, une règle spéciale change les équilibres, comme le Blizzard, qui aggrave les pertes de moral, ou le Rationnement, qui fait fondre la cantine.",
+          "Tu incarnes un personnage imposé, le détenu ou la détenue du convoi, et les personnages rencontrés changent au fil des semaines : 5 versions par rôle, pour 20 semaines sans revoir la même distribution.",
+          "Un classement hebdomadaire compare ton meilleur score à celui des autres joueurs.",
+          "Les récompenses se récupèrent dans le menu Cadeaux : des jokers aux paliers de 50 et 100 jours, ainsi que des jokers et une couronne pour les trois premiers du classement.",
+          "Six nouveaux succès Google Play Jeux sont consacrés au Défi de la semaine.",
+          "À Val-Givre, un habillage givré reste présent en permanence.",
+          "Tout au long de l’année, les thèmes des fêtes et des saisons habillent le menu principal, les fenêtres et l’encadré des jauges en partie normale, selon la date locale de ton téléphone : Noël, Nouvel An, Nouvel An lunaire, Saint-Valentin, Carnaval, Saint-Patrick, Printemps, Pâques, Été, Fête des Mères, Fête des Pères, Automne, Halloween, Thanksgiving et les fêtes nationales de 36 pays."
+        ],
+        "en": [
+          "The free Weekly Challenge opens the gates of the Val-Givre High Mountain Center, a prison under the snow. A new challenge starts every Monday, with one of 4 packs of 200 cards that rotate from week to week (800 dedicated cards).",
+          "Every player gets the same draw: same prison, same card order, unlimited attempts. The goal is to survive as long as possible, up to day 200.",
+          "Each week, a special rule shifts the balance, such as the Blizzard, which makes morale losses worse, or Rationing, which drains your canteen.",
+          "You play an assigned character, the Convoy Inmate, and the characters you meet change over the weeks: 5 versions per role, giving 20 weeks without seeing the same cast again.",
+          "A weekly leaderboard compares your best score with those of other players.",
+          "Rewards are collected in the Gifts menu: jokers at the 50-day and 100-day milestones, plus jokers and a crown for the top three on the leaderboard.",
+          "Six new Google Play Games achievements are dedicated to the Weekly Challenge.",
+          "At Val-Givre, a frost theme stays on permanently.",
+          "Throughout the year, holiday and seasonal themes dress up the main menu, the windows and the gauges box in normal games, following your phone’s local date: Christmas, New Year, Lunar New Year, Valentine’s Day, Carnival, St. Patrick’s Day, Spring, Easter, Summer, Mother’s Day, Father’s Day, Autumn, Halloween, Thanksgiving and the national days of 36 countries."
+        ],
+        "de": [
+          "Die kostenlose Wochenherausforderung öffnet die Tore des Hochgebirgszentrums Val-Givre, eines Gefängnisses im Schnee. Jeden Montag beginnt eine neue Herausforderung mit einem von 4 Paketen zu je 200 Karten, die von Woche zu Woche wechseln (800 eigene Karten).",
+          "Alle Spieler erhalten dieselbe Kartenfolge: gleiches Gefängnis, gleiche Reihenfolge, unbegrenzte Versuche. Ziel ist es, so lange wie möglich zu überleben, bis zum 200. Tag.",
+          "Jede Woche verändert eine besondere Regel das Gleichgewicht, etwa der Schneesturm, der Moralverluste verstärkt, oder die Rationierung, die die Kantine schrumpfen lässt.",
+          "Du spielst eine vorgegebene Figur, den Konvoi-Häftling, und die Figuren, denen du begegnest, wechseln im Laufe der Wochen: 5 Versionen pro Rolle, also 20 Wochen ohne dieselbe Besetzung.",
+          "Eine wöchentliche Rangliste vergleicht dein bestes Ergebnis mit dem der anderen Spieler.",
+          "Belohnungen holst du im Geschenke-Menü ab: Joker bei den Etappen von 50 und 100 Tagen sowie Joker und eine Krone für die ersten drei Plätze der Rangliste.",
+          "Sechs neue Google Play Spiele-Erfolge sind der Wochenherausforderung gewidmet.",
+          "In Val-Givre bleibt ein Frost-Design dauerhaft erhalten.",
+          "Das ganze Jahr über schmücken Fest- und Saisonthemen das Hauptmenü, die Fenster und in normalen Partien den Kasten der Anzeigen, passend zum lokalen Datum deines Handys: Weihnachten, Neujahr, Mondneujahr, Valentinstag, Karneval, St. Patrick’s Day, Frühling, Ostern, Sommer, Muttertag, Vatertag, Herbst, Halloween, Thanksgiving und die Nationalfeiertage von 36 Ländern."
+        ],
+        "es": [
+          "El Desafío semanal abre gratuitamente las puertas del Centro de Alta Montaña de Val-Givre, una prisión bajo la nieve. Cada lunes empieza un nuevo desafío, con uno de los 4 lotes de 200 cartas que se alternan de una semana a otra (800 cartas dedicadas).",
+          "Todos los jugadores reciben el mismo orden de cartas: misma prisión, misma secuencia, intentos ilimitados. El objetivo es sobrevivir el mayor tiempo posible, hasta el día 200.",
+          "Cada semana, una regla especial cambia el equilibrio, como la tormenta de nieve, que agrava las pérdidas de moral, o el Racionamiento, que reduce la cantina.",
+          "Encarnas a un personaje impuesto, el detenido o la detenida del convoy, y los personajes que encuentras cambian con el paso de las semanas: 5 versiones por rol, para 20 semanas sin repetir reparto.",
+          "Una clasificación semanal compara tu mejor puntuación con la de los demás jugadores.",
+          "Las recompensas se recogen en el menú Regalos: comodines al llegar a los 50 y 100 días, además de comodines y una corona para los tres primeros de la clasificación.",
+          "Seis nuevos logros de Google Play Juegos están dedicados al Desafío semanal.",
+          "En Val-Givre, un tema de escarcha permanece siempre.",
+          "A lo largo del año, los temas festivos y de temporada visten el menú principal, las ventanas y el recuadro de los indicadores en las partidas normales, según la fecha local de tu teléfono: Navidad, Año Nuevo, Año Nuevo Lunar, San Valentín, Carnaval, San Patricio, Primavera, Pascua, Verano, Día de la Madre, Día del Padre, Otoño, Halloween, Acción de Gracias y los días nacionales de 36 países."
+        ],
+        "it": [
+          "La Sfida settimanale apre gratuitamente le porte del Centro di Alta Montagna di Val-Givre, un carcere sotto la neve. Ogni lunedì inizia una nuova sfida, con uno dei 4 lotti da 200 carte che si alternano di settimana in settimana (800 carte dedicate).",
+          "Tutti i giocatori ricevono lo stesso ordine di carte: stesso carcere, stessa sequenza, tentativi illimitati. L’obiettivo è sopravvivere il più a lungo possibile, fino al 200º giorno.",
+          "Ogni settimana una regola speciale cambia gli equilibri, come la Bufera di neve, che aggrava le perdite di morale, o il Razionamento, che fa calare la cantina.",
+          "Interpreti un personaggio imposto, il detenuto o la detenuta del convoglio, e i personaggi che incontri cambiano nel corso delle settimane: 5 versioni per ruolo, per 20 settimane senza rivedere lo stesso cast.",
+          "Una classifica settimanale confronta il tuo miglior punteggio con quello degli altri giocatori.",
+          "Le ricompense si ritirano nel menu Regali: jolly alle soglie dei 50 e dei 100 giorni, oltre a jolly e una corona per i primi tre della classifica.",
+          "Sei nuovi obiettivi di Google Play Giochi sono dedicati alla Sfida settimanale.",
+          "A Val-Givre un tema gelo resta presente in modo permanente.",
+          "Durante tutto l’anno, i temi delle feste e delle stagioni decorano il menu principale, le finestre e il riquadro degli indicatori nelle partite normali, secondo la data locale del telefono: Natale, Capodanno, Capodanno lunare, San Valentino, Carnevale, San Patrizio, Primavera, Pasqua, Estate, Festa della Mamma, Festa del Papà, Autunno, Halloween, Ringraziamento e le feste nazionali di 36 paesi."
+        ],
+        "ja": [
+          "無料の週間チャレンジで、雪に閉ざされた高地刑務所「ヴァル＝ジーヴル」の門が開きます。毎週月曜日に新しいチャレンジが始まり、週ごとに入れ替わる200枚×4パック（専用カード計800枚）のいずれかが使われます。",
+          "すべてのプレイヤーに同じカード順が配られます。同じ刑務所、同じ順番で、挑戦回数は無制限。目指すのはできるだけ長く、最長200日目まで生き延びることです。",
+          "毎週、特別ルールがバランスを変えます。たとえば気力の減少が大きくなる「ブリザード」や、水筒が減っていく「配給」などです。",
+          "プレイヤーは固定キャラクター「護送車の囚人」を演じ、出会う人物たちは週を追って変わります。各役割に5バージョンあり、20週間同じ顔ぶれが続きません。",
+          "週間ランキングで、自分のベストスコアをほかのプレイヤーと比べられます。",
+          "報酬はギフトメニューで受け取ります。50日目と100日目の到達時にはジョーカー、ランキング上位3位までにはジョーカーと王冠が贈られます。",
+          "週間チャレンジのために、Google Play Games の実績が6つ追加されました。",
+          "ヴァル＝ジーヴルでは、氷霜のテーマが常に表示されます。",
+          "年間を通じて、スマートフォンの現地日付に合わせて、祝祭や季節のテーマがメインメニュー、ウィンドウ、そして通常プレイ時のゲージ欄を彩ります。クリスマス、新年、旧正月、バレンタインデー、カーニバル、聖パトリックの日、春、イースター、夏、母の日、父の日、秋、ハロウィン、感謝祭、そして36か国の祝日です。"
+        ],
+        "ko": [
+          "무료 주간 챌린지가 눈 덮인 고산 교도소 발지브르의 문을 엽니다. 매주 월요일 새로운 챌린지가 시작되며, 주마다 번갈아 바뀌는 200장짜리 4개 팩(전용 카드 총 800장) 중 하나가 사용됩니다.",
+          "모든 플레이어에게 같은 카드 순서가 주어집니다. 같은 교도소, 같은 순서로 도전 횟수는 무제한입니다. 목표는 가능한 한 오래, 최대 200일째까지 살아남는 것입니다.",
+          "매주 특별 규칙이 균형을 바꿉니다. 예를 들어 사기 감소를 키우는 눈보라나 수통을 줄어들게 하는 배급이 있습니다.",
+          "플레이어는 고정 캐릭터인 호송차 수감자로 플레이하며, 만나는 인물들은 주가 지나면서 바뀝니다. 역할마다 5가지 버전이 있어 20주 동안 같은 출연진을 다시 만나지 않습니다.",
+          "주간 순위표에서 자신의 최고 점수를 다른 플레이어와 비교할 수 있습니다.",
+          "보상은 선물함에서 받습니다. 50일째와 100일째에 도달하면 조커를, 순위표 상위 3위까지는 조커와 왕관을 받습니다.",
+          "주간 챌린지를 위한 Google Play 게임즈 업적 6종이 추가되었습니다.",
+          "발지브르에서는 서리 테마가 항상 유지됩니다.",
+          "일 년 내내 휴대전화의 현지 날짜에 맞춰 명절과 계절 테마가 메인 메뉴, 창, 그리고 일반 플레이의 게이지 상자를 꾸밉니다. 크리스마스, 새해, 설날, 발렌타인데이, 카니발, 성 패트릭의 날, 봄, 부활절, 여름, 어머니의 날, 아버지의 날, 가을, 할로윈, 추수감사절, 그리고 36개국의 국경일입니다."
+        ],
+        "pl": [
+          "Darmowe Wyzwanie tygodnia otwiera bramy wysokogórskiego zakładu Val-Givre, więzienia pod śniegiem. W każdy poniedziałek zaczyna się nowe wyzwanie z jednym z 4 zestawów po 200 kart, które zmieniają się z tygodnia na tydzień (800 dedykowanych kart).",
+          "Wszyscy gracze dostają ten sam układ kart: to samo więzienie, ta sama kolejność, nieograniczona liczba prób. Celem jest przetrwać jak najdłużej, aż do 200. dnia.",
+          "Co tydzień specjalna zasada zmienia równowagę, na przykład Zamieć, która zwiększa straty morale, albo Racjonowanie, przez które kurczy się stołówka.",
+          "Grasz narzuconą postacią, więźniem lub więźniarką z konwoju, a spotykane postacie zmieniają się z tygodnia na tydzień: 5 wersji każdej roli, czyli 20 tygodni bez powtarzania tej samej obsady.",
+          "Tygodniowy ranking porównuje twój najlepszy wynik z wynikami innych graczy.",
+          "Nagrody odbierasz w menu Prezenty: jokery za osiągnięcie 50 i 100 dni, a także jokery i koronę dla pierwszej trójki rankingu.",
+          "Sześć nowych osiągnięć Google Play Games jest poświęconych Wyzwaniu tygodnia.",
+          "W Val-Givre motyw szronu pozostaje na stałe.",
+          "Przez cały rok świąteczne i sezonowe motywy zdobią menu główne, okna oraz ramkę wskaźników w zwykłych rozgrywkach, zgodnie z lokalną datą telefonu: Boże Narodzenie, Nowy Rok, Księżycowy Nowy Rok, Walentynki, Karnawał, Dzień św. Patryka, Wiosna, Wielkanoc, Lato, Dzień Matki, Dzień Ojca, Jesień, Halloween, Święto Dziękczynienia i święta narodowe 36 krajów."
+        ],
+        "pt-BR": [
+          "O Desafio Semanal abre gratuitamente as portas do Centro de Alta Montanha de Val-Givre, uma prisão sob a neve. Toda segunda-feira começa um novo desafio, com um dos 4 lotes de 200 cartas que se alternam de uma semana para outra (800 cartas dedicadas).",
+          "Todos os jogadores recebem a mesma sequência de cartas: mesma prisão, mesma ordem, tentativas ilimitadas. O objetivo é sobreviver o máximo possível, até o 200º dia.",
+          "A cada semana, uma regra especial muda os equilíbrios, como a Nevasca, que agrava as perdas de moral, ou o Racionamento, que faz a cantina diminuir.",
+          "Você joga com um personagem imposto, o detento ou a detenta do comboio, e os personagens encontrados mudam ao longo das semanas: 5 versões por papel, garantindo 20 semanas sem repetir o elenco.",
+          "Um ranking semanal compara sua melhor pontuação com a dos outros jogadores.",
+          "As recompensas são resgatadas no menu Presentes: coringas ao chegar aos 50 e aos 100 dias, além de coringas e uma coroa para os três primeiros do ranking.",
+          "Seis novas conquistas do Google Play Games são dedicadas ao Desafio Semanal.",
+          "Em Val-Givre, um tema de geada permanece sempre.",
+          "Ao longo do ano, os temas festivos e sazonais decoram o menu principal, as janelas e o quadro dos medidores nas partidas normais, conforme a data local do seu celular: Natal, Ano Novo, Ano Novo Lunar, Dia dos Namorados, Carnaval, Dia de São Patrício, Primavera, Páscoa, Verão, Dia das Mães, Dia dos Pais, Outono, Halloween, Ação de Graças e os dias nacionais de 36 países."
+        ]
+      },
+      "tag": {
+        "fr": "Dernière version",
+        "en": "Latest",
+        "de": "Aktuell",
+        "es": "Última versión",
+        "it": "Ultima versione",
+        "ja": "最新",
+        "ko": "최신",
+        "pl": "Najnowsza",
+        "pt-BR": "Mais recente"
+      }
+    },
+    {
       "version": "1.0.15",
       "date": {
         "fr": "16 décembre 2026",
@@ -80,17 +217,6 @@
           "Os detentos exclusivos das outras prisões agora aparecem diretamente na tela de escolha de personagem.",
           "Melhorias de texto e clareza em várias cartas nos 9 idiomas."
         ]
-      },
-      "tag": {
-        "fr": "Dernière version",
-        "en": "Latest",
-        "de": "Aktuell",
-        "es": "Última versión",
-        "it": "Ultima versione",
-        "ja": "最新",
-        "ko": "최신",
-        "pl": "Najnowsza",
-        "pt-BR": "Mais recente"
       }
     },
     {

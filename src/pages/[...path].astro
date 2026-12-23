@@ -61,7 +61,7 @@ const layout = g?.gallery?.layout ? " " + g.gallery.layout : "";
 </article>)}</div>
 <div class="ctas"><PlayBadge g={sg} lang={lang} /><a class="btn" href={url("game:sentence", lang)}>{loc(sg.name, lang)}</a></div>
 </Fragment>; })()}
-{kind === "press" && (() => { const sg = GAMES.find((x: any) => x.slug === "sentence"); const facts = Object.fromEntries(sg.facts.map((f: any) => [f.key, loc(f.value, lang)])); const l2 = pressLang(lang); const sl = pressShotsLang(lang); const shotKeys = ["title","card","verdict","card2","loss","woman","win","leaderboard"]; const shotAlts = t(lang, "press_shot_alt"); const shotsList = shotKeys.map((k) => ({ src: `/press/shots/${sl}/sentence-${sl}-${k}.jpg`, alt: shotAlts[k] })); return <Fragment>
+{kind === "press" && (() => { const sg = GAMES.find((x: any) => x.slug === "sentence"); const facts = Object.fromEntries(sg.facts.map((f: any) => [f.key, loc(f.value, lang)])); const l2 = pressLang(lang); const sl = pressShotsLang(lang); const shotKeys = ["title","weekly","card","verdict","card2","loss","woman","win","leaderboard"]; const shotAlts = t(lang, "press_shot_alt"); const shotsList = shotKeys.map((k) => ({ src: `/press/shots/${sl}/sentence-${sl}-${k}.jpg`, alt: shotAlts[k] })); return <Fragment>
 <h1>{t(lang, "press_title")} — {loc(sg.name, lang)}</h1><p class="lead">{t(lang, "press_intro")}</p>
 <p class="ctas"><a class="btn gold" href={`/press/sentence-press-kit-${l2}.zip`} download>{t(lang, "dl_kit")}</a><PlayBadge g={sg} lang={lang} /></p>
 <div class="card"><h2 class="inline">{t(lang, "fact_sheet")}</h2><dl class="facts-dl">
