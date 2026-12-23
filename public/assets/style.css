@@ -270,7 +270,7 @@ html:not([data-pq-consent]) body,html[data-pq-banner="open"] body{padding-bottom
 .nav-toggle{display:none}
 @media (max-width:799px){
  /* With JS, up to 799px (below that the full desktop header overlaps the logo, worst in Polish): one row =
-    logo (left), language dropdown, hamburger (right). Links open in a panel. */
+    logo with full wordmark (left), globe-only language button, hamburger (right). Links open in a panel. */
  html.nav-js header.top{flex-wrap:nowrap}
  html.nav-js header.top{display:grid;grid-template-columns:1fr auto auto;grid-template-areas:"brand lang toggle";align-items:center;column-gap:10px;row-gap:0;position:relative}
  html.nav-js header.top .brand{grid-area:brand;justify-self:start}
@@ -298,13 +298,28 @@ html:not([data-pq-consent]) body,html[data-pq-banner="open"] body{padding-bottom
  .nav-bars span{transition:none}
  html.nav-js header.top.nav-open nav.menu{animation:none}
 }
-/* Small screens: the logo keeps only the quill icon, so logo + language code + hamburger fit on one row. */
-@media (max-width:519px){
- html.nav-js header.top .brand-word{display:none}
-}
 /* No JavaScript between 641px and 799px: the hamburger cannot work, so the links move to their own row
    under the logo instead of overlapping it (the live layout overlapped here). */
 @media (min-width:641px) and (max-width:799px){
  html:not(.nav-js) header.top{flex-wrap:wrap;row-gap:8px}
  html:not(.nav-js) header.top nav.menu{order:3;flex-basis:100%;margin-left:-8px}
+}
+/* Hamburger mode: the language selector shows only the globe, in its bordered pill. The current language
+   stays available to screen readers through the summary's aria-label ("Langue : Français"). */
+@media (max-width:799px){
+ html.nav-js header.top .lang-drop summary > span,html.nav-js header.top .lang-drop summary .chev{display:none}
+ html.nav-js header.top .lang-drop summary{width:44px;min-width:44px;padding:6px 0;justify-content:center;gap:0}
+ html.nav-js header.top .lang-drop .globe{width:18px;height:18px}
+ html.nav-js header.top{column-gap:8px}
+ html.nav-js header.top .brand{gap:10px}
+}
+/* Narrowest phones: the full wordmark is kept but scaled down slightly so it fits next to the globe and hamburger. */
+@media (max-width:359px){
+ html.nav-js header.top .brand-word{height:13px}
+ html.nav-js header.top .brand{gap:8px}
+ html.nav-js header.top .brand-icon{width:34px;height:34px}
+}
+/* Long unbreakable words (e.g. German compounds on the updates page) must not widen the page on small screens. */
+@media (max-width:480px){
+ .upd-title,.upd-list li,.upd-summary{overflow-wrap:anywhere;hyphens:auto}
 }
