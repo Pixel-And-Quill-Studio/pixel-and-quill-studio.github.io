@@ -1,112 +1,74 @@
-# Pixel & Quill Studio website
+# Site web — Pixel & Quill Studio
 
-Source of **https://pixelandquillstudio.com/**, the website of Pixel & Quill Studio, a mobile game studio based in Paris. Built with [Astro](https://astro.build/) and deployed to GitHub Pages by GitHub Actions (`.github/workflows/deploy.yml`) on every push to `main`. The repository contains only sources; no generated HTML is committed.
+Site statique du studio [Pixel & Quill Studio](https://pixelandquillstudio.com), construit avec **Astro** et **SCSS** en 9 langues (anglais à la racine `/`, français sous `/fr/`, plus `de`, `es`, `it`, `ja`, `ko`, `pl`, `pt-br`).
 
-## Sources
+## Arborescence du projet
 
-| Path | Content |
-|---|---|
-| `src/data/site.json` | Studio identity (name, address, email, phone), tagline, about text, founder note and the list of languages |
-| `src/data/games.json` | The games, one entry per game |
-| `src/data/i18n/<lang>.json` | Interface strings (menus, labels, buttons); a missing key falls back to English |
-| `src/data/content/legal/<doc>.<lang>.md` | Studio-wide legal notice, privacy policy and terms of use (all games) |
-| `src/data/content/games/<slug>.<lang>.md` | Game-specific details: age, services used, purchases, credits |
-| `src/data/content/games/<slug>/<doc>.<lang>.md` | Game-specific privacy policy / terms (see `legal_docs`) |
-| `public/assets/` | Stylesheet, fonts (SIL OFL 1.1), logos, game icons and screenshots (served as-is at `/assets/…`) |
-| `public/CNAME` | GitHub Pages custom domain |
-| `src/lib/site.ts` | Data loading, URL scheme, page list, legacy redirects, language-detection script |
-| `src/layouts/Layout.astro` | Page shell: head (canonical, hreflang, Open Graph, JSON-LD, Facebook verification), header, language switcher, footer |
-| `src/components/` | Game card, games grid, legal "French version is binding" note |
-| `src/pages/[...path].astro` | Every regular page in every language |
-| `src/pages/404.astro`, `[legacy].html.ts`, `[dir]/[legacy].html.ts`, `sitemap.xml.ts`, `robots.txt.ts` | 404 page, old-URL redirect stubs, sitemap, robots.txt |
-
-## Editing content
-
-- **Texts on the pages**: interface strings are in `src/data/i18n/<lang>.json`; the studio texts (tagline, about, founder note) and contact details are in `src/data/site.json`; game texts are in `src/data/games.json`.
-- **Legal documents**: edit `src/data/content/legal/<doc>.<lang>.md` (Markdown). Keep them identical to the legal texts bundled in the games. The French version is the binding one.
-- **Images**: put them in `public/assets/` and reference them as `assets/...` in `games.json`.
-- Push to `main`: the site is rebuilt and published automatically in about a minute.
-
-## URL structure
-
-| Page | English (default) | Other languages |
-|---|---|---|
-| Home | `/` | `/fr/` |
-| Games | `/games/` | `/fr/games/` |
-| A game | `/<slug>/` | `/fr/<slug>/` |
-| Contact | `/contact/` | `/fr/contact/` |
-| Legal notice | `/legal-notice/` | `/fr/legal-notice/` |
-| Privacy policy | `/privacy/` | `/fr/privacy/` |
-| Terms of use | `/terms/` | `/fr/terms/` |
-
-Published languages: English (no prefix), French `/fr/`, Spanish `/es/`, Brazilian Portuguese `/pt-br/`, German `/de/`, Italian `/it/`, Japanese `/ja/`, Korean `/ko/` and Polish `/pl/`; every page above exists under each prefix. Game pages live at `/<slug>/` (for example `/sentence/`, `/one-last-heist/`).
-
-In the translated legal documents (every language except French and English), a note (`legal_binding_note` in `i18n/<code>.json`) states that only the French version is legally binding and links to it.
-
-Every page lists its translations with `hreflang` links plus `x-default` (English). Old URLs from the first version of the site (`en.html`, `jeux/`, `contact.html`, `mentions-legales.html`, `sentence/privacy-fr.html`, etc.) are kept as redirect stubs to their new location.
-
-## Language selection
-
-1. A language chosen with the switcher is saved in the browser (`localStorage`, key `pq-lang`) and always wins.
-2. Otherwise, on English pages only, the browser languages (`navigator.languages`) are checked in order. The first supported one decides: `fr*` goes to `/fr/…`, `es*` to `/es/…`, `pt*` to `/pt-br/…`, `de*` to `/de/…`, `it*` to `/it/…`, `ja*` to `/ja/…`, `ko*` to `/ko/…` and `pl*` to `/pl/…`; any other language stays in English.
-3. Otherwise the page stays in English.
-
-Search crawlers and social-preview bots are not redirected, so they can index every language from the URL they request. Visitors still get the language-detection behaviour above. No cookie is set and nothing is sent to a server.
-
-Each page has a self-referencing canonical in its own language, `hreflang` alternates for all nine locales plus `x-default` (English), and the sitemap lists the same alternates (`xhtml:link`). Home titles and meta descriptions are unique per language. Structured data (`Organization`, `WebSite`, and `VideoGame`/`SoftwareApplication` for the games) is emitted as JSON-LD. There is no Google Search Console verification file or meta tag in this repository; the domain is verified in Search Console with a DNS TXT record when that is set up.
-
-## Publishing a new language
-
-1. Add `i18n/<code>.json` (copy `i18n/en.json` and translate it).
-2. Add `content/legal/*.<code>.md` and `content/games/<slug>.<code>.md`; untranslated files fall back to English.
-3. Add the `<code>` texts to `site.json` (`tagline`, `about`) and `games.json` (`name`, `subtitle`, `pitch`, `description`, `features`).
-4. Set `"published": true` for the language in `src/data/site.json`, then push.
-
-Screenshots (`assets/games/sentence/shots/<lang>/`), trailers (`trailer-<lang>.mp4`), press kits (`public/press/sentence-press-kit-<lang>.zip`) and share images (`og-<lang>.png`) fall back to the English files when a language has none (`shot()`, `pressLang()`, `pressShotsLang()`, `ogImage()` in `src/lib/site.ts`). Japanese, Korean and Polish have localized screenshots, press-page stills, trailers, press kits and share images.
-
-Polish: Allerta Stencil has no ą ć ę ń ś ź ż or „, so `style.css` adds `SentenceStencil-Regular.ttf` (a renamed, OFL-modified Allerta Stencil with those glyphs, the same file as in the game) as a per-glyph fallback limited by `unicode-range`. Every legal page (studio legal notice, privacy and terms, and the One Last Heist privacy and terms) has a Polish translation.
-
-Japanese and Korean: the display fonts (Playfair SC, Allerta Stencil) have no CJK glyphs, so `style.css` adds `:lang(ja)` / `:lang(ko)` fallbacks to system CJK fonts and drops letter-spacing and uppercase. `tools/make_og.py` needs a CJK font for `og-ja.png` / `og-ko.png` (see the script header).
-
-## Build
-
-Requires Node.js 22.23 or later (CI uses Node 24).
-
-```sh
-npm ci
-npm run dev       # live preview at http://localhost:4321/
-npm run build     # static output in dist/ (not committed)
-npm run preview   # serve dist/
+```text
+.
+├── astro.config.mjs         # Configuration Astro
+├── public/                  # Fichiers servis tels quels (polices, images, badges, kit presse, CNAME)
+│   ├── assets/              # Polices (.ttf), logos, visuels de jeux, badges Google Play
+│   └── press/               # Archives ZIP, captures, trailers et flyers du kit presse
+└── src/
+    ├── data/                # Tous les contenus et textes du site (aucun HTML à dupliquer)
+    │   ├── site.json        # Identité du studio, réseaux sociaux, liste des langues
+    │   ├── games.json       # Fiches des jeux (Sentence, One Last Heist, ...)
+    │   ├── updates.json     # Historique des versions (page Nouveautés)
+    │   ├── newsletter.json  # Configuration du formulaire Brevo
+    │   ├── i18n/<lang>.json # Textes d'interface (1 fichier JSON par langue)
+    │   └── content/
+    │       ├── legal/       # Mentions légales, confidentialité, CGU du studio (.md)
+    │       └── games/       # Détails et textes légaux propres à chaque jeu (.md)
+    ├── layouts/
+    │   └── Layout.astro     # Gabarit commun : <head>, en-tête, menu, sélecteur de langue, pied de page
+    ├── pages/
+    │   ├── [...lang]/       # 1 fichier par type de page (généré pour les 9 langues)
+    │   │   ├── index.astro        # Accueil
+    │   │   ├── games.astro        # Liste des jeux
+    │   │   ├── updates.astro      # Nouveautés
+    │   │   ├── contact.astro      # Contact
+    │   │   ├── press.astro        # Kit presse
+    │   │   ├── [legalDoc].astro   # Mentions légales / Confidentialité / CGU du studio
+    │   │   └── [game]/
+    │   │       ├── index.astro    # Fiche d'un jeu
+    │   │       └── [doc].astro    # Pages légales propres à un jeu
+    │   ├── 404.astro        # Page 404
+    │   ├── sitemap.xml.ts   # Sitemap multilingue (hreflang)
+    │   ├── robots.txt.ts    # robots.txt
+    │   └── [legacy].html.ts # Redirections des anciennes URL (.html)
+    ├── components/          # Petits blocs réutilisables (Hero, GameCard, Carousel, Newsletter, CookieBanner...)
+    ├── styles/              # SCSS découpé par zone (compilé automatiquement par Astro)
+    ├── scripts/             # Scripts navigateur (menu mobile, langues, cookies GA4, newsletter)
+    └── lib/                 # Fonctions TypeScript (config, i18n, urls, games, legal, seo, head-scripts)
 ```
 
-Deployment: `.github/workflows/deploy.yml` builds with `withastro/action` and publishes with `actions/deploy-pages` (Pages source: GitHub Actions).
+## Où faire les modifications courantes
 
-## Adding a game
+- **Modifier un texte d'interface** (menu, boutons, libellés…) : modifier le fichier de la langue dans `src/data/i18n/<lang>.json`. Si une clé manque, l'anglais (`en.json`) sert de secours.
+- **Modifier un texte légal** : modifier le fichier Markdown correspondant dans `src/data/content/legal/` (studio) ou `src/data/content/games/` (jeu).
+- **Ajouter une balise partagée dans `<head>`** (meta de vérification, script, favicon…) : modifier un seul fichier, `src/layouts/Layout.astro`. La balise apparaîtra automatiquement sur les 109 pages dans toutes les langues.
+- **Ajouter une entrée dans « Nouveautés »** : ajouter un objet en haut du tableau `releases` dans `src/data/updates.json` (uniquement les versions publiées en production).
+- **Ajouter un nouveau jeu** : ajouter une entrée dans `src/data/games.json`, placer son icône et ses visuels dans `public/assets/games/<slug>/`, et créer ses fichiers Markdown dans `src/data/content/games/`. Astro génère automatiquement sa fiche et ses liens dans les 9 langues.
 
-Add an entry to `src/data/games.json` (and its images to `public/assets/games/<slug>/`). The game page, its links on the home and games pages, its hreflang alternates and its sitemap entries are generated automatically:
+## Organisation des styles (SCSS)
 
-| Field | Meaning |
-|---|---|
-| `slug` | URL segment, e.g. `sentence` → `/sentence/` |
-| `name`, `subtitle`, `pitch` | Localized strings (`{"en": …, "fr": …}`) |
-| `description`, `features` | Localized lists of paragraphs / bullet points |
-| `status` | `in_development`, `in_production`, `coming_soon` or `available` |
-| `status_label` | Optional `{lang: …}` text that replaces the default status label in the badge and the key facts (for example a release month) |
-| `status_badge` | Optional short `{lang: …}` text for the status pill on the game cards and the game page header; keep it short enough to fit on one line on a 360 px phone (the full `status_label` stays in the key facts) |
-| `icon` | Path to a square icon, e.g. `assets/games/<slug>/icon.webp` (file in `public/assets/`) |
-| `store.google_play` | Store URL, or `null` until the game is released |
-| `details` | Game-specific Markdown, e.g. `content/games/<slug>.{lang}.md` |
-| `tagline` | Optional localized quote from the game, shown as a blockquote |
-| `facts` | Optional list of `{"key": …, "value": {lang: …}}` shown in a "Key facts" box (`key` is `genre`, `platform`, `orientation`, `languages`, `prisons`, `character`, `leaderboards`, `model` or `age`, each with a `fact_<key>` label in `i18n/`) |
-| `splash` | Optional `{"src", "width", "height", "alt": {lang: …}}` image shown next to the key facts |
-| `gallery` | Optional `{"title": <i18n key>, "layout": "shots" (optional, portrait 9:16 screenshots), "images": [{"src", "width", "height", "alt", "caption"}]}` |
-| `legal_docs` | Optional `{doc: "content/games/<slug>/<doc>.{lang}.md"}` (`doc` is `privacy` or `terms`). Each one becomes a game-specific page at `/<slug>/<doc>/` in every language (English fallback, French binding note on es/pt-BR/de) and replaces the matching studio-wide link on the game page |
-| `legacy_paths` | Optional old URLs to redirect |
+Le point d'entrée est `src/styles/main.scss`, importé une seule fois dans `Layout.astro`. Chaque partie du site a son fichier :
 
-Then add `src/data/content/games/<slug>.<lang>.md` describing the minimum age, the services and data used by the game, its purchases and the in-game privacy settings. The studio-wide legal documents apply to every game; only add game-specific information to the game's page, or, when a game needs its own privacy policy or terms, to its `legal_docs` pages.
+- `_variables.scss` : couleurs (variables CSS `:root`), polices, points de rupture (`359px`, `480px`, `640px`, `700px`, `799px`) et mixins responsive (`below`, `above`, `between`).
+- `_fonts.scss` et `_base.scss` : polices auto-hébergées, typographie de base, tableaux, utilitaires.
+- `_layout.scss`, `_nav.scss`, `_lang-dropdown.scss`, `_footer.scss` : structure de page, menu hamburger mobile (`<= 799px`) et fallback sans JS.
+- `_cards.scss`, `_buttons.scss`, `_hero.scss`, `_carousel.scss`, `_game-page.scss`, `_updates.scss`, `_press.scss`, `_newsletter.scss`, `_cookie-banner.scss`, `_cjk.scss` : composants et sections.
 
-## Rules
+## Commandes locales
 
-- No personal data other than the publisher's business identity required by law.
-- No trackers, analytics or cookies on the website.
-- Everything in this repository (code, comments, docs) is written in English; only the translated site content is in other languages.
+```bash
+npm install        # Installer les dépendances (Astro, Sass, Marked)
+npm run dev        # Lancer le serveur local avec rechargement à chaud
+npm run build      # Générer le site complet dans dist/ (109 pages + redirections)
+npm run preview    # Prévisualiser le build dist/ en local
+```
+
+## Déploiement
+
+Le site est hébergé sur **GitHub Pages**. Tout push sur la branche `main` déclenche automatiquement le build et la mise en ligne sur `https://pixelandquillstudio.com`. Pour préparer une modification sans publier, travailler sur une branche dédiée puis fusionner dans `main` uniquement après vérification (mobile, tablette et PC).
