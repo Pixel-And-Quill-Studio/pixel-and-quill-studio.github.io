@@ -1,7 +1,7 @@
 {
-  "game": "sentence",
   "releases": [
     {
+      "game": "sentence",
       "version": "1.1.0",
       "date": {
         "fr": "23 décembre 2026",
@@ -139,6 +139,7 @@
       }
     },
     {
+      "game": "sentence",
       "version": "1.0.15",
       "date": {
         "fr": "16 décembre 2026",
@@ -220,6 +221,7 @@
       }
     },
     {
+      "game": "sentence",
       "version": "1.0.13 – 1.0.14",
       "date": {
         "fr": "8 et 11 décembre 2026",
@@ -292,6 +294,7 @@
       }
     },
     {
+      "game": "sentence",
       "version": "1.0.12",
       "date": {
         "fr": "2 décembre 2026",
@@ -364,6 +367,7 @@
       }
     },
     {
+      "game": "sentence",
       "version": "1.0.8 · 1.0.10 · 1.0.11",
       "date": {
         "fr": "17 novembre 2026",
@@ -445,6 +449,7 @@
       }
     },
     {
+      "game": "sentence",
       "version": "1.0.7",
       "date": {
         "fr": "14 novembre 2026",

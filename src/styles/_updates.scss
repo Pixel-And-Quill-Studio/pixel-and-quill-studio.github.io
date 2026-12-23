@@ -20,6 +20,25 @@
   margin-bottom: 8px;
 }
 
+.upd-game {
+  display: inline-flex;
+  align-items: center;
+  font-family: $font-display;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  color: var(--text);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 3px 10px;
+
+  &:hover {
+    color: var(--gold);
+    border-color: var(--gold2);
+  }
+}
+
 .upd-ver {
   font-family: $font-ui;
   font-size: 15px;

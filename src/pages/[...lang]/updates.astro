@@ -1,7 +1,6 @@
 ---
-/** Sentence release history / Nouveautés (/updates/ and /<lang>/updates/). */
+/** Studio-wide release history / Nouveautés (/updates/ and /<lang>/updates/). */
 import Layout from "../../layouts/Layout.astro";
-import PlayBadge from "../../components/PlayBadge.astro";
 import { SITE, UPDATES } from "../../lib/config";
 import { loc, t } from "../../lib/i18n";
 import { langPaths, url } from "../../lib/urls";
@@ -12,33 +11,38 @@ export function getStaticPaths() {
 }
 
 const { lang } = Astro.props;
-const sentence = getGame("sentence");
 const title = `${t(lang, "updates_title")} — ${SITE.name}`;
 ---
 <Layout pageKey="updates" lang={lang} title={title} desc={t(lang, "updates_desc")} nav="updates">
-  <p class="crumb"><a href={url("game:sentence", lang)}>{t(lang, "updates_back_game")}</a></p>
   <h1>{t(lang, "updates_title")}</h1>
   <p class="lead">{t(lang, "updates_intro")}</p>
 
   <div class="upd-stack">
-    {UPDATES.releases.map((rel: any) => (
-      <article class="card upd-card" id={"v" + rel.version.replace(/[^0-9a-zA-Z]+/g, "-")}>
-        <div class="upd-head">
-          <span class="upd-ver">v{rel.version}</span>
-          {rel.tag && <span class="badge available">{loc(rel.tag, lang)}</span>}
-          <span class="upd-date">{loc(rel.date, lang)}</span>
-        </div>
-        <h2 class="upd-title">{loc(rel.title, lang)}</h2>
-        {rel.summary && <p class="upd-summary">{loc(rel.summary, lang)}</p>}
-        <ul class="upd-list">
-          {loc(rel.items, lang).map((item: string) => <li>{item}</li>)}
-        </ul>
-      </article>
-    ))}
+    {UPDATES.releases.map((rel: any) => {
+      const game = getGame(rel.game ?? "sentence");
+      return (
+        <article class="card upd-card" id={"v" + rel.version.replace(/[^0-9a-zA-Z]+/g, "-")}>
+          <div class="upd-head">
+            {game && (
+              <a class="upd-game" href={url(`game:${game.slug}`, lang)}>
+                {loc(game.name, lang)}
+              </a>
+            )}
+            <span class="upd-ver">v{rel.version}</span>
+            {rel.tag && <span class="badge available">{loc(rel.tag, lang)}</span>}
+            <span class="upd-date">{loc(rel.date, lang)}</span>
+          </div>
+          <h2 class="upd-title">{loc(rel.title, lang)}</h2>
+          {rel.summary && <p class="upd-summary">{loc(rel.summary, lang)}</p>}
+          <ul class="upd-list">
+            {loc(rel.items, lang).map((item: string) => <li>{item}</li>)}
+          </ul>
+        </article>
+      );
+    })}
   </div>
 
   <div class="ctas">
-    <PlayBadge g={sentence} lang={lang} />
-    <a class="btn" href={url("game:sentence", lang)}>{loc(sentence.name, lang)}</a>
+    <a class="btn" href={url("games", lang)}>{t(lang, "all_games")} →</a>
   </div>
 </Layout>
