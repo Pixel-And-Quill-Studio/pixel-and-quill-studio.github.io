@@ -323,3 +323,10 @@ html:not([data-pq-consent]) body,html[data-pq-banner="open"] body{padding-bottom
 @media (max-width:480px){
  .upd-title,.upd-list li,.upd-summary{overflow-wrap:anywhere;hyphens:auto}
 }
+/* Long bare URLs used as link text (e.g. policies.google.com/technologies/ads on the One Last Heist privacy page)
+   must be allowed to break on small screens. */
+@media (max-width:480px){
+ main a[href^="http"]{overflow-wrap:anywhere}
+ /* Tables wider than the screen scroll inside their own box instead of widening the page. */
+ main table{max-width:100%}
+}
