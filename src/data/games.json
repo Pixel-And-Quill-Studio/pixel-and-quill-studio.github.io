@@ -546,20 +546,6 @@
           }
         },
         {
-          "src": "assets/games/sentence/shots/{lang2}/weekly.webp",
-          "caption": {
-            "en": "Weekly Challenge at Val-Givre",
-            "fr": "Défi de la semaine à Val-Givre",
-            "es": "Desafío semanal en Val-Givre",
-            "pt-BR": "Desafio semanal em Val-Givre",
-            "de": "Wochenherausforderung in Val-Givre",
-            "it": "Sfida settimanale a Val-Givre",
-            "ja": "ヴァル・ジーヴルの週間チャレンジ",
-            "ko": "발-지브르 주간 챌린지",
-            "pl": "Wyzwanie tygodnia w Val-Givre"
-          }
-        },
-        {
           "src": "assets/games/sentence/shots/{lang2}/verdict.webp",
           "caption": {
             "en": "Hear your verdict",
