@@ -1,9 +1,13 @@
 import type { APIRoute } from "astro";
-import { LEGACY, ORIGIN, t, legacyTarget } from "../lib/site";
+import { ORIGIN } from "../lib/config";
+import { t } from "../lib/i18n";
+import { LEGACY, legacyTarget } from "../lib/urls";
 
-/** Lightweight redirect stubs for old URLs (see LEGACY in src/lib/site.ts). */
+/** Lightweight redirect stubs for old root-level URLs (see LEGACY in src/lib/urls.ts). */
 export function getStaticPaths() {
-  return Object.keys(LEGACY).filter((o) => !o.includes("/")).map((old) => ({ params: { legacy: old.replace(/\.html$/, "") }, props: { old } }));
+  return Object.keys(LEGACY)
+    .filter((o) => !o.includes("/"))
+    .map((old) => ({ params: { legacy: old.replace(/\.html$/, "") }, props: { old } }));
 }
 
 const escapeHtml = (v: string) =>

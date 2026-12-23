@@ -1,6 +1,9 @@
 ---
 /** For translated legal documents: only the French version is legally binding. */
-import { LANGS, tOwn, url } from "../lib/site";
+import { LANGS } from "../lib/config";
+import { tOwn } from "../lib/i18n";
+import { url } from "../lib/urls";
+
 const { pageKey, lang } = Astro.props;
 const note = tOwn(lang, "legal_binding_note");
 ---

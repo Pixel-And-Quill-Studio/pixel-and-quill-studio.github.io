@@ -1,6 +1,8 @@
 ---
 /** Official Google Play badge when the store page exists, otherwise a non-clickable "coming soon" badge. */
-import { t, playStoreUrl, playBadgeSrc } from "../lib/site";
+import { t } from "../lib/i18n";
+import { playBadgeSrc, playStoreUrl } from "../lib/games";
+
 const { g, lang } = Astro.props;
 const store = playStoreUrl(g, lang);
 const src = playBadgeSrc(lang);
