@@ -13,10 +13,12 @@ import path from "node:path";
 import { marked } from "marked";
 import siteData from "../data/site.json";
 import gamesData from "../data/games.json";
+import updatesData from "../data/updates.json";
 
 export const DATA_DIR = path.resolve("src/data");
 export const SITE: any = siteData;
 export const GAMES: any[] = (gamesData as any).games;
+export const UPDATES: any = updatesData;
 export const BASE = SITE.url.replace(/\/+$/, "") + "/";
 export const ORIGIN = BASE.replace(/\/$/, "");
 export const DEFAULT: string = SITE.default_language;
@@ -54,6 +56,7 @@ export const PAGES: Record<string, string> = {
   home: "",
   games: "games/",
   contact: "contact/",
+  updates: "updates/",
   press: "press/",
   legal: "legal-notice/",
   privacy: "privacy/",
@@ -251,6 +254,7 @@ export function allPages(): PageEntry[] {
     out.push({ key: "home", lang, kind: "home" });
     out.push({ key: "games", lang, kind: "games" });
     out.push({ key: "contact", lang, kind: "contact" });
+    out.push({ key: "updates", lang, kind: "updates" });
     out.push({ key: "press", lang, kind: "press" });
     for (const k of ["legal", "privacy", "terms"]) out.push({ key: k, lang, kind: "legal" });
     for (const g of GAMES) {

@@ -122,5 +122,11 @@
   "qr_alt": "QR-Code zu Sentence bei Google Play",
   "dl_flyers": "Flyer (auf Französisch)",
   "dl_flyer_web": "Französischer Flyer, Bildschirmversion (JPG)",
-  "dl_flyer_print": "Französischer Flyer, Druckversion mit Beschnitt (JPG)"
+  "dl_flyer_print": "Französischer Flyer, Druckversion mit Beschnitt (JPG)",
+  "updates": "Neuigkeiten",
+  "updates_title": "Neuigkeiten — Sentence",
+  "updates_desc": "Die Patchnotes von Sentence, Version für Version seit dem Start auf Android: neue Inhalte, Sprachen und Verbesserungen.",
+  "updates_intro": "Alle Neuerungen von Sentence auf Google Play, Version für Version: Inhalte, Sprachen und Verbesserungen.",
+  "updates_link": "Alle Neuigkeiten und Versionshinweise ansehen",
+  "updates_back_game": "← Zurück zu Sentence"
 }

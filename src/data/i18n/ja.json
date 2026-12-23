@@ -122,5 +122,11 @@
   "qr_alt": "Google Play の Sentence へのQRコード",
   "dl_flyers": "チラシ（フランス語）",
   "dl_flyer_web": "フランス語チラシ、画面用（JPG）",
-  "dl_flyer_print": "フランス語チラシ、塗り足し付き印刷用（JPG）"
+  "dl_flyer_print": "フランス語チラシ、塗り足し付き印刷用（JPG）",
+  "updates": "アップデート",
+  "updates_title": "アップデート情報 — Sentence",
+  "updates_desc": "Android版リリース以降のSentenceのアップデート内容をバージョンごとに紹介します：新コンテンツ、対応言語、改善点。",
+  "updates_intro": "Google Playで公開されたSentenceの新要素を、バージョンごとに詳しく紹介します：コンテンツ、対応言語、改善点。",
+  "updates_link": "すべてのアップデート情報・更新履歴を見る",
+  "updates_back_game": "← Sentenceに戻る"
 }

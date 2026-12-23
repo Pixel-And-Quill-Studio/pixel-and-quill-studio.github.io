@@ -1,0 +1,394 @@
+{
+  "game": "sentence",
+  "releases": [
+    {
+      "version": "1.0.15",
+      "date": {
+        "fr": "16 décembre 2026",
+        "en": "December 16, 2026",
+        "de": "16. Dezember 2026",
+        "es": "16 de diciembre de 2026",
+        "it": "16 dicembre 2026",
+        "ja": "2026年12月16日",
+        "ko": "2026년 12월 16일",
+        "pl": "16 grudnia 2026",
+        "pt-BR": "16 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Annulation simplifiée, packs de jokers doublés et sélection de détenus améliorée",
+        "en": "Streamlined undo, doubled joker packs and improved inmate selection",
+        "de": "Vereinfachtes Rückgängigmachen, doppelte Joker-Pakete und bessere Figurenauswahl",
+        "es": "Deshacer simplificado, paquetes de comodines duplicados y selección de presos mejorada",
+        "it": "Annullamento semplificato, pacchetti jolly raddoppiati e scelta detenuti migliorata",
+        "ja": "やり直し画面の刷新、ジョーカーパック倍増、受刑者選択の改善",
+        "ko": "되돌리기 간소화, 조커 팩 2배 확대 및 수감자 선택 개선",
+        "pl": "Uproszczone cofanie, podwojone pakiety jokerów i lepszy wybór więźniów",
+        "pt-BR": "Desfazer simplificado, pacotes de coringas dobrados e seleção de detentos aprimorada"
+      },
+      "items": {
+        "fr": [
+          "Annuler un choix devient plus simple : une fenêtre unique regroupe toutes les options d’annulation, avec mise en pause automatique du chronomètre.",
+          "Les packs de jokers sont doublés (10 et 40 jokers) à prix inchangé, et le Pack Premium octroie également 40 jokers.",
+          "Les détenus exclusifs des autres prisons apparaissent désormais directement dans l’écran de choix du personnage.",
+          "Améliorations de textes et de clarté sur plusieurs cartes dans les 9 langues."
+        ],
+        "en": [
+          "Undoing a choice is simpler: a single modal gathers every undo option while automatically pausing the run clock.",
+          "Joker packs are doubled (10 and 40 jokers) at the same price, and the Premium Pack also grants 40 jokers.",
+          "Exclusive inmates from the other prisons now appear directly on the character selection screen.",
+          "Wording and clarity improvements across cards in all 9 languages."
+        ],
+        "de": [
+          "Rückgängigmachen vereinfacht: Ein einziges Fenster bündelt alle Optionen und pausiert automatisch die Spieluhr.",
+          "Joker-Pakete wurden zum gleichen Preis verdoppelt (10 und 40 Joker); das Premium-Paket gewährt ebenfalls 40 Joker.",
+          "Exklusive Figuren der anderen Gefängnisse werden nun direkt in der Figurenauswahl angezeigt.",
+          "Text- und Verständlichkeitsverbesserungen auf mehreren Karten in allen 9 Sprachen."
+        ],
+        "es": [
+          "Deshacer una decisión es ahora más sencillo: una única ventana reúne todas las opciones y pausa automáticamente el reloj de la partida.",
+          "Los paquetes de comodines se duplican (10 y 40 comodines) al mismo precio, y el Paquete Premium también otorga 40 comodines.",
+          "Los personajes exclusivos de las demás prisiones aparecen ahora directamente en la pantalla de selección.",
+          "Mejoras de redacción y claridad en varias cartas en los 9 idiomas."
+        ],
+        "it": [
+          "Annullare una scelta diventa più semplice: una sola finestra raccoglie tutte le opzioni e mette in pausa il cronometro della partita.",
+          "I pacchetti di jolly raddoppiano (10 e 40 jolly) allo stesso prezzo, e anche il Pacchetto Premium assegna 40 jolly.",
+          "I detenuti esclusivi delle altre carceri compaiono ora direttamente nella schermata di selezione del personaggio.",
+          "Miglioramenti di testo e chiarezza su diverse carte in tutte le 9 lingue."
+        ],
+        "ja": [
+          "やり直し機能を刷新：1つのウィンドウにすべての選択肢を集約し、プレイタイマーを自動で一時停止します。",
+          "ジョーカーパックの内容量を価格据え置きで2倍（10個・40個）に増量。プレミアムパックも40個になりました。",
+          "ほかの刑務所専用の受刑者もキャラクター選択画面に直接表示されるようになりました。",
+          "9言語で複数のカードの文章と分かりやすさを改善しました。"
+        ],
+        "ko": [
+          "선택 되돌리기 간소화: 하나의 창에서 모든 되돌리기 옵션을 이용할 수 있으며, 진행 시간이 자동으로 일시 정지됩니다.",
+          "조커 팩 수량이 동일 가격으로 2배(10개·40개)로 늘어났으며, 프리미엄 팩도 조커 40개를 제공합니다.",
+          "다른 교도소 전용 수감자도 캐릭터 선택 화면에서 바로 확인할 수 있습니다.",
+          "9개 언어 전반의 카드 문장과 가독성을 개선했습니다."
+        ],
+        "pl": [
+          "Cofanie decyzji jest prostsze: jedno okno zbiera wszystkie opcje i automatycznie zatrzymuje stoper partii.",
+          "Pakiety jokerów zostały podwojone (10 i 40 jokerów) w tej samej cenie, a Pakiet Premium również daje 40 jokerów.",
+          "Wyjątkowi więźniowie z innych zakładów są teraz widoczni bezpośrednio na ekranie wyboru postaci.",
+          "Poprawki brzmienia i czytelności kart we wszystkich 9 językach."
+        ],
+        "pt-BR": [
+          "Desfazer uma escolha ficou mais simples: uma única janela reúne todas as opções e pausa automaticamente o relógio da partida.",
+          "Os pacotes de coringas foram dobrados (10 e 40 coringas) pelo mesmo preço, e o Pacote Premium também concede 40 coringas.",
+          "Os detentos exclusivos das outras prisões agora aparecem diretamente na tela de escolha de personagem.",
+          "Melhorias de texto e clareza em várias cartas nos 9 idiomas."
+        ]
+      },
+      "tag": {
+        "fr": "Dernière version",
+        "en": "Latest",
+        "de": "Aktuell",
+        "es": "Última versión",
+        "it": "Ultima versione",
+        "ja": "最新",
+        "ko": "최신",
+        "pl": "Najnowsza",
+        "pt-BR": "Mais recente"
+      }
+    },
+    {
+      "version": "1.0.13 – 1.0.14",
+      "date": {
+        "fr": "8 et 11 décembre 2026",
+        "en": "December 8 and 11, 2026",
+        "de": "8. und 11. Dezember 2026",
+        "es": "8 y 11 de diciembre de 2026",
+        "it": "8 e 11 dicembre 2026",
+        "ja": "2026年12月8日・11日",
+        "ko": "2026년 12월 8일·11일",
+        "pl": "8 i 11 grudnia 2026",
+        "pt-BR": "8 e 11 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Avocat commis d’office, rappel quotidien et stabilité",
+        "en": "Court-appointed lawyer, daily reminder and stability",
+        "de": "Pflichtverteidiger, tägliche Erinnerung und Stabilität",
+        "es": "Abogado de oficio, recordatorio diario y estabilidad",
+        "it": "Avvocato d’ufficio, promemoria quotidiano e stabilità",
+        "ja": "国選弁護人の登場、毎日のリマインダー、安定性向上",
+        "ko": "국선 변호사 추가, 일일 알림 및 안정성 개선",
+        "pl": "Obrońca z urzędu, codzienne przypomnienie i stabilność",
+        "pt-BR": "Advogado dativo, lembrete diário e estabilidade"
+      },
+      "items": {
+        "fr": [
+          "Arrivée de l’avocat commis d’office (Maître Aubert) dans le déroulement de la peine.",
+          "Ajout d’un rappel quotidien facultatif.",
+          "Meilleure stabilité à la fermeture de l’application."
+        ],
+        "en": [
+          "The court-appointed lawyer (Maître Aubert) joins the course of the sentence.",
+          "New optional daily reminder.",
+          "Better stability when closing the app."
+        ],
+        "de": [
+          "Der Pflichtverteidiger (Maître Aubert) begleitet nun den Verlauf der Haftstrafe.",
+          "Neue, optionale tägliche Erinnerung.",
+          "Mehr Stabilität beim Schließen der App."
+        ],
+        "es": [
+          "Llega el abogado de oficio (Maître Aubert) durante el cumplimiento de la condena.",
+          "Nuevo recordatorio diario opcional.",
+          "Mayor estabilidad al cerrar la aplicación."
+        ],
+        "it": [
+          "Arriva l’avvocato d’ufficio (Maître Aubert) durante lo scontare della pena.",
+          "Nuovo promemoria quotidiano facoltativo.",
+          "Maggiore stabilità alla chiusura dell’app."
+        ],
+        "ja": [
+          "国選弁護人（オベール弁護士）が刑期中に登場するようになりました。",
+          "任意の毎日のリマインダーを追加しました。",
+          "アプリ終了時の安定性を向上しました。"
+        ],
+        "ko": [
+          "국선 변호사(오베르 변호사)가 수감 기간 중 등장합니다.",
+          "선택형 일일 알림이 추가되었습니다.",
+          "앱 종료 시 안정성이 향상되었습니다."
+        ],
+        "pl": [
+          "Obrońca z urzędu (mecenas Aubert) pojawia się w trakcie odbywania kary.",
+          "Nowe, opcjonalne codzienne przypomnienie.",
+          "Większa stabilność przy zamykaniu aplikacji."
+        ],
+        "pt-BR": [
+          "O advogado dativo (Maître Aubert) passa a acompanhar o cumprimento da pena.",
+          "Novo lembrete diário opcional.",
+          "Mais estabilidade ao fechar o aplicativo."
+        ]
+      }
+    },
+    {
+      "version": "1.0.12",
+      "date": {
+        "fr": "2 décembre 2026",
+        "en": "December 2, 2026",
+        "de": "2. Dezember 2026",
+        "es": "2 de diciembre de 2026",
+        "it": "2 dicembre 2026",
+        "ja": "2026年12月2日",
+        "ko": "2026년 12월 2일",
+        "pl": "2 grudnia 2026",
+        "pt-BR": "2 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Des centaines de nouvelles cartes dans les six prisons",
+        "en": "Hundreds of new cards across the six prisons",
+        "de": "Hunderte neue Karten in allen sechs Gefängnissen",
+        "es": "Cientos de cartas nuevas en las seis prisiones",
+        "it": "Centinaia di nuove carte nelle sei carceri",
+        "ja": "6つの刑務所に数百枚の新カード",
+        "ko": "여섯 교도소에 수백 장의 새 카드",
+        "pl": "Setki nowych kart we wszystkich sześciu więzieniach",
+        "pt-BR": "Centenas de novas cartas nas seis prisões"
+      },
+      "items": {
+        "fr": [
+          "Chacune des cinq prisons à débloquer atteint 400 cartes.",
+          "Chaque détenu a désormais sa propre histoire de 100 cartes, avec deux cartes spéciales.",
+          "La boutique affiche le nombre réel de cartes de chaque prison."
+        ],
+        "en": [
+          "Each of the five unlockable prisons now has 400 cards.",
+          "Every inmate now has their own 100-card story, with two special cards.",
+          "The shop shows the real number of cards in each prison."
+        ],
+        "de": [
+          "Jedes der fünf freischaltbaren Gefängnisse hat jetzt 400 Karten.",
+          "Jede Figur hat nun ihre eigene Geschichte mit 100 Karten und zwei Spezialkarten.",
+          "Der Shop zeigt die tatsächliche Kartenzahl jedes Gefängnisses."
+        ],
+        "es": [
+          "Cada una de las cinco prisiones desbloqueables alcanza las 400 cartas.",
+          "Cada preso tiene ahora su propia historia de 100 cartas, con dos cartas especiales.",
+          "La tienda muestra el número real de cartas de cada prisión."
+        ],
+        "it": [
+          "Ognuno dei cinque carceri da sbloccare arriva a 400 carte.",
+          "Ogni detenuto ha ora la propria storia di 100 carte, con due carte speciali.",
+          "Il negozio mostra il numero reale di carte di ogni carcere."
+        ],
+        "ja": [
+          "解放できる5つの刑務所が、それぞれ400枚のカードになりました。",
+          "すべての受刑者に、特別カード2枚を含む100枚の専用ストーリーが加わりました。",
+          "ショップに各刑務所の実際のカード枚数が表示されるようになりました。"
+        ],
+        "ko": [
+          "해금 가능한 다섯 교도소 모두 카드가 400장이 되었습니다.",
+          "모든 수감자에게 특별 카드 2장을 포함한 100장짜리 고유 이야기가 생겼습니다.",
+          "상점에 각 교도소의 실제 카드 수가 표시됩니다."
+        ],
+        "pl": [
+          "Każde z pięciu odblokowywanych więzień ma teraz 400 kart.",
+          "Każdy więzień ma teraz własną historię liczącą 100 kart, w tym dwie karty specjalne.",
+          "Sklep pokazuje rzeczywistą liczbę kart w każdym więzieniu."
+        ],
+        "pt-BR": [
+          "Cada uma das cinco prisões desbloqueáveis chega a 400 cartas.",
+          "Cada detento agora tem sua própria história de 100 cartas, com duas cartas especiais.",
+          "A loja mostra o número real de cartas de cada prisão."
+        ]
+      }
+    },
+    {
+      "version": "1.0.8 · 1.0.10 · 1.0.11",
+      "date": {
+        "fr": "17 novembre 2026",
+        "en": "November 17, 2026",
+        "de": "17. November 2026",
+        "es": "17 de noviembre de 2026",
+        "it": "17 novembre 2026",
+        "ja": "2026年11月17日",
+        "ko": "2026년 11월 17일",
+        "pl": "17 listopada 2026",
+        "pt-BR": "17 de novembro de 2026"
+      },
+      "title": {
+        "fr": "9 langues et classement mondial intégré",
+        "en": "9 languages and in-game global leaderboard",
+        "de": "9 Sprachen und integrierte Weltrangliste",
+        "es": "9 idiomas y clasificación mundial integrada",
+        "it": "9 lingue e classifica mondiale integrata",
+        "ja": "9言語対応とゲーム内世界ランキング",
+        "ko": "9개 언어 지원 및 인게임 세계 순위표",
+        "pl": "9 języków i wbudowany ranking światowy",
+        "pt-BR": "9 idiomas e ranking mundial integrado"
+      },
+      "items": {
+        "fr": [
+          "Ajout du japonais, du coréen et du polonais, portant Sentence à 9 langues complètes.",
+          "Nouveau classement mondial directement intégré au jeu (Tous / Amis) avec affichage de ton rang personnel.",
+          "Adaptation de l’affichage sur tablettes et écrans pliables.",
+          "Nouveau premier lancement, profil synchronisé dans le cloud et achats plus fiables."
+        ],
+        "en": [
+          "Added Japanese, Korean and Polish, bringing Sentence to 9 full languages.",
+          "New in-game global leaderboard (All / Friends) showing your own rank directly.",
+          "Large-screen display support for tablets and foldable devices.",
+          "Redesigned first launch, cloud-synced profile and more reliable purchases."
+        ],
+        "de": [
+          "Japanisch, Koreanisch und Polnisch hinzugefügt – Sentence ist nun in 9 Sprachen vollständig spielbar.",
+          "Neue integrierte Weltrangliste (Alle / Freunde) mit direkter Anzeige des eigenen Rangs.",
+          "Angepasste Darstellung für Tablets und faltbare Bildschirme.",
+          "Neuer erster Start, in der Cloud synchronisiertes Profil und zuverlässigere Käufe."
+        ],
+        "es": [
+          "Incorporación de japonés, coreano y polaco, llevando Sentence a 9 idiomas completos.",
+          "Nueva clasificación mundial integrada en el juego (Todos / Amigos) con tu posición personal.",
+          "Adaptación visual para tabletas y pantallas plegables.",
+          "Nuevo primer inicio, perfil sincronizado en la nube y compras más fiables."
+        ],
+        "it": [
+          "Aggiunti giapponese, coreano e polacco, portando Sentence a 9 lingue complete.",
+          "Nuova classifica mondiale integrata nel gioco (Tutti / Amici) con la tua posizione personale.",
+          "Adattamento dello schermo per tablet e dispositivi pieghevoli.",
+          "Nuovo primo avvio, profilo sincronizzato nel cloud e acquisti più affidabili."
+        ],
+        "ja": [
+          "日本語・韓国語・ポーランド語を追加し、全9言語に対応。",
+          "ゲーム内世界ランキング（全体／フレンド）を新設し、自分の順位を直接確認可能に。",
+          "タブレットや折りたたみ端末などの大画面表示に対応。",
+          "初回起動の刷新、クラウド同期プロフィール、購入の信頼性向上。"
+        ],
+        "ko": [
+          "일본어, 한국어, 폴란드어가 추가되어 총 9개 언어를 완벽 지원합니다.",
+          "게임 내 세계 순위표(전체 / 친구)를 새롭게 도입해 내 순위를 바로 확인할 수 있습니다.",
+          "태블릿과 폴더블 기기의 대형 화면 표시를 지원합니다.",
+          "첫 실행 화면 개편, 클라우드 동기화 프로필, 더 안정적인 구매."
+        ],
+        "pl": [
+          "Dodano język japoński, koreański i polski – Sentence działa teraz w 9 pełnych językach.",
+          "Nowy światowy ranking w grze (Wszyscy / Znajomi) pokazujący Twoją własną pozycję.",
+          "Dopasowanie wyświetlania do tabletów i ekranów składanych.",
+          "Nowe pierwsze uruchomienie, profil synchronizowany w chmurze i bardziej niezawodne zakupy."
+        ],
+        "pt-BR": [
+          "Adição de japonês, coreano e polonês, levando Sentence a 9 idiomas completos.",
+          "Novo ranking mundial integrado ao jogo (Todos / Amigos) exibindo sua própria posição.",
+          "Adaptação de tela para tablets e aparelhos dobráveis.",
+          "Novo primeiro acesso, perfil sincronizado na nuvem e compras mais confiáveis."
+        ]
+      }
+    },
+    {
+      "version": "1.0.7",
+      "date": {
+        "fr": "14 novembre 2026",
+        "en": "November 14, 2026",
+        "de": "14. November 2026",
+        "es": "14 de noviembre de 2026",
+        "it": "14 novembre 2026",
+        "ja": "2026年11月14日",
+        "ko": "2026년 11월 14일",
+        "pl": "14 listopada 2026",
+        "pt-BR": "14 de novembro de 2026"
+      },
+      "title": {
+        "fr": "Sortie de Sentence sur Android",
+        "en": "Sentence launches on Android",
+        "de": "Veröffentlichung von Sentence für Android",
+        "es": "Lanzamiento de Sentence en Android",
+        "it": "Uscita di Sentence su Android",
+        "ja": "Sentence Android版リリース",
+        "ko": "Sentence 안드로이드 출시",
+        "pl": "Premiera Sentence na Androida",
+        "pt-BR": "Lançamento de Sentence no Android"
+      },
+      "items": {
+        "fr": [
+          "Lancement de Sentence sur Google Play : 6 prisons (Valmont gratuite et 5 autres prisons à débloquer) et 11 détenus jouables en homme ou en femme.",
+          "Sauvegarde locale chiffrée et synchronisation dans le cloud via Google Play Jeux avec gestion des conflits.",
+          "Classements locaux (tous détenus, par détenu, meilleurs essais) et premiers correctifs de fiabilité au démarrage."
+        ],
+        "en": [
+          "Launch of Sentence on Google Play: 6 prisons (Valmont free plus 5 unlockable prisons) and 11 inmates playable as a man or a woman.",
+          "Encrypted local save and cloud sync via Google Play Games with conflict resolution.",
+          "Local leaderboards (all inmates, per inmate, personal bests) and early startup reliability fixes."
+        ],
+        "de": [
+          "Start von Sentence bei Google Play: 6 Gefängnisse (Valmont kostenlos plus 5 weitere freischaltbare Gefängnisse) und 11 Figuren, spielbar als Mann oder Frau.",
+          "Verschlüsselter lokaler Spielstand und Cloud-Speicherung über Google Play Spiele mit Konfliktlösung.",
+          "Lokale Ranglisten (alle Figuren, nach Figur, persönliche Bestleistungen) sowie erste Stabilitätskorrekturen beim Start."
+        ],
+        "es": [
+          "Lanzamiento de Sentence en Google Play: 6 prisiones (Valmont gratuita y otras 5 desbloqueables) y 11 personajes jugables como hombre o mujer.",
+          "Guardado local cifrado y sincronización en la nube mediante Google Play Juegos con resolución de conflictos.",
+          "Clasificaciones locales (todos los personajes, por personaje, mejores partidas) y primeras mejoras de fiabilidad al inicio."
+        ],
+        "it": [
+          "Lancio di Sentence su Google Play: 6 carceri (Valmont gratuito più 5 altre carceri sbloccabili) e 11 personaggi giocabili come uomo o donna.",
+          "Salvataggio locale cifrato e sincronizzazione nel cloud tramite Google Play Giochi con gestione dei conflitti.",
+          "Classifiche locali (tutti i personaggi, per personaggio, migliori partite) e primi miglioramenti di affidabilità all’avvio."
+        ],
+        "ja": [
+          "Google Play にて Sentence をリリース：6つの刑務所（無料のヴァルモン＋解放可能な5つの刑務所）と男女どちらでもプレイできる11人の受刑者を収録。",
+          "暗号化されたローカルセーブと、競合解決に対応した Google Play Games クラウドセーブを実装。",
+          "ローカルランキング（全受刑者・受刑者別・自己ベスト）および起動時の安定性改善を実施。"
+        ],
+        "ko": [
+          "Google Play에 Sentence 출시: 교도소 6곳(무료 발몽 + 잠금 해제 교도소 5곳)과 남성·여성 모두 플레이 가능한 수감자 11명 수록.",
+          "암호화된 로컬 저장과 충돌 해결을 지원하는 Google Play 게임즈 클라우드 저장 도입.",
+          "로컬 순위표(전체 수감자·수감자별·개인 최고 기록) 및 초기 실행 안정성 개선."
+        ],
+        "pl": [
+          "Premiera Sentence w Google Play: 6 więzień (darmowy Valmont oraz 5 kolejnych do odblokowania) i 11 postaci grywalnych jako mężczyzna lub kobieta.",
+          "Zaszyfrowany zapis lokalny oraz synchronizacja w chmurze przez Google Play Games z rozwiązywaniem konfliktów.",
+          "Lokalne rankingi (wszystkie postacie, według postaci, najlepsze wyniki) i pierwsze poprawki stabilności uruchamiania."
+        ],
+        "pt-BR": [
+          "Lançamento de Sentence no Google Play: 6 prisões (Valmont gratuita e 5 outras desbloqueáveis) e 11 personagens jogáveis como homem ou mulher.",
+          "Salvamento local criptografado e sincronização na nuvem via Google Play Games com resolução de conflitos.",
+          "Rankings locais (todos os personagens, por personagem, melhores partidas) e primeiras melhorias de confiabilidade na inicialização."
+        ]
+      }
+    }
+  ]
+}

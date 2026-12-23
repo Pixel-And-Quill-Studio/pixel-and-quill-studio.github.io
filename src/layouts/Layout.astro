@@ -14,7 +14,7 @@ const { pageKey, lang, title, desc, nav, home = false, noindex = false, detect =
 const canonical = ORIGIN + url(pageKey, lang);
 // Facebook domain verification (public token), on the home pages only.
 const fbv = !noindex && pageKey === "home";
-const menu = [["home", t(lang, "home")], ["games", t(lang, "games")], ["contact", t(lang, "contact")]];
+const menu = [["home", t(lang, "home")], ["games", t(lang, "games")], ["updates", t(lang, "updates")], ["contact", t(lang, "contact")]];
 const s = SITE;
 const sentence = GAMES.find((x: any) => x.slug === "sentence");
 const ogAlt = t(lang, "og_image_alt");

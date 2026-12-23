@@ -254,3 +254,14 @@ html:not([data-pq-consent]) body,html[data-pq-banner="open"] body{padding-bottom
   .play-qr img{display:block;width:120px;height:120px;background:#fff;border-radius:8px;padding:6px;box-sizing:border-box}
   .play-qr figcaption{margin:0;max-width:140px;text-align:center;font-size:13px;line-height:1.3;color:var(--muted)}
 }
+
+/* updates / changelog */
+.upd-stack{display:flex;flex-direction:column;gap:18px;margin:20px 0 28px}
+.upd-card{margin:0}
+.upd-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px}
+.upd-ver{font-family:"Allerta Stencil","Sentence Stencil",sans-serif;font-size:15px;letter-spacing:1.5px;color:var(--gold);background:rgba(214,175,92,.12);border:1px solid rgba(214,175,92,.35);border-radius:8px;padding:3px 10px}
+.upd-date{margin-left:auto;color:var(--muted);font-size:14px}
+.upd-title{margin:.25em 0 .5em;border-top:none;padding-top:0;font-family:"Playfair SC",Georgia,serif;font-size:21px;letter-spacing:0;text-transform:none;color:var(--gold2);line-height:1.3}
+.upd-summary{margin:0 0 12px;color:var(--text)}
+.upd-list{margin:0;padding-left:20px}
+.upd-list li{margin:7px 0;line-height:1.55}
