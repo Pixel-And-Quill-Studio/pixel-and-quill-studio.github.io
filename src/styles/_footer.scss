@@ -1,0 +1,78 @@
+// Page footer: store badge, legal info, social links, footer links.
+@use "variables" as *;
+
+footer {
+  margin-top: 50px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  color: var(--muted);
+  font-size: 14px;
+
+  p {
+    margin: 0 0 0.5em;
+  }
+}
+
+.foot-store {
+  margin: 4px 0 12px;
+}
+
+.foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 18px;
+  row-gap: 2px;
+
+  a {
+    display: inline-block;
+    padding: 6px 0;
+    min-height: 32px;
+  }
+
+  .foot-mail {
+    flex-basis: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  [data-cookie-settings]:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+}
+
+.foot-social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+  margin: 2px 0 10px;
+  padding: 0;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: var(--gold2);
+    border-radius: 8px;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--gold);
+      background: rgba(224, 194, 122, 0.12);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+      color: var(--gold);
+    }
+  }
+
+  svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+}

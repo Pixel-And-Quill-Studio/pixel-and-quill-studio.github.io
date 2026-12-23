@@ -1,0 +1,20 @@
+// Main stylesheet entry point for Pixel & Quill Studio.
+// Imported once in src/layouts/Layout.astro and compiled by Astro + Sass.
+
+@use "variables";
+@use "fonts";
+@use "base";
+@use "layout";
+@use "lang-dropdown";
+@use "nav";
+@use "cards";
+@use "buttons";
+@use "hero";
+@use "carousel";
+@use "game-page";
+@use "updates";
+@use "press";
+@use "newsletter";
+@use "cookie-banner";
+@use "footer";
+@use "cjk";

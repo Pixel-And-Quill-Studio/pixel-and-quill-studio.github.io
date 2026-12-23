@@ -1,0 +1,277 @@
+// Game detail pages: header, facts, showcase, gallery, prisons, trailer, expandable info.
+@use "variables" as *;
+
+.game-head {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 1em;
+
+  img {
+    width: 120px;
+    height: 120px;
+    border-radius: 26px;
+    border: 1px solid var(--line);
+    flex: none;
+
+    @include below($bp-md) {
+      width: 84px;
+      height: 84px;
+      border-radius: 18px;
+    }
+  }
+
+  .sub {
+    margin: 0.2em 0 0.5em;
+    color: var(--gold2);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 15px;
+  }
+}
+
+ul.feat {
+  padding-left: 1.2em;
+
+  li {
+    margin: 0.3em 0;
+  }
+}
+
+.showcase {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 22px;
+  align-items: start;
+  margin: 24px 0;
+
+  .splash {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    display: block;
+  }
+
+  @include below($bp-md) {
+    grid-template-columns: 1fr;
+
+    .splash {
+      max-width: 260px;
+      margin: 0 auto;
+    }
+  }
+}
+
+.card.facts {
+  margin: 0;
+
+  h2 {
+    margin: 0 0 0.6em;
+    border: 0;
+    padding: 0;
+  }
+}
+
+.facts {
+  dl {
+    margin: 0;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 18px;
+
+    @include below($bp-md) {
+      grid-template-columns: 1fr;
+      gap: 2px;
+    }
+  }
+
+  dt {
+    color: var(--gold2);
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-top: 2px;
+  }
+
+  dd {
+    margin: 0;
+
+    @include below($bp-md) {
+      margin-bottom: 8px;
+    }
+  }
+}
+
+.facts-dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 18px;
+
+  dt {
+    color: var(--gold2);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-top: 3px;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  @include below($bp-hero) {
+    grid-template-columns: 1fr;
+    gap: 2px;
+
+    dd {
+      margin-bottom: 8px;
+    }
+  }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 14px 0;
+
+  figure {
+    margin: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 1;
+  }
+
+  &.shots img {
+    aspect-ratio: 9 / 16;
+  }
+
+  figcaption {
+    padding: 8px 10px;
+    font-size: 14px;
+    color: var(--muted);
+
+    b {
+      color: var(--gold);
+      font-weight: 600;
+    }
+  }
+
+  @include below($bp-md) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+.prisons {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+
+  li {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    position: relative;
+
+    &.free .ptag {
+      background: var(--gold);
+      color: $ink-on-gold;
+      border-color: var(--gold);
+    }
+  }
+
+  h3 {
+    margin: 0;
+    font-family: $font-display;
+    color: var(--gold);
+    font-size: 20px;
+  }
+
+  p {
+    margin: 0.4em 0 0;
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  @include below($bp-hero) {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+
+    li {
+      padding: 12px;
+    }
+
+    h3 {
+      font-size: 17px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  @include below($bp-narrow) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ptag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 1px 8px;
+  margin-top: 4px;
+}
+
+.trailer {
+  video {
+    display: block;
+    width: min(360px, 100%);
+    height: auto;
+    aspect-ratio: 9 / 16;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: #000;
+    margin: 10px auto;
+  }
+
+  .muted {
+    text-align: center;
+  }
+}
+
+details.more-info {
+  summary {
+    cursor: pointer;
+    font-family: $font-ui;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-size: 14px;
+  }
+
+  h2,
+  h3 {
+    border: 0;
+    padding: 0;
+  }
+}

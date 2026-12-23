@@ -1,0 +1,49 @@
+// Design tokens: colors, font stacks, breakpoints, and responsive mixins.
+
+:root {
+  --bg: #0b0b0d;
+  --panel: #141418;
+  --line: #3a3220;
+  --gold: #e0c27a;
+  --gold2: #b8975a;
+  --text: #e8e3d6;
+  --muted: #a9a293;
+}
+
+// Colors used directly in Sass rules
+$ink-on-gold: #16130c;
+$surface-hover: #1e1e24;
+$error-border: #c0605a;
+$error-text: #e8a29c;
+
+// Typography
+$font-display: "Playfair SC", Georgia, serif;
+$font-ui: "Allerta Stencil", "Sentence Stencil", sans-serif;
+$font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+
+// Breakpoints (exact values preserved)
+$bp-xs: 359px;      // Narrowest phones (compact wordmark)
+$bp-narrow: 380px;  // Single-column prisons grid
+$bp-sm: 480px;      // Small phones (wordmark, long word / URL wrapping)
+$bp-md: 640px;      // Mobile layout threshold
+$bp-md-up: 641px;   // Desktop layout threshold
+$bp-hero: 700px;    // Hero & prisons collapse
+$bp-nav: 799px;     // Mobile/tablet hamburger menu threshold
+
+@mixin below($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+@mixin above($width) {
+  @media (min-width: $width) {
+    @content;
+  }
+}
+
+@mixin between($min, $max) {
+  @media (min-width: $min) and (max-width: $max) {
+    @content;
+  }
+}

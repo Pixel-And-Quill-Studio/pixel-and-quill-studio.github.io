@@ -1,0 +1,87 @@
+// Fixed cookie consent banner for Google Analytics 4.
+// Does not shift first paint for returning visitors (data-pq-consent set in <head>).
+@use "variables" as *;
+
+.cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.45);
+  padding: 14px 20px calc(14px + env(safe-area-inset-bottom, 0px));
+
+  &:focus {
+    outline: none;
+  }
+}
+
+html[data-pq-consent]:not([data-pq-banner="open"]) .cookie-banner {
+  display: none;
+}
+
+html:not([data-pq-consent]) body,
+html[data-pq-banner="open"] body {
+  padding-bottom: 220px;
+
+  @include above($bp-md) {
+    padding-bottom: 140px;
+  }
+}
+
+.cookie-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cookie-copy {
+  flex: 1 1 16rem;
+  min-width: 0;
+
+  p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--text);
+  }
+}
+
+.cookie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex: none;
+
+  button {
+    appearance: none;
+    font-family: $font-ui;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    min-height: 44px;
+    min-width: 8.5em;
+    padding: 8px 18px;
+    border: 1px solid var(--gold);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--gold);
+    cursor: pointer;
+
+    &:hover {
+      background: var(--gold);
+      color: $ink-on-gold;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+  }
+}

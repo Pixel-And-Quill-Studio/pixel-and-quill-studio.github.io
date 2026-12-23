@@ -1,0 +1,23 @@
+// Self-hosted display and UI fonts (stored in public/assets/).
+
+@font-face {
+  font-family: "Playfair SC";
+  src: url("/assets/PlayfairDisplaySC-Black.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Allerta Stencil";
+  src: url("/assets/AllertaStencil-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+// Polish letters missing from Allerta Stencil (ą ć ę ń ś ź ż, „):
+// per-glyph fallback, downloaded only when a page uses them.
+@font-face {
+  font-family: "Sentence Stencil";
+  src: url("/assets/SentenceStencil-Regular.ttf") format("truetype");
+  font-display: swap;
+  unicode-range:
+    U+0104-0107, U+0118-0119, U+0143-0144, U+015A-015B, U+0179-017C, U+201E;
+}

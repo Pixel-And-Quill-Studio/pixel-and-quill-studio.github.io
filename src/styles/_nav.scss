@@ -1,0 +1,282 @@
+// Main navigation bar, mobile/tablet hamburger menu (<= 799px), and no-JS fallback.
+@use "variables" as *;
+
+nav.menu {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-left: auto;
+
+  a {
+    font-family: $font-ui;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--text);
+    padding: 6px 10px;
+    border-radius: 8px;
+
+    &:hover {
+      color: #fff;
+      background: var(--panel);
+    }
+
+    &.on {
+      color: var(--gold);
+      box-shadow: inset 0 -2px 0 var(--gold2);
+    }
+  }
+
+  @include below($bp-md) {
+    order: 3;
+    width: auto;
+    margin-left: -10px;
+
+    header.top & {
+      grid-area: menu;
+    }
+
+    a {
+      padding: 10px 10px;
+      display: inline-block;
+    }
+  }
+
+  @include above($bp-md-up) {
+    header.top & {
+      flex-wrap: nowrap;
+      gap: 0;
+      margin-left: auto;
+
+      a {
+        padding: 6px 8px;
+        letter-spacing: 1.5px;
+        white-space: nowrap;
+      }
+    }
+  }
+}
+
+.nav-toggle {
+  display: none;
+}
+
+@keyframes nav-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+// Hamburger menu active up to 799px when JS sets html.nav-js before first paint.
+// One row: logo with full wordmark (left), globe-only language button, hamburger (right).
+@include below($bp-nav) {
+  html.nav-js header.top {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    grid-template-areas: "brand lang toggle";
+    align-items: center;
+    column-gap: 8px;
+    row-gap: 0;
+    position: relative;
+
+    .brand {
+      grid-area: brand;
+      justify-self: start;
+      gap: 10px;
+    }
+
+    .lang-drop {
+      grid-area: lang;
+
+      // Globe-only pill; current language stays announced via summary aria-label
+      summary {
+        width: 44px;
+        min-width: 44px;
+        padding: 6px 0;
+        justify-content: center;
+        gap: 0;
+
+        > span,
+        .chev {
+          display: none;
+        }
+      }
+
+      .globe {
+        width: 18px;
+        height: 18px;
+      }
+    }
+
+    .nav-toggle {
+      grid-area: toggle;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 44px;
+      padding: 0;
+      margin: 0;
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold2);
+      border-radius: 12px;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+
+      &:hover {
+        background: var(--gold);
+        color: $ink-on-gold;
+        border-color: var(--gold);
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 2px;
+      }
+    }
+
+    &.nav-open .nav-toggle {
+      background: var(--gold);
+      color: $ink-on-gold;
+      border-color: var(--gold);
+    }
+
+    nav.menu {
+      display: none;
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(100% + 10px);
+      z-index: 30;
+      margin: 0;
+      width: auto;
+      flex-direction: column;
+      flex-wrap: nowrap;
+      gap: 2px;
+      padding: 8px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.6);
+
+      a {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        font-size: 14px;
+        box-shadow: none;
+
+        + a {
+          border-top: 1px solid rgba(58, 50, 32, 0.55);
+          border-top-left-radius: 0;
+          border-top-right-radius: 0;
+        }
+
+        &.on {
+          color: var(--gold);
+          background: rgba(224, 194, 122, 0.1);
+          box-shadow: inset 3px 0 0 var(--gold);
+        }
+
+        &:focus-visible {
+          outline: 2px solid var(--gold);
+          outline-offset: -2px;
+        }
+      }
+    }
+
+    &.nav-open nav.menu {
+      display: flex;
+      animation: nav-panel-in 0.18s ease-out;
+    }
+  }
+
+  .nav-bars {
+    position: relative;
+    display: block;
+    width: 22px;
+    height: 16px;
+
+    span {
+      position: absolute;
+      left: 0;
+      width: 22px;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: transform 0.22s ease, opacity 0.15s ease, top 0.22s ease;
+
+      &:nth-child(1) { top: 0; }
+      &:nth-child(2) { top: 7px; }
+      &:nth-child(3) { top: 14px; }
+    }
+  }
+
+  header.top.nav-open .nav-bars span {
+    &:nth-child(1) {
+      top: 7px;
+      transform: rotate(45deg);
+    }
+
+    &:nth-child(2) {
+      opacity: 0;
+    }
+
+    &:nth-child(3) {
+      top: 7px;
+      transform: rotate(-45deg);
+    }
+  }
+}
+
+@media (max-width: $bp-nav) and (prefers-reduced-motion: reduce) {
+  .nav-bars span {
+    transition: none;
+  }
+
+  html.nav-js header.top.nav-open nav.menu {
+    animation: none;
+  }
+}
+
+// No-JS fallback between 641px and 799px: links move onto their own row under the logo.
+@include between($bp-md-up, $bp-nav) {
+  html:not(.nav-js) header.top {
+    flex-wrap: wrap;
+    row-gap: 8px;
+
+    nav.menu {
+      order: 3;
+      flex-basis: 100%;
+      margin-left: -8px;
+    }
+  }
+}
+
+// Narrowest phones: scale the full wordmark down slightly to fit beside globe and hamburger.
+@include below($bp-xs) {
+  html.nav-js header.top {
+    .brand {
+      gap: 8px;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+    }
+
+    .brand-word {
+      height: 13px;
+    }
+  }
+}

@@ -1,0 +1,42 @@
+// Japanese and Korean typography: display fonts lack CJK glyphs, so fall back
+// to system CJK sans-serif and drop letter-spacing and uppercase transforms.
+
+:lang(ja) {
+  --cjk: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  line-break: strict;
+}
+
+:lang(ko) {
+  --cjk: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+  word-break: keep-all;
+}
+
+body:lang(ja),
+body:lang(ko) {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", var(--cjk);
+}
+
+:lang(ja) :is(.brand, h1, blockquote.quote p, .card.game h3, .punch, .prisons h3),
+:lang(ko) :is(.brand, h1, blockquote.quote p, .card.game h3, .punch, .prisons h3) {
+  font-family: "Playfair SC", var(--cjk);
+}
+
+:lang(ja) :is(h2, .lang a, nav.menu a, .btn, .lang-drop summary, .kicker, .hero-sub-title, details.more-info summary, .nl-title, .cookie-actions button),
+:lang(ko) :is(h2, .lang a, nav.menu a, .btn, .lang-drop summary, .kicker, .hero-sub-title, details.more-info summary, .nl-title, .cookie-actions button) {
+  font-family: "Allerta Stencil", var(--cjk);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+:lang(ja) :is(.tagline, .card.game .sub, .game-head .sub, .badge, .facts dt, .facts-dl dt, .ptag, .gplay small),
+:lang(ko) :is(.tagline, .card.game .sub, .game-head .sub, .badge, .facts dt, .facts-dl dt, .ptag, .gplay small) {
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+:lang(ja) h1,
+:lang(ko) h1,
+:lang(ja) .punch,
+:lang(ko) .punch {
+  line-height: 1.35;
+}

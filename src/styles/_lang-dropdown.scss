@@ -1,0 +1,146 @@
+// Language dropdown (<details class="lang-drop">) and legacy pill links.
+@use "variables" as *;
+
+.lang {
+  white-space: nowrap;
+
+  a {
+    display: inline-block;
+    font-family: $font-ui;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    padding: 6px 10px;
+    border-radius: 999px;
+    margin-left: 6px;
+
+    &.on {
+      background: var(--gold);
+      color: $ink-on-gold;
+      border-color: var(--gold);
+    }
+  }
+
+  @include above($bp-md-up) {
+    header.top & {
+      display: flex;
+      gap: 4px;
+      flex: none;
+
+      a {
+        margin-left: 0;
+        padding: 4px 8px;
+        font-size: 12px;
+        letter-spacing: 1px;
+      }
+    }
+  }
+}
+
+.lang-drop {
+  position: relative;
+
+  summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 6px 14px;
+    font-family: $font-ui;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    border: 1px solid var(--gold2);
+    border-radius: 999px;
+    user-select: none;
+    white-space: nowrap;
+
+    &:hover {
+      background: var(--gold);
+      color: $ink-on-gold;
+      border-color: var(--gold);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+
+  &[open] summary {
+    background: var(--gold);
+    color: $ink-on-gold;
+    border-color: var(--gold);
+  }
+
+  .chev {
+    transition: transform 0.15s;
+  }
+
+  &[open] .chev {
+    transform: rotate(180deg);
+  }
+
+  nav {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    z-index: 20;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 6px;
+    min-width: 230px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+    a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 15px;
+      white-space: nowrap;
+
+      &:hover,
+      &:focus-visible {
+        background: $surface-hover;
+        color: #fff;
+        outline: none;
+      }
+
+      &.on {
+        color: var(--gold);
+        background: rgba(224, 194, 122, 0.1);
+
+        &::after {
+          content: " ✓";
+          float: right;
+          margin-left: 12px;
+        }
+      }
+    }
+  }
+
+  @include below($bp-md) {
+    summary {
+      min-height: 44px;
+      min-width: 64px;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    nav {
+      min-width: min(260px, calc(100vw - 32px));
+    }
+  }
+}

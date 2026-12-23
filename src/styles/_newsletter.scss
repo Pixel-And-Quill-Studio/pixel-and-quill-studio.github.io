@@ -1,0 +1,91 @@
+// Brevo double opt-in newsletter signup block.
+@use "variables" as *;
+
+.newsletter {
+  margin: 28px 0;
+
+  &.compact {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    margin: 0 0 14px;
+  }
+}
+
+.nl-title {
+  font-family: $font-ui;
+  color: var(--gold);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin: 0 0 0.4em;
+}
+
+.nl-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+
+  input {
+    flex: 1 1 220px;
+    min-width: 0;
+    background: #0b0b0d;
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 11px 14px;
+    font: inherit;
+
+    &:focus {
+      outline: 2px solid var(--gold);
+      border-color: var(--gold);
+    }
+  }
+
+  .btn {
+    flex: 0 0 auto;
+    cursor: pointer;
+    border: 0;
+    font: inherit;
+  }
+}
+
+.nl-consent {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: 14px;
+  color: var(--muted);
+  margin: 12px 0;
+
+  input {
+    accent-color: var(--gold);
+    margin-top: 3px;
+  }
+}
+
+.nl-btn {
+  margin-top: 4px;
+  cursor: pointer;
+  border: 0;
+  font: inherit;
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: wait;
+  }
+}
+
+.nl-msg {
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  border: 1px solid var(--gold);
+  background: rgba(224, 190, 110, 0.08);
+  color: var(--gold);
+
+  &.err {
+    border-color: $error-border;
+    color: $error-text;
+    background: rgba(192, 96, 90, 0.08);
+  }
+}

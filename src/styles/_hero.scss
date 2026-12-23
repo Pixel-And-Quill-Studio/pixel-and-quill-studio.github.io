@@ -1,0 +1,123 @@
+// Home hero section showcasing Sentence and fanned phone screenshots.
+@use "variables" as *;
+
+.hero-s {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  align-items: center;
+  margin: 0 0 10px;
+
+  @include below($bp-hero) {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
+
+.kicker {
+  font-family: $font-ui;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold2);
+  margin: 0;
+}
+
+h1.game-title {
+  font-size: clamp(46px, 8vw, 68px);
+  margin: 0.05em 0 0;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.hero-sub-title {
+  font-family: $font-ui;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold2);
+  font-size: 14px;
+  margin: 0.3em 0 1em;
+}
+
+.punch {
+  font-family: $font-display;
+  color: var(--text);
+  font-size: clamp(22px, 3.6vw, 28px);
+  line-height: 1.25;
+  margin: 0 0 0.6em;
+
+  span {
+    display: block;
+
+    + span {
+      color: var(--gold);
+    }
+  }
+
+  &.small {
+    font-size: clamp(20px, 5vw, 24px);
+    margin: 0.4em 0 0.8em;
+  }
+}
+
+.hero-lead {
+  color: var(--muted);
+  margin: 0 0 1em;
+}
+
+.phones {
+  position: relative;
+  height: 440px;
+
+  .ph {
+    position: absolute;
+    width: 190px;
+    height: auto;
+    border-radius: 18px;
+    border: 2px solid var(--gold2);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+  }
+
+  .ph0 {
+    left: 0;
+    top: 40px;
+    transform: rotate(-6deg);
+    opacity: 0.9;
+  }
+
+  .ph1 {
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    width: 220px;
+    z-index: 2;
+  }
+
+  .ph2 {
+    right: 0;
+    top: 40px;
+    transform: rotate(6deg);
+    opacity: 0.9;
+  }
+
+  @include below($bp-hero) {
+    height: 300px;
+    order: -1;
+    max-width: 360px;
+    margin: 0 auto;
+    width: 100%;
+
+    .ph {
+      width: 130px;
+    }
+
+    .ph1 {
+      width: 155px;
+    }
+
+    .ph0,
+    .ph2 {
+      top: 30px;
+    }
+  }
+}

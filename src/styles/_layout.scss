@@ -1,0 +1,80 @@
+// Page container, top header bar, and studio brand mark.
+@use "variables" as *;
+
+.wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+header.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+  margin-bottom: 28px;
+
+  @include below($bp-md) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand lang"
+      "menu menu";
+    align-items: center;
+    row-gap: 8px;
+
+    .brand {
+      grid-area: brand;
+      min-width: 0;
+    }
+
+    .lang-drop {
+      grid-area: lang;
+    }
+  }
+
+  @include above($bp-md-up) {
+    flex-wrap: nowrap;
+    gap: 10px;
+
+    .brand {
+      flex: 0 1 auto;
+      min-width: 0;
+    }
+  }
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: $font-display;
+  color: var(--gold);
+  font-size: 22px;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  display: block;
+
+  @include below($bp-sm) {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+.brand-word {
+  height: 24px;
+  width: auto;
+  display: block;
+
+  @include below($bp-sm) {
+    height: 17px;
+  }
+}
