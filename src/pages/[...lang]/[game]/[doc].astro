@@ -1,0 +1,38 @@
+---
+/** Game-specific legal documents (e.g. /one-last-heist/privacy/, /fr/one-last-heist/terms/). */
+import Layout from "../../../layouts/Layout.astro";
+import BindingNote from "../../../components/BindingNote.astro";
+import { GAMES, LANGS, PUBLISHED, SITE } from "../../../lib/config";
+import { loc, t } from "../../../lib/i18n";
+import { url } from "../../../lib/urls";
+import { localizedFile, md } from "../../../lib/legal";
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of PUBLISHED) {
+    const langParam = LANGS[lang].prefix.replace(/\/$/, "") || undefined;
+    for (const game of GAMES) {
+      for (const doc of Object.keys(game.legal_docs ?? {})) {
+        paths.push({
+          params: { lang: langParam, game: game.slug, doc },
+          props: { lang, game, doc },
+        });
+      }
+    }
+  }
+  return paths;
+}
+
+const { lang, game: g, doc } = Astro.props;
+const gameKey = `game:${g.slug}`;
+const pageKey = `${gameKey}:${doc}`;
+const name = loc(g.name, lang);
+const title = `${t(lang, doc)} — ${name} — ${SITE.name}`;
+const desc = t(lang, `game_${doc}_desc`).replace("{game}", name);
+const bodyHtml = md(localizedFile(g.legal_docs[doc], lang), lang);
+---
+<Layout pageKey={pageKey} lang={lang} title={title} desc={desc} nav="games">
+  <p class="crumb"><a href={url(gameKey, lang)}>← {name}</a></p>
+  <BindingNote pageKey={pageKey} lang={lang} />
+  <Fragment set:html={bodyHtml} />
+</Layout>

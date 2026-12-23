@@ -1,0 +1,36 @@
+---
+/** Studio home page (English at /, other languages at /<lang>/). */
+import Layout from "../../layouts/Layout.astro";
+import Hero from "../../components/Hero.astro";
+import GamesGrid from "../../components/GamesGrid.astro";
+import Newsletter from "../../components/Newsletter.astro";
+import { SITE } from "../../lib/config";
+import { loc, t } from "../../lib/i18n";
+import { langPaths, url } from "../../lib/urls";
+import { getGame } from "../../lib/games";
+
+export function getStaticPaths() {
+  return langPaths();
+}
+
+const { lang } = Astro.props;
+const s = SITE;
+const sentence = getGame("sentence");
+---
+<Layout pageKey="home" lang={lang} title={loc(s.home_title, lang)} desc={loc(s.about, lang)} nav="home" home={true}>
+  <Hero g={sentence} lang={lang} />
+
+  <h2>{t(lang, "our_games")}</h2>
+  <GamesGrid lang={lang} />
+  <p class="more"><a href={url("games", lang)}>{t(lang, "all_games")} →</a></p>
+
+  <h2>{t(lang, "studio")}</h2>
+  <p>{loc(s.about, lang)}</p>
+  <blockquote class="card founder">
+    <p>{loc(s.founder, lang)}</p>
+    <footer>— {t(lang, "founder_sign")}</footer>
+  </blockquote>
+  <p><a class="btn" href={url("contact", lang)}>{t(lang, "contact")}</a></p>
+
+  <Newsletter lang={lang} />
+</Layout>

@@ -1,0 +1,101 @@
+---
+/** Press kit page for Sentence (/press/ and /<lang>/press/). */
+import Layout from "../../layouts/Layout.astro";
+import PlayBadge from "../../components/PlayBadge.astro";
+import Trailer from "../../components/Trailer.astro";
+import { SITE } from "../../lib/config";
+import { loc, t } from "../../lib/i18n";
+import { langPaths } from "../../lib/urls";
+import { getGame, pressLang, pressShotsLang, pressTrailer16, shot, statusText } from "../../lib/games";
+
+export function getStaticPaths() {
+  return langPaths();
+}
+
+const { lang } = Astro.props;
+const s = SITE;
+const sg = getGame("sentence");
+const title = `${t(lang, "press_title")} — ${s.name}`;
+const facts = Object.fromEntries(sg.facts.map((f: any) => [f.key, loc(f.value, lang)]));
+const kitLang = pressLang(lang);
+const shotsLang = pressShotsLang(lang);
+const shotKeys = ["title", "weekly", "card", "verdict", "card2", "loss", "woman", "win", "leaderboard"];
+const shotAlts = t(lang, "press_shot_alt");
+const shotsList = shotKeys.map((k) => ({
+  src: `/press/shots/${shotsLang}/sentence-${shotsLang}-${k}.jpg`,
+  alt: shotAlts[k],
+}));
+---
+<Layout pageKey="press" lang={lang} title={title} desc={t(lang, "press_desc")}>
+  <h1>{t(lang, "press_title")} — {loc(sg.name, lang)}</h1>
+  <p class="lead">{t(lang, "press_intro")}</p>
+  <p class="ctas">
+    <a class="btn gold" href={`/press/sentence-press-kit-${kitLang}.zip`} download>{t(lang, "dl_kit")}</a>
+    <PlayBadge g={sg} lang={lang} />
+  </p>
+
+  <div class="card">
+    <h2 class="inline">{t(lang, "fact_sheet")}</h2>
+    <dl class="facts-dl">
+      <dt>{t(lang, "fact_game")}</dt><dd>{loc(sg.name, lang)} — {loc(sg.subtitle, lang)}</dd>
+      <dt>{t(lang, "fact_studio")}</dt><dd>{t(lang, "studio_value")}</dd>
+      <dt>{t(lang, "fact_genre")}</dt><dd>{facts.genre}</dd>
+      <dt>{t(lang, "fact_content")}</dt><dd>{facts.content}</dd>
+      <dt>{t(lang, "fact_platform")}</dt><dd>{facts.platform} · Google Play</dd>
+      <dt>{t(lang, "fact_release")}</dt><dd>{statusText(sg, lang)}</dd>
+      <dt>{t(lang, "fact_languages")}</dt><dd>{facts.languages}</dd>
+      <dt>{t(lang, "fact_model")}</dt><dd>{facts.model}</dd>
+      <dt>{t(lang, "fact_age")}</dt><dd>{facts.age}</dd>
+      <dt>{t(lang, "fact_contact")}</dt><dd><a href={`mailto:${s.email}`}>{s.email}</a></dd>
+    </dl>
+  </div>
+
+  <h2>{t(lang, "short_desc")}</h2>
+  <p>{loc(sg.pitch, lang)}</p>
+
+  <h2>{t(lang, "long_desc")}</h2>
+  {loc(sg.description, lang).map((x: string) => <p>{x}</p>)}
+
+  <h2>{t(lang, "dl_trailer")}</h2>
+  <Trailer g={sg} lang={lang} heading={false} />
+  <p class="links">
+    <a href={pressTrailer16(lang)} download>16:9 (1920×1080)</a>
+    <a href={shot(sg.trailer.src, lang)} download>9:16 (720×1280)</a>
+  </p>
+  <div class="ctas"><PlayBadge g={sg} lang={lang} /></div>
+
+  <h2>{t(lang, "dl_shots")}</h2>
+  <div class="gallery shots">
+    {shotsList.map((n) => (
+      <figure>
+        <a href={n.src} download><img src={n.src} alt={n.alt} width="1080" height="1920" loading="lazy"></a>
+        <figcaption><a href={n.src} download>{t(lang, "full_size")}</a></figcaption>
+      </figure>
+    ))}
+  </div>
+
+  <h2>{t(lang, "dl_flyers")}</h2>
+  <div class="links">
+    <a href="/press/flyers/sentence-flyer-fr.jpg" download>{t(lang, "dl_flyer_web")}</a>
+    <a href="/press/flyers/sentence-flyer-fr-print-bleed.jpg" download>{t(lang, "dl_flyer_print")}</a>
+  </div>
+
+  <h2>{t(lang, "dl_logos")}</h2>
+  <div class="logos">
+    <a class="card logo" href="/press/sentence-icon-512.png" download>
+      <img src="/press/sentence-icon-512.png" alt={t(lang, "logo_icon")} width="96" height="96">
+      <span>{t(lang, "logo_icon")}</span>
+    </a>
+    <a class="card logo" href="/assets/brand/logo-full.svg" download="pixel-and-quill-studio-logo.svg">
+      <img src="/assets/brand/logo-full.svg" alt={t(lang, "logo_studio")} width="160" height="96">
+      <span>{t(lang, "logo_studio")}</span>
+    </a>
+    <a class="card logo" href="/assets/brand/logo-icon.svg" download="pixel-and-quill-studio-emblem.svg">
+      <img src="/assets/brand/logo-icon.svg" alt={t(lang, "logo_studio_icon")} width="96" height="96">
+      <span>{t(lang, "logo_studio_icon")}</span>
+    </a>
+  </div>
+
+  <h2>{t(lang, "contact")}</h2>
+  <p>{t(lang, "press_mail_note")} <a class="mail" href={`mailto:${s.email}`}>{s.email}</a></p>
+</Layout>

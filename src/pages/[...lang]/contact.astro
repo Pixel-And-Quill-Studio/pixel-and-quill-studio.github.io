@@ -1,0 +1,33 @@
+---
+/** Studio contact page (/contact/ and /<lang>/contact/). */
+import Layout from "../../layouts/Layout.astro";
+import { SITE } from "../../lib/config";
+import { t } from "../../lib/i18n";
+import { langPaths, url } from "../../lib/urls";
+
+export function getStaticPaths() {
+  return langPaths();
+}
+
+const { lang } = Astro.props;
+const s = SITE;
+const title = `${t(lang, "contact")} — ${s.name}`;
+---
+<Layout pageKey="contact" lang={lang} title={title} desc={t(lang, "contact_intro")} nav="contact">
+  <h1>{t(lang, "contact")}</h1>
+  <p class="lead">{t(lang, "contact_intro")}</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">{t(lang, "contact_mail")}</h2>
+    <p><a class="mail" href={`mailto:${s.email}`}>{s.email}</a></p>
+
+    <h2>{t(lang, "contact_phone")}</h2>
+    <p><a class="mail" href={s.phone_tel}>{s.phone}</a></p>
+
+    <h2>{t(lang, "contact_pub")}</h2>
+    <p>{s.name} — {s.owner}, EI<br>{s.address}</p>
+  </div>
+
+  <p class="muted">{t(lang, "contact_note")} <a href={url("privacy", lang)}>{t(lang, "privacy")}</a></p>
+  <p><a href={url("legal", lang)}>{t(lang, "legal")}</a></p>
+</Layout>

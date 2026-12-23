@@ -1,0 +1,31 @@
+---
+/** Studio-wide legal pages: legal-notice, privacy, terms (in all published languages). */
+import Layout from "../../layouts/Layout.astro";
+import BindingNote from "../../components/BindingNote.astro";
+import { LANGS, PUBLISHED, SITE } from "../../lib/config";
+import { t } from "../../lib/i18n";
+import { localizedFile, md, STUDIO_LEGAL_DOCS } from "../../lib/legal";
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of PUBLISHED) {
+    const langParam = LANGS[lang].prefix.replace(/\/$/, "") || undefined;
+    for (const [pageKey, slug] of Object.entries(STUDIO_LEGAL_DOCS)) {
+      paths.push({
+        params: { lang: langParam, legalDoc: slug },
+        props: { lang, pageKey, slug },
+      });
+    }
+  }
+  return paths;
+}
+
+const { lang, pageKey, slug } = Astro.props;
+const title = `${t(lang, pageKey)} — ${SITE.name}`;
+const desc = t(lang, `${pageKey}_desc`);
+const bodyHtml = md(localizedFile(`content/legal/${slug}.{lang}.md`, lang), lang);
+---
+<Layout pageKey={pageKey} lang={lang} title={title} desc={desc}>
+  <BindingNote pageKey={pageKey} lang={lang} />
+  <Fragment set:html={bodyHtml} />
+</Layout>
