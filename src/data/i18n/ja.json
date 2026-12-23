@@ -129,5 +129,7 @@
   "updates_desc": "Android版リリース以降のSentenceのアップデート内容をバージョンごとに紹介します：新コンテンツ、対応言語、改善点。",
   "updates_intro": "Google Playで公開されたSentenceの新要素を、バージョンごとに詳しく紹介します：コンテンツ、対応言語、改善点。",
   "updates_link": "すべてのアップデート情報・更新履歴を見る",
-  "updates_back_game": "← Sentenceに戻る"
+  "updates_back_game": "← Sentenceに戻る",
+  "menu_open": "メニューを開く",
+  "menu_close": "メニューを閉じる"
 }

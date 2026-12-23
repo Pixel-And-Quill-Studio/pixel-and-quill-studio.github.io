@@ -129,5 +129,7 @@
   "updates_desc": "Notas de atualização de Sentence, versão por versão desde o lançamento no Android: novo conteúdo, idiomas e melhorias.",
   "updates_intro": "Todas as novidades de Sentence publicadas no Google Play, detalhadas versão por versão: conteúdo, idiomas e melhorias.",
   "updates_link": "Ver todas as novidades e notas de atualização",
-  "updates_back_game": "← Voltar para Sentence"
+  "updates_back_game": "← Voltar para Sentence",
+  "menu_open": "Abrir o menu",
+  "menu_close": "Fechar o menu"
 }

@@ -191,6 +191,24 @@ export const SWITCH_SCRIPT =
   "d.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;sm.focus()}});" +
   "document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false})});";
 
+
+// ---------- Mobile navigation (hamburger, active only at <= 799px) ----------
+// Without JS the class "nav-js" is never set, so the links stay visible in the header.
+export const NAV_SCRIPT =
+  "(function(){var h=document.querySelector('header.top');if(!h)return;" +
+  "var b=h.querySelector('.nav-toggle'),m=h.querySelector('nav.menu'),ld=h.querySelector('details.lang-drop');if(!b||!m)return;" +
+  "var mq=window.matchMedia('(max-width:799px)');" +
+  "function setOpen(o){h.classList.toggle('nav-open',o);b.setAttribute('aria-expanded',o?'true':'false');" +
+  "b.setAttribute('aria-label',o?b.dataset.labelClose:b.dataset.labelOpen);if(o&&ld&&ld.open)ld.open=false;}" +
+  "function isOpen(){return h.classList.contains('nav-open');}" +
+  "b.addEventListener('click',function(e){e.stopPropagation();setOpen(!isOpen())});" +
+  "m.addEventListener('click',function(e){if(e.target.closest('a')&&isOpen())setOpen(false)});" +
+  "if(ld)ld.addEventListener('toggle',function(){if(ld.open&&isOpen())setOpen(false)});" +
+  "document.addEventListener('click',function(e){if(isOpen()&&!m.contains(e.target)&&!b.contains(e.target))setOpen(false)});" +
+  "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&isOpen()){setOpen(false);b.focus()}});" +
+  "function onMq(){if(!mq.matches&&isOpen())setOpen(false)}mq.addEventListener?mq.addEventListener('change',onMq):mq.addListener(onMq);" +
+  "window.addEventListener('pageshow',function(){if(isOpen())setOpen(false)})})();";
+
 // ---------- Audience measurement (loaded only after consent) ----------
 export const GA_MEASUREMENT_ID = "G-7VHPQT581J";
 const CONSENT_KEY = "pq-cookie-consent";
