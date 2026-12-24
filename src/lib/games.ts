@@ -22,6 +22,11 @@ export function badgeText(g: any, lang: string): string {
   return g.status_badge ? loc(g.status_badge, lang) : statusText(g, lang);
 }
 
+/** True when the game's Google Play page is open for pre-registration (not released yet). */
+export function isPreregistration(g: any): boolean {
+  return Boolean(g?.store?.google_play && g?.store?.preregistration);
+}
+
 /** Google Play listing URL with a language `hl` parameter (English keeps the canonical URL). */
 export function playStoreUrl(g: any, lang: string): string | null {
   const play = g?.store?.google_play;
@@ -46,6 +51,12 @@ export function playStoreUrl(g: any, lang: string): string | null {
 export function playBadgeSrc(lang: string): string {
   const code = LANGS[lang] ? lang : DEFAULT;
   return `/assets/badges/google-play-${code}.png`;
+}
+
+/** Official localized "Pre-register on Google Play" badge PNG stored under public/assets/badges/. */
+export function preregBadgeSrc(lang: string): string {
+  const code = LANGS[lang] ? lang : DEFAULT;
+  return `/assets/badges/google-play-prereg-${code}.png`;
 }
 
 /** Localized screenshot or trailer path (falls back to English when absent in public/). */

@@ -1141,7 +1141,7 @@
           }
         }
       ],
-      "status": "in_production",
+      "status": "preregistration",
       "icon": "assets/games/one-last-heist/icon.webp",
       "splash": {
         "src": "assets/games/one-last-heist/splash.webp",
@@ -1543,7 +1543,8 @@
         ]
       },
       "store": {
-        "google_play": null
+        "google_play": "https://play.google.com/store/apps/details?id=com.onelastheist.robberygame",
+        "preregistration": true
       },
       "details": "content/games/one-last-heist.{lang}.md",
       "legal_docs": {

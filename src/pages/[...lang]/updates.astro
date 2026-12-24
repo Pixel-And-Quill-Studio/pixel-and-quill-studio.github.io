@@ -1,10 +1,11 @@
 ---
 /** Studio-wide release history / Nouveautés (/updates/ and /<lang>/updates/). */
 import Layout from "../../layouts/Layout.astro";
+import PlayBadge from "../../components/PlayBadge.astro";
 import { SITE, UPDATES } from "../../lib/config";
 import { loc, t } from "../../lib/i18n";
 import { langPaths, url } from "../../lib/urls";
-import { getGame } from "../../lib/games";
+import { getGame, playStoreUrl } from "../../lib/games";
 
 export function getStaticPaths() {
   return langPaths();
@@ -21,14 +22,17 @@ const title = `${t(lang, "updates_title")} — ${SITE.name}`;
     {UPDATES.releases.map((rel: any) => {
       const game = getGame(rel.game ?? "sentence");
       return (
-        <article class="card upd-card" id={"v" + rel.version.replace(/[^0-9a-zA-Z]+/g, "-")}>
+        <article
+          class="card upd-card"
+          id={rel.version ? "v" + rel.version.replace(/[^0-9a-zA-Z]+/g, "-") : (rel.id ?? rel.game)}
+        >
           <div class="upd-head">
             {game && (
               <a class="upd-game" href={url(`game:${game.slug}`, lang)}>
                 {loc(game.name, lang)}
               </a>
             )}
-            <span class="upd-ver">v{rel.version}</span>
+            {rel.version && <span class="upd-ver">v{rel.version}</span>}
             {rel.tag && <span class="badge available">{loc(rel.tag, lang)}</span>}
             <span class="upd-date">{loc(rel.date, lang)}</span>
           </div>
@@ -37,6 +41,9 @@ const title = `${t(lang, "updates_title")} — ${SITE.name}`;
           <ul class="upd-list">
             {loc(rel.items, lang).map((item: string) => <li>{item}</li>)}
           </ul>
+          {rel.store_link && game && playStoreUrl(game, lang) && (
+            <div class="upd-store"><PlayBadge g={game} lang={lang} /></div>
+          )}
         </article>
       );
     })}

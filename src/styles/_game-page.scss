@@ -275,3 +275,18 @@ details.more-info {
     padding: 0;
   }
 }
+
+// Pre-registration block (game open for pre-registration on Google Play).
+.prereg {
+  h2 {
+    margin-top: 0;
+  }
+
+  p {
+    margin-bottom: 14px;
+  }
+
+  .ctas {
+    margin-bottom: 0;
+  }
+}

@@ -1,5 +1,5 @@
 ## Estado del desarrollo
-One Last Heist está en producción en Pixel & Quill Studio. Su fecha de lanzamiento y su ficha de Google Play se publicarán en esta página cuando salga el juego. La información siguiente describe la versión prevista para el lanzamiento.
+El prerregistro de One Last Heist está abierto en Google Play. Si te registras previamente, recibirás una notificación en cuanto salga el juego. La información siguiente describe la versión prevista para el lanzamiento.
 
 ## Edad y contenido
 One Last Heist es una ficción sobre atracos: delitos, policía, detenciones y violencia implícita, con un tono ligero. No está dirigido a menores de 13 años: en el primer inicio, el juego pide solo tu año de nacimiento, guarda únicamente una franja de edad en tu dispositivo y permanece bloqueado por debajo de los 13 años. Entre los 13 y los 17 años, te recuerda pedir permiso a un progenitor o tutor legal antes de jugar.

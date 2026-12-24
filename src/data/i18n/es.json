@@ -33,7 +33,8 @@
     "coming_soon": "Próximamente en Google Play",
     "available": "Disponible en Google Play",
     "in_development": "En desarrollo",
-    "in_production": "En producción"
+    "in_production": "En producción",
+    "preregistration": "Prerregistro abierto"
   },
   "founder_sign": "Styvens Wentz, fundador de Pixel & Quill Studio",
   "game_line": "— una frase del juego",
@@ -62,6 +63,9 @@
   "gp_soon_top": "Muy pronto en",
   "gp_soon_aria": "Muy pronto en Google Play: la página aún no está publicada",
   "gp_alt": "Disponible en Google Play",
+  "gp_prereg_alt": "Registro previo en Google Play",
+  "prereg_title": "El prerregistro está abierto en Google Play",
+  "prereg_text": "El prerregistro de One Last Heist está abierto en Google Play. Si te registras previamente, recibirás una notificación en cuanto salga el juego.",
   "new_game": "Nuevo juego",
   "prisons_title": "Seis prisiones",
   "free": "Gratis",

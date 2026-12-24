@@ -1,6 +1,71 @@
 {
   "releases": [
     {
+      "game": "one-last-heist",
+      "id": "one-last-heist-preregistration",
+      "date": {
+        "fr": "24 décembre 2026",
+        "en": "December 24, 2026",
+        "de": "24. Dezember 2026",
+        "es": "24 de diciembre de 2026",
+        "it": "24 dicembre 2026",
+        "ja": "2026年12月24日",
+        "ko": "2026년 12월 24일",
+        "pl": "24 grudnia 2026",
+        "pt-BR": "24 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Les préinscriptions à One Last Heist sont ouvertes",
+        "en": "Pre-registration for One Last Heist is open",
+        "es": "El prerregistro de One Last Heist está abierto",
+        "pt-BR": "O pré-registro de One Last Heist está aberto",
+        "de": "Vorregistrierung für One Last Heist möglich",
+        "it": "La preregistrazione a One Last Heist è aperta",
+        "ja": "One Last Heist の事前登録受付開始",
+        "ko": "One Last Heist 사전 등록 시작",
+        "pl": "Ruszyła prerejestracja One Last Heist"
+      },
+      "items": {
+        "fr": [
+          "One Last Heist, le jeu de braquage au tour par tour de Pixel & Quill Studio, est désormais ouvert aux préinscriptions sur Google Play.",
+          "En te préinscrivant, tu recevras une notification dès la sortie du jeu."
+        ],
+        "en": [
+          "One Last Heist, the turn-based heist game by Pixel & Quill Studio, is now open for pre-registration on Google Play.",
+          "If you pre-register, you will get a notification as soon as the game is released."
+        ],
+        "es": [
+          "One Last Heist, el juego de atracos por turnos de Pixel & Quill Studio, ya está disponible para prerregistro en Google Play.",
+          "Si te registras previamente, recibirás una notificación en cuanto salga el juego."
+        ],
+        "pt-BR": [
+          "One Last Heist, o jogo de assaltos por turnos da Pixel & Quill Studio, já está aberto para pré-registro no Google Play.",
+          "Ao fazer o pré-registro, você recebe uma notificação assim que o jogo for lançado."
+        ],
+        "de": [
+          "Für One Last Heist, das rundenbasierte Heist-Spiel von Pixel & Quill Studio, ist jetzt die Vorregistrierung bei Google Play möglich.",
+          "Wenn du dich vorregistrierst, erhältst du eine Benachrichtigung, sobald das Spiel erscheint."
+        ],
+        "it": [
+          "One Last Heist, il gioco di rapine a turni di Pixel & Quill Studio, è ora aperto alla preregistrazione su Google Play.",
+          "Preregistrandoti, riceverai una notifica non appena il gioco sarà disponibile."
+        ],
+        "ja": [
+          "Pixel & Quill Studio のターン制強盗ゲーム「One Last Heist」の事前登録が Google Play で始まりました。",
+          "事前登録すると、ゲームの配信開始時に通知が届きます。"
+        ],
+        "ko": [
+          "Pixel & Quill Studio의 턴제 하이스트 게임 One Last Heist의 사전 등록이 Google Play에서 시작되었습니다.",
+          "사전 등록하면 게임이 출시될 때 알림을 받을 수 있습니다."
+        ],
+        "pl": [
+          "One Last Heist, turowa gra o skokach od Pixel & Quill Studio, jest już dostępna w prerejestracji w Google Play.",
+          "Jeśli zarejestrujesz się wcześniej, otrzymasz powiadomienie, gdy gra się ukaże."
+        ]
+      },
+      "store_link": true
+    },
+    {
       "game": "sentence",
       "version": "1.1.0",
       "date": {

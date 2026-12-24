@@ -5,3 +5,6 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 Use of these badges is subject to Google's brand guidelines:
 https://play.google.com/intl/en_us/badges/
 https://developer.android.com/distribute/marketing-tools/brand-guidelines
+
+The "Pre-register on Google Play" badges (google-play-prereg-<lang>.png) come from the official
+badge downloads listed on the same page (Google Partner Marketing Hub assets).

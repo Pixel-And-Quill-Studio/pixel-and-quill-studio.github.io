@@ -1,14 +1,20 @@
 ---
-/** Official Google Play badge when the store page exists, otherwise a non-clickable "coming soon" badge. */
+/**
+ * Official Google Play badge linking to the store page:
+ * - "Get it on Google Play" when the game is available;
+ * - "Pre-register on Google Play" when the game is open for pre-registration (store.preregistration);
+ * - otherwise a non-clickable "coming soon" badge.
+ */
 import { t } from "../lib/i18n";
-import { playBadgeSrc, playStoreUrl } from "../lib/games";
+import { isPreregistration, playBadgeSrc, playStoreUrl, preregBadgeSrc } from "../lib/games";
 
 const { g, lang } = Astro.props;
 const store = playStoreUrl(g, lang);
-const src = playBadgeSrc(lang);
-const alt = t(lang, "gp_alt");
+const prereg = isPreregistration(g);
+const src = prereg ? preregBadgeSrc(lang) : playBadgeSrc(lang);
+const alt = t(lang, prereg ? "gp_prereg_alt" : "gp_alt");
 const icon = `<svg viewBox="0 0 24 26" width="22" height="24" aria-hidden="true"><path fill="currentColor" d="M3 1.5 21.5 13 3 24.5z"/></svg>`;
 ---
 {store
-  ? <a class="gplay-badge" href={store} target="_blank" rel="noopener"><img src={src} alt={alt} width="646" height="250"></a>
+  ? <a class="gplay-badge" href={store} target="_blank" rel="noopener"><img src={src} alt={alt} width={prereg ? 270 : 646} height={prereg ? 80 : 250}></a>
   : <span class="gplay soon" role="img" aria-label={t(lang, "gp_soon_aria")}><Fragment set:html={icon} /><span><small>{t(lang, "gp_soon_top")}</small>Google Play</span></span>}
