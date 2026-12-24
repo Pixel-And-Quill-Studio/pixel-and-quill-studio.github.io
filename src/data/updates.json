@@ -222,17 +222,17 @@
     },
     {
       "game": "sentence",
-      "version": "1.0.13 – 1.0.14",
+      "version": "1.0.14",
       "date": {
-        "fr": "8 et 11 décembre 2026",
-        "en": "December 8 and 11, 2026",
-        "de": "8. und 11. Dezember 2026",
-        "es": "8 y 11 de diciembre de 2026",
-        "it": "8 e 11 dicembre 2026",
-        "ja": "2026年12月8日・11日",
-        "ko": "2026년 12월 8일·11일",
-        "pl": "8 i 11 grudnia 2026",
-        "pt-BR": "8 e 11 de dezembro de 2026"
+        "fr": "11 décembre 2026",
+        "en": "December 11, 2026",
+        "de": "11. Dezember 2026",
+        "es": "11 de diciembre de 2026",
+        "it": "11 dicembre 2026",
+        "ja": "2026年12月11日",
+        "ko": "2026년 12월 11일",
+        "pl": "11 grudnia 2026",
+        "pt-BR": "11 de dezembro de 2026"
       },
       "title": {
         "fr": "Avocat commis d’office, rappel quotidien et stabilité",
