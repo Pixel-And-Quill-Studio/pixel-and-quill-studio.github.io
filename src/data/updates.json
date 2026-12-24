@@ -368,7 +368,7 @@
     },
     {
       "game": "sentence",
-      "version": "1.0.8 · 1.0.10 · 1.0.11",
+      "version": "1.0.11",
       "date": {
         "fr": "17 novembre 2026",
         "en": "November 17, 2026",
@@ -381,143 +381,79 @@
         "pt-BR": "17 de novembro de 2026"
       },
       "title": {
-        "fr": "9 langues et classement mondial intégré",
-        "en": "9 languages and in-game global leaderboard",
-        "de": "9 Sprachen und integrierte Weltrangliste",
-        "es": "9 idiomas y clasificación mundial integrada",
-        "it": "9 lingue e classifica mondiale integrata",
-        "ja": "9言語対応とゲーム内世界ランキング",
-        "ko": "9개 언어 지원 및 인게임 세계 순위표",
-        "pl": "9 języków i wbudowany ranking światowy",
-        "pt-BR": "9 idiomas e ranking mundial integrado"
+        "fr": "Sortie de Sentence en 9 langues",
+        "en": "Sentence launches in 9 languages",
+        "de": "Veröffentlichung von Sentence in 9 Sprachen",
+        "es": "Lanzamiento de Sentence en 9 idiomas",
+        "it": "Uscita di Sentence in 9 lingue",
+        "ja": "Sentence、9言語でリリース",
+        "ko": "Sentence, 9개 언어로 출시",
+        "pl": "Premiera Sentence w 9 językach",
+        "pt-BR": "Lançamento de Sentence em 9 idiomas"
       },
       "items": {
         "fr": [
-          "Ajout du japonais, du coréen et du polonais, portant Sentence à 9 langues complètes.",
-          "Nouveau classement mondial directement intégré au jeu (Tous / Amis) avec affichage de ton rang personnel.",
-          "Adaptation de l’affichage sur tablettes et écrans pliables.",
-          "Nouveau premier lancement, profil synchronisé dans le cloud et achats plus fiables."
+          "Sentence est sorti sur Google Play en 9 langues : français, anglais, allemand, espagnol, italien, portugais, japonais, coréen et polonais.",
+          "6 prisons (Valmont gratuite et 5 autres prisons à débloquer) et 11 détenus jouables en homme ou en femme.",
+          "Classement mondial directement intégré au jeu (Tous / Amis) avec affichage de ton rang personnel, en plus des classements locaux.",
+          "Sauvegarde locale chiffrée et profil synchronisé dans le cloud via Google Play Jeux.",
+          "Affichage adapté aux tablettes et aux écrans pliables."
         ],
         "en": [
-          "Added Japanese, Korean and Polish, bringing Sentence to 9 full languages.",
-          "New in-game global leaderboard (All / Friends) showing your own rank directly.",
-          "Large-screen display support for tablets and foldable devices.",
-          "Redesigned first launch, cloud-synced profile and more reliable purchases."
+          "Sentence is out on Google Play in 9 languages: French, English, German, Spanish, Italian, Portuguese, Japanese, Korean and Polish.",
+          "6 prisons (Valmont free plus 5 unlockable prisons) and 11 inmates playable as a man or a woman.",
+          "Global leaderboard built right into the game (All / Friends) showing your own rank, alongside local leaderboards.",
+          "Encrypted local save and profile synced to the cloud via Google Play Games.",
+          "Display adapted to tablets and foldable devices."
         ],
         "de": [
-          "Japanisch, Koreanisch und Polnisch hinzugefügt – Sentence ist nun in 9 Sprachen vollständig spielbar.",
-          "Neue integrierte Weltrangliste (Alle / Freunde) mit direkter Anzeige des eigenen Rangs.",
-          "Angepasste Darstellung für Tablets und faltbare Bildschirme.",
-          "Neuer erster Start, in der Cloud synchronisiertes Profil und zuverlässigere Käufe."
+          "Sentence ist bei Google Play in 9 Sprachen erschienen: Französisch, Englisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Japanisch, Koreanisch und Polnisch.",
+          "6 Gefängnisse (Valmont kostenlos plus 5 weitere freischaltbare Gefängnisse) und 11 Figuren, spielbar als Mann oder Frau.",
+          "Direkt im Spiel integrierte Weltrangliste (Alle / Freunde) mit Anzeige des eigenen Rangs, zusätzlich zu den lokalen Ranglisten.",
+          "Verschlüsselter lokaler Spielstand und über Google Play Spiele in der Cloud synchronisiertes Profil.",
+          "An Tablets und faltbare Bildschirme angepasste Darstellung."
         ],
         "es": [
-          "Incorporación de japonés, coreano y polaco, llevando Sentence a 9 idiomas completos.",
-          "Nueva clasificación mundial integrada en el juego (Todos / Amigos) con tu posición personal.",
-          "Adaptación visual para tabletas y pantallas plegables.",
-          "Nuevo primer inicio, perfil sincronizado en la nube y compras más fiables."
+          "Sentence está disponible en Google Play en 9 idiomas: francés, inglés, alemán, español, italiano, portugués, japonés, coreano y polaco.",
+          "6 prisiones (Valmont gratuita y otras 5 desbloqueables) y 11 personajes jugables como hombre o mujer.",
+          "Clasificación mundial integrada directamente en el juego (Todos / Amigos) con tu posición personal, además de las clasificaciones locales.",
+          "Guardado local cifrado y perfil sincronizado en la nube mediante Google Play Juegos.",
+          "Visualización adaptada a tabletas y pantallas plegables."
         ],
         "it": [
-          "Aggiunti giapponese, coreano e polacco, portando Sentence a 9 lingue complete.",
-          "Nuova classifica mondiale integrata nel gioco (Tutti / Amici) con la tua posizione personale.",
-          "Adattamento dello schermo per tablet e dispositivi pieghevoli.",
-          "Nuovo primo avvio, profilo sincronizzato nel cloud e acquisti più affidabili."
+          "Sentence è disponibile su Google Play in 9 lingue: francese, inglese, tedesco, spagnolo, italiano, portoghese, giapponese, coreano e polacco.",
+          "6 carceri (Valmont gratuito più 5 altre carceri sbloccabili) e 11 personaggi giocabili come uomo o donna.",
+          "Classifica mondiale integrata direttamente nel gioco (Tutti / Amici) con la tua posizione personale, oltre alle classifiche locali.",
+          "Salvataggio locale cifrato e profilo sincronizzato nel cloud tramite Google Play Giochi.",
+          "Visualizzazione adattata a tablet e dispositivi pieghevoli."
         ],
         "ja": [
-          "日本語・韓国語・ポーランド語を追加し、全9言語に対応。",
-          "ゲーム内世界ランキング（全体／フレンド）を新設し、自分の順位を直接確認可能に。",
-          "タブレットや折りたたみ端末などの大画面表示に対応。",
-          "初回起動の刷新、クラウド同期プロフィール、購入の信頼性向上。"
+          "Sentence が Google Play で9言語（フランス語、英語、ドイツ語、スペイン語、イタリア語、ポルトガル語、日本語、韓国語、ポーランド語）に対応してリリース。",
+          "6つの刑務所（無料のヴァルモン＋解放可能な5つの刑務所）と男女どちらでもプレイできる11人の受刑者を収録。",
+          "自分の順位を直接確認できるゲーム内世界ランキング（全体／フレンド）と、ローカルランキング。",
+          "暗号化されたローカルセーブと、Google Play Games によるプロフィールのクラウド同期。",
+          "タブレットや折りたたみ端末に対応した表示。"
         ],
         "ko": [
-          "일본어, 한국어, 폴란드어가 추가되어 총 9개 언어를 완벽 지원합니다.",
-          "게임 내 세계 순위표(전체 / 친구)를 새롭게 도입해 내 순위를 바로 확인할 수 있습니다.",
-          "태블릿과 폴더블 기기의 대형 화면 표시를 지원합니다.",
-          "첫 실행 화면 개편, 클라우드 동기화 프로필, 더 안정적인 구매."
+          "Sentence가 Google Play에 9개 언어(프랑스어, 영어, 독일어, 스페인어, 이탈리아어, 포르투갈어, 일본어, 한국어, 폴란드어)로 출시되었습니다.",
+          "교도소 6곳(무료 발몽 + 잠금 해제 교도소 5곳)과 남성·여성 모두 플레이 가능한 수감자 11명 수록.",
+          "내 순위를 바로 확인할 수 있는 게임 내 세계 순위표(전체 / 친구)와 로컬 순위표.",
+          "암호화된 로컬 저장과 Google Play 게임즈를 통한 프로필 클라우드 동기화.",
+          "태블릿과 폴더블 기기에 맞춘 화면 표시."
         ],
         "pl": [
-          "Dodano język japoński, koreański i polski – Sentence działa teraz w 9 pełnych językach.",
-          "Nowy światowy ranking w grze (Wszyscy / Znajomi) pokazujący Twoją własną pozycję.",
-          "Dopasowanie wyświetlania do tabletów i ekranów składanych.",
-          "Nowe pierwsze uruchomienie, profil synchronizowany w chmurze i bardziej niezawodne zakupy."
+          "Sentence jest dostępna w Google Play w 9 językach: francuskim, angielskim, niemieckim, hiszpańskim, włoskim, portugalskim, japońskim, koreańskim i polskim.",
+          "6 więzień (darmowy Valmont oraz 5 kolejnych do odblokowania) i 11 postaci grywalnych jako mężczyzna lub kobieta.",
+          "Światowy ranking wbudowany bezpośrednio w grę (Wszyscy / Znajomi) pokazujący Twoją własną pozycję, a także lokalne rankingi.",
+          "Zaszyfrowany zapis lokalny oraz profil synchronizowany w chmurze przez Google Play Games.",
+          "Wyświetlanie dopasowane do tabletów i ekranów składanych."
         ],
         "pt-BR": [
-          "Adição de japonês, coreano e polonês, levando Sentence a 9 idiomas completos.",
-          "Novo ranking mundial integrado ao jogo (Todos / Amigos) exibindo sua própria posição.",
-          "Adaptação de tela para tablets e aparelhos dobráveis.",
-          "Novo primeiro acesso, perfil sincronizado na nuvem e compras mais confiáveis."
-        ]
-      }
-    },
-    {
-      "game": "sentence",
-      "version": "1.0.7",
-      "date": {
-        "fr": "14 novembre 2026",
-        "en": "November 14, 2026",
-        "de": "14. November 2026",
-        "es": "14 de noviembre de 2026",
-        "it": "14 novembre 2026",
-        "ja": "2026年11月14日",
-        "ko": "2026년 11월 14일",
-        "pl": "14 listopada 2026",
-        "pt-BR": "14 de novembro de 2026"
-      },
-      "title": {
-        "fr": "Sortie de Sentence sur Android",
-        "en": "Sentence launches on Android",
-        "de": "Veröffentlichung von Sentence für Android",
-        "es": "Lanzamiento de Sentence en Android",
-        "it": "Uscita di Sentence su Android",
-        "ja": "Sentence Android版リリース",
-        "ko": "Sentence 안드로이드 출시",
-        "pl": "Premiera Sentence na Androida",
-        "pt-BR": "Lançamento de Sentence no Android"
-      },
-      "items": {
-        "fr": [
-          "Lancement de Sentence sur Google Play : 6 prisons (Valmont gratuite et 5 autres prisons à débloquer) et 11 détenus jouables en homme ou en femme.",
-          "Sauvegarde locale chiffrée et synchronisation dans le cloud via Google Play Jeux avec gestion des conflits.",
-          "Classements locaux (tous détenus, par détenu, meilleurs essais) et premiers correctifs de fiabilité au démarrage."
-        ],
-        "en": [
-          "Launch of Sentence on Google Play: 6 prisons (Valmont free plus 5 unlockable prisons) and 11 inmates playable as a man or a woman.",
-          "Encrypted local save and cloud sync via Google Play Games with conflict resolution.",
-          "Local leaderboards (all inmates, per inmate, personal bests) and early startup reliability fixes."
-        ],
-        "de": [
-          "Start von Sentence bei Google Play: 6 Gefängnisse (Valmont kostenlos plus 5 weitere freischaltbare Gefängnisse) und 11 Figuren, spielbar als Mann oder Frau.",
-          "Verschlüsselter lokaler Spielstand und Cloud-Speicherung über Google Play Spiele mit Konfliktlösung.",
-          "Lokale Ranglisten (alle Figuren, nach Figur, persönliche Bestleistungen) sowie erste Stabilitätskorrekturen beim Start."
-        ],
-        "es": [
-          "Lanzamiento de Sentence en Google Play: 6 prisiones (Valmont gratuita y otras 5 desbloqueables) y 11 personajes jugables como hombre o mujer.",
-          "Guardado local cifrado y sincronización en la nube mediante Google Play Juegos con resolución de conflictos.",
-          "Clasificaciones locales (todos los personajes, por personaje, mejores partidas) y primeras mejoras de fiabilidad al inicio."
-        ],
-        "it": [
-          "Lancio di Sentence su Google Play: 6 carceri (Valmont gratuito più 5 altre carceri sbloccabili) e 11 personaggi giocabili come uomo o donna.",
-          "Salvataggio locale cifrato e sincronizzazione nel cloud tramite Google Play Giochi con gestione dei conflitti.",
-          "Classifiche locali (tutti i personaggi, per personaggio, migliori partite) e primi miglioramenti di affidabilità all’avvio."
-        ],
-        "ja": [
-          "Google Play にて Sentence をリリース：6つの刑務所（無料のヴァルモン＋解放可能な5つの刑務所）と男女どちらでもプレイできる11人の受刑者を収録。",
-          "暗号化されたローカルセーブと、競合解決に対応した Google Play Games クラウドセーブを実装。",
-          "ローカルランキング（全受刑者・受刑者別・自己ベスト）および起動時の安定性改善を実施。"
-        ],
-        "ko": [
-          "Google Play에 Sentence 출시: 교도소 6곳(무료 발몽 + 잠금 해제 교도소 5곳)과 남성·여성 모두 플레이 가능한 수감자 11명 수록.",
-          "암호화된 로컬 저장과 충돌 해결을 지원하는 Google Play 게임즈 클라우드 저장 도입.",
-          "로컬 순위표(전체 수감자·수감자별·개인 최고 기록) 및 초기 실행 안정성 개선."
-        ],
-        "pl": [
-          "Premiera Sentence w Google Play: 6 więzień (darmowy Valmont oraz 5 kolejnych do odblokowania) i 11 postaci grywalnych jako mężczyzna lub kobieta.",
-          "Zaszyfrowany zapis lokalny oraz synchronizacja w chmurze przez Google Play Games z rozwiązywaniem konfliktów.",
-          "Lokalne rankingi (wszystkie postacie, według postaci, najlepsze wyniki) i pierwsze poprawki stabilności uruchamiania."
-        ],
-        "pt-BR": [
-          "Lançamento de Sentence no Google Play: 6 prisões (Valmont gratuita e 5 outras desbloqueáveis) e 11 personagens jogáveis como homem ou mulher.",
-          "Salvamento local criptografado e sincronização na nuvem via Google Play Games com resolução de conflitos.",
-          "Rankings locais (todos os personagens, por personagem, melhores partidas) e primeiras melhorias de confiabilidade na inicialização."
+          "Sentence está disponível no Google Play em 9 idiomas: francês, inglês, alemão, espanhol, italiano, português, japonês, coreano e polonês.",
+          "6 prisões (Valmont gratuita e 5 outras desbloqueáveis) e 11 personagens jogáveis como homem ou mulher.",
+          "Ranking mundial integrado diretamente ao jogo (Todos / Amigos) exibindo sua própria posição, além dos rankings locais.",
+          "Salvamento local criptografado e perfil sincronizado na nuvem via Google Play Games.",
+          "Tela adaptada a tablets e aparelhos dobráveis."
         ]
       }
     }
