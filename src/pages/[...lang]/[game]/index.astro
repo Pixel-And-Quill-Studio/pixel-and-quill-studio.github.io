@@ -11,6 +11,7 @@ import Newsletter from "../../../components/Newsletter.astro";
 import { GAMES, LANGS, PUBLISHED, SITE } from "../../../lib/config";
 import { loc, t } from "../../../lib/i18n";
 import { url } from "../../../lib/urls";
+import { updateTabKey } from "../../../lib/updates";
 import { badgeText, isPreregistration, statusText } from "../../../lib/games";
 import { localizedFile, md } from "../../../lib/legal";
 
@@ -113,7 +114,7 @@ const desc = loc(g.pitch, lang);
 
       {g.slug === "sentence" && (
         <Fragment>
-          <p class="links"><a class="btn" href={url("updates", lang)}>{t(lang, "updates_link")} →</a></p>
+          <p class="links"><a class="btn" href={url(updateTabKey(g.slug), lang)}>{t(lang, "updates_link")} →</a></p>
           <p class="muted"><a href={url("press", lang)}>{t(lang, "press_title")} →</a></p>
         </Fragment>
       )}

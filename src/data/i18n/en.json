@@ -130,9 +130,20 @@
   "updates": "Updates",
   "updates_title": "Updates",
   "updates_desc": "Patch notes for Pixel & Quill Studio games, version by version: new content, languages and improvements.",
-  "updates_intro": "Everything new in Pixel & Quill Studio games published on Google Play, detailed version by version: content, languages and improvements.",
+  "updates_intro": "Everything new in Pixel & Quill Studio games on Google Play, game by game: releases, updates and announcements.",
   "updates_link": "View full release notes and updates",
   "updates_back_game": "← Back to Sentence",
   "menu_open": "Open menu",
-  "menu_close": "Close menu"
+  "menu_close": "Close menu",
+  "updates_tabs_label": "Updates by game",
+  "updates_meta": {
+    "sentence": {
+      "title": "Sentence updates",
+      "desc": "Sentence release notes on Google Play, version by version: new content, languages and improvements."
+    },
+    "one-last-heist": {
+      "title": "One Last Heist updates",
+      "desc": "One Last Heist announcements and news on Google Play, including the opening of pre-registration."
+    }
+  }
 }

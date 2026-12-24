@@ -1,0 +1,23 @@
+---
+/** Updates tab of one game (/updates/<game>/ and /<lang>/updates/<game>/). */
+import UpdatesTabs from "../../../components/UpdatesTabs.astro";
+import { LANGS, PUBLISHED } from "../../../lib/config";
+import { updateGames, updateTabKey } from "../../../lib/updates";
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of PUBLISHED) {
+    const langParam = LANGS[lang].prefix.replace(/\/$/, "") || undefined;
+    for (const game of updateGames()) {
+      paths.push({
+        params: { lang: langParam, game: game.slug },
+        props: { lang, game: game.slug },
+      });
+    }
+  }
+  return paths;
+}
+
+const { lang, game } = Astro.props;
+---
+<UpdatesTabs lang={lang} game={game} pageKey={updateTabKey(game)} />

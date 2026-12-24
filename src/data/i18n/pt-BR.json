@@ -131,9 +131,20 @@
   "updates": "Novidades",
   "updates_title": "Novidades",
   "updates_desc": "Notas de atualização dos jogos da Pixel & Quill Studio, versão por versão: novo conteúdo, idiomas e melhorias.",
-  "updates_intro": "Todas as novidades dos jogos da Pixel & Quill Studio publicadas no Google Play, detalhadas versão por versão: conteúdo, idiomas e melhorias.",
+  "updates_intro": "Todas as novidades dos jogos da Pixel & Quill Studio no Google Play, jogo por jogo: lançamentos, atualizações e anúncios.",
   "updates_link": "Ver todas as novidades e notas de atualização",
   "updates_back_game": "← Voltar para Sentence",
   "menu_open": "Abrir o menu",
-  "menu_close": "Fechar o menu"
+  "menu_close": "Fechar o menu",
+  "updates_tabs_label": "Novidades por jogo",
+  "updates_meta": {
+    "sentence": {
+      "title": "Novidades de Sentence",
+      "desc": "Notas de atualização de Sentence no Google Play, versão por versão: novo conteúdo, idiomas e melhorias."
+    },
+    "one-last-heist": {
+      "title": "Novidades de One Last Heist",
+      "desc": "Anúncios e novidades de One Last Heist no Google Play, incluindo a abertura do pré-registro."
+    }
+  }
 }

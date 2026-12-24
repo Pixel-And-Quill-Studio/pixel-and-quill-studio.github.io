@@ -131,9 +131,20 @@
   "updates": "アップデート",
   "updates_title": "アップデート",
   "updates_desc": "Pixel & Quill Studioのゲームのアップデート内容をバージョンごとに紹介します：新コンテンツ、対応言語、改善点。",
-  "updates_intro": "Google Playで公開されたPixel & Quill Studioのゲームの新要素を、バージョンごとに詳しく紹介します：コンテンツ、対応言語、改善点。",
+  "updates_intro": "Google Playで公開されているPixel & Quill Studioのゲームの新情報を、ゲームごとに紹介します：リリース、アップデート、お知らせ。",
   "updates_link": "すべてのアップデート情報・更新履歴を見る",
   "updates_back_game": "← Sentenceに戻る",
   "menu_open": "メニューを開く",
-  "menu_close": "メニューを閉じる"
+  "menu_close": "メニューを閉じる",
+  "updates_tabs_label": "ゲーム別のアップデート",
+  "updates_meta": {
+    "sentence": {
+      "title": "Sentenceのアップデート",
+      "desc": "Google Playで公開されたSentenceのアップデート内容をバージョンごとに紹介します：新コンテンツ、対応言語、改善点。"
+    },
+    "one-last-heist": {
+      "title": "One Last Heistの最新情報",
+      "desc": "Google PlayでのOne Last Heistの事前登録開始をはじめ、ゲームに関するお知らせや最新情報を紹介します。"
+    }
+  }
 }

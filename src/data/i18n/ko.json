@@ -131,9 +131,20 @@
   "updates": "업데이트",
   "updates_title": "업데이트",
   "updates_desc": "Pixel & Quill Studio 게임의 업데이트 내역을 버전별로 소개합니다: 새 콘텐츠, 언어, 개선 사항.",
-  "updates_intro": "Google Play에 출시된 Pixel & Quill Studio 게임의 새로운 내용을 버전별로 자세히 소개합니다: 콘텐츠, 언어, 개선 사항.",
+  "updates_intro": "Google Play에 공개된 Pixel & Quill Studio 게임의 새로운 소식을 게임별로 소개합니다: 출시, 업데이트, 공지.",
   "updates_link": "전체 업데이트 및 패치 노트 보기",
   "updates_back_game": "← Sentence로 돌아가기",
   "menu_open": "메뉴 열기",
-  "menu_close": "메뉴 닫기"
+  "menu_close": "메뉴 닫기",
+  "updates_tabs_label": "게임별 업데이트",
+  "updates_meta": {
+    "sentence": {
+      "title": "Sentence 업데이트",
+      "desc": "Google Play에 출시된 Sentence의 업데이트 내역을 버전별로 소개합니다: 새 콘텐츠, 언어, 개선 사항."
+    },
+    "one-last-heist": {
+      "title": "One Last Heist 새 소식",
+      "desc": "Google Play 사전 등록 시작을 비롯한 One Last Heist의 공지와 새로운 소식을 소개합니다."
+    }
+  }
 }

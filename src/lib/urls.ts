@@ -2,6 +2,7 @@
  * URL registry, localized route builders, legacy redirect map, and full page list.
  */
 import { DEFAULT, GAMES, LANGS, ORIGIN, PUBLISHED } from "./config";
+import { updateGames, updateTabKey } from "./updates";
 
 export const PAGES: Record<string, string> = {
   home: "",
@@ -20,6 +21,11 @@ for (const g of GAMES) {
   for (const doc of Object.keys(g.legal_docs ?? {})) {
     PAGES[`game:${g.slug}:${doc}`] = `${g.slug}/${doc}/`;
   }
+}
+
+// One updates tab per game, e.g. /updates/sentence/ and /updates/one-last-heist/
+for (const g of updateGames()) {
+  PAGES[updateTabKey(g.slug)] = `updates/${g.slug}/`;
 }
 
 /** Root-absolute URL of a page in a language, e.g. /fr/privacy/. */
@@ -81,7 +87,10 @@ export function allPages(): PageEntry[] {
     out.push({ key: "home", lang, kind: "home" });
     out.push({ key: "games", lang, kind: "games" });
     out.push({ key: "contact", lang, kind: "contact" });
-    out.push({ key: "updates", lang, kind: "updates" });
+    // /updates/ is a canonical alias of the first game's tab and is left out of the sitemap.
+    for (const g of updateGames()) {
+      out.push({ key: updateTabKey(g.slug), lang, kind: "updates" });
+    }
     out.push({ key: "press", lang, kind: "press" });
     for (const k of ["legal", "privacy", "terms"]) {
       out.push({ key: k, lang, kind: "legal" });

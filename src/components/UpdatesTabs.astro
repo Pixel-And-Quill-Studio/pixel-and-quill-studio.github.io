@@ -1,0 +1,82 @@
+---
+/**
+ * Updates / Nouveautés page body with one tab per game.
+ * Used by /updates/ (first game's tab) and by /updates/<game>/ tab pages.
+ */
+import Layout from "../layouts/Layout.astro";
+import PlayBadge from "./PlayBadge.astro";
+import { SITE } from "../lib/config";
+import { loc, t } from "../lib/i18n";
+import { url } from "../lib/urls";
+import { getGame, playStoreUrl } from "../lib/games";
+import { latestTag, latestVersionEntry, updateGames, updateTabKey, updatesOf } from "../lib/updates";
+
+interface Props {
+  lang: string;
+  /** Game slug of the tab to show. */
+  game: string;
+  /** Page key of the current URL ("updates" on /updates/, "updates:<game>" on a tab page). */
+  pageKey: string;
+}
+
+const { lang, game: slug, pageKey } = Astro.props;
+const game = getGame(slug);
+const tabs = updateGames();
+const entries = updatesOf(slug);
+const latest = latestVersionEntry(slug);
+const tag = latestTag();
+
+// Each tab has its own title and description (updates_meta in the language JSON files).
+const meta = t(lang, "updates_meta")[slug];
+const title = `${meta.title} — ${SITE.name}`;
+const desc = meta.desc;
+---
+<Layout
+  pageKey={pageKey}
+  canonicalKey={updateTabKey(slug)}
+  switchKey={updateTabKey(slug)}
+  lang={lang}
+  title={title}
+  desc={desc}
+  nav="updates"
+>
+  <h1>{t(lang, "updates_title")}</h1>
+  <p class="lead">{t(lang, "updates_intro")}</p>
+
+  <nav class="upd-tabs" aria-label={t(lang, "updates_tabs_label")}>
+    {tabs.map((g: any) => (
+      <a
+        class={g.slug === slug ? "upd-tab on" : "upd-tab"}
+        href={url(updateTabKey(g.slug), lang)}
+        aria-current={g.slug === slug ? "page" : undefined}
+      >{loc(g.name, lang)}</a>
+    ))}
+  </nav>
+
+  <div class="upd-stack">
+    {entries.map((rel: any) => (
+      <article
+        class="card upd-card"
+        id={rel.version ? "v" + rel.version.replace(/[^0-9a-zA-Z]+/g, "-") : (rel.id ?? rel.game)}
+      >
+        <div class="upd-head">
+          {rel.version && <span class="upd-ver">v{rel.version}</span>}
+          {rel === latest && tag && <span class="badge available">{loc(tag, lang)}</span>}
+          <span class="upd-date">{loc(rel.date, lang)}</span>
+        </div>
+        <h2 class="upd-title">{loc(rel.title, lang)}</h2>
+        {rel.summary && <p class="upd-summary">{loc(rel.summary, lang)}</p>}
+        <ul class="upd-list">
+          {loc(rel.items, lang).map((item: string) => <li>{item}</li>)}
+        </ul>
+        {rel.store_link && game && playStoreUrl(game, lang) && (
+          <div class="upd-store"><PlayBadge g={game} lang={lang} /></div>
+        )}
+      </article>
+    ))}
+  </div>
+
+  <div class="ctas">
+    <a class="btn" href={url("games", lang)}>{t(lang, "all_games")} →</a>
+  </div>
+</Layout>

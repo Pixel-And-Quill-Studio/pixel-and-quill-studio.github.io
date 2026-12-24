@@ -31,6 +31,10 @@ interface Props {
   title: string;
   desc: string;
   nav?: string;
+  /** Page key used for the canonical URL and hreflang alternates (defaults to pageKey). */
+  canonicalKey?: string;
+  /** Page key the language selector links to in other languages (defaults to pageKey). */
+  switchKey?: string;
   home?: boolean;
   noindex?: boolean;
   detect?: boolean;
@@ -42,12 +46,16 @@ const {
   title,
   desc,
   nav,
+  canonicalKey,
+  switchKey,
   home = false,
   noindex = false,
   detect = true,
 } = Astro.props;
 
-const canonical = ORIGIN + url(pageKey, lang);
+const canonKey = canonicalKey ?? pageKey;
+const langKey = switchKey ?? pageKey;
+const canonical = ORIGIN + url(canonKey, lang);
 // Facebook domain verification (public token), rendered on the home pages only.
 const fbv = !noindex && pageKey === "home";
 const menu: [string, string][] = [
@@ -67,7 +75,7 @@ const ld = noindex ? null : { "@context": "https://schema.org", "@graph": jsonLd
   <meta charset="utf-8">
   <meta name="google-adsense-account" content="ca-pub-4074506497776412">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  {detect && <script is:inline set:html={langScript(pageKey, lang)}></script>}
+  {detect && <script is:inline set:html={langScript(langKey, lang)}></script>}
   <script is:inline set:html={CONSENT_BOOT_SCRIPT}></script>
   <title>{title}</title>
   <meta name="description" content={desc}>
@@ -79,8 +87,8 @@ const ld = noindex ? null : { "@context": "https://schema.org", "@graph": jsonLd
   <link rel="icon" href="/assets/brand/favicon-48.png" sizes="48x48" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="canonical" href={canonical}>
-  {PUBLISHED.map((c) => <link rel="alternate" hreflang={c} href={ORIGIN + url(pageKey, c)}>)}
-  <link rel="alternate" hreflang="x-default" href={ORIGIN + url(pageKey, DEFAULT)}>
+  {PUBLISHED.map((c) => <link rel="alternate" hreflang={c} href={ORIGIN + url(canonKey, c)}>)}
+  <link rel="alternate" hreflang="x-default" href={ORIGIN + url(canonKey, DEFAULT)}>
   <meta name="theme-color" content="#0b0b0d">
 
   <meta property="og:type" content="website">
@@ -139,7 +147,7 @@ const ld = noindex ? null : { "@context": "https://schema.org", "@graph": jsonLd
               hreflang={c}
               lang={c}
               data-lang={c.toLowerCase()}
-              href={url(pageKey, c)}
+              href={url(langKey, c)}
             >{LANGS[c].name}</a>
           ))}
         </nav>

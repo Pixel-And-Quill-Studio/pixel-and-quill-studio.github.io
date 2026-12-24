@@ -97,3 +97,58 @@
 .upd-store {
   margin: 14px 0 0;
 }
+
+// Sub-menu: one tab per game, as dark and gold pills (active tab filled gold like .badge.available).
+.upd-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 4px 0 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.upd-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  padding: 8px 18px;
+  border: 1px solid var(--gold2);
+  border-radius: 999px;
+  color: var(--gold);
+  background: rgba(224, 194, 122, 0.06);
+  text-decoration: none;
+  font-family: $font-ui;
+  font-size: 14px;
+  letter-spacing: 1px;
+  line-height: 1.4;
+  text-align: center;
+
+  &:hover {
+    background: rgba(224, 194, 122, 0.16);
+    color: var(--gold);
+  }
+
+  &.on {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: $ink-on-gold;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+}
+
+@include below($bp-sm) {
+  .upd-tabs {
+    gap: 8px;
+  }
+
+  .upd-tab {
+    padding: 7px 14px;
+    font-size: 13px;
+  }
+}
