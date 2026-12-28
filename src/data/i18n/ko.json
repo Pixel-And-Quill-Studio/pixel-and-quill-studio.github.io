@@ -113,15 +113,12 @@
   "social_tiktok": "Pixel & Quill Studio의 TikTok",
   "social_linkedin": "Pixel & Quill Studio의 LinkedIn",
   "press_shot_alt": {
-    "title": "Sentence 타이틀 화면",
-    "weekly": "Sentence의 발지브르 주간 챌린지 화면",
-    "card": "선택지가 두 개인 Sentence 이벤트 카드",
-    "verdict": "Sentence의 선고 화면",
-    "card2": "Sentence 게임 카드",
-    "loss": "Sentence 게임 오버 화면",
-    "woman": "Sentence의 여성 수감자",
-    "win": "Sentence 출소 화면",
-    "leaderboard": "Sentence의 교도소별 세계 순위"
+    "play-01-visiting": "면회 온 수감자의 어머니가 그려진 Sentence 카드",
+    "play-02-choice": "보안 책임자가 수감자를 심문하는 Sentence 카드",
+    "play-03-survival": "생존 일수와 최종 점수를 보여주는 Sentence 게임 오버 화면",
+    "play-04-weekly": "눈 덮인 발지브르 교도소의 주간 챌린지 소개 화면",
+    "play-05-character": "Sentence의 남성 또는 여성 캐릭터 선택 화면",
+    "play-06-leaderboard": "Sentence의 발몽 교도소 세계 순위표"
   },
   "qr_caption": "스캔해서 휴대폰에 설치하세요",
   "qr_alt": "Google Play의 Sentence QR 코드",

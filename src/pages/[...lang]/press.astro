@@ -19,12 +19,15 @@ const title = `${t(lang, "press_title")} — ${s.name}`;
 const facts = Object.fromEntries(sg.facts.map((f: any) => [f.key, loc(f.value, lang)]));
 const kitLang = pressLang(lang);
 const shotsLang = pressShotsLang(lang);
-const shotKeys = ["title", "weekly", "card", "verdict", "card2", "loss", "woman", "win", "leaderboard"];
 const shotAlts = t(lang, "press_shot_alt");
-const shotsList = shotKeys.map((k) => ({
-  src: `/press/shots/${shotsLang}/sentence-${shotsLang}-${k}.jpg`,
-  alt: shotAlts[k],
-}));
+const shotsList = sg.carousel.map((c: any) => {
+  const k = c.src.split("/").pop().slice(0, -".webp".length);
+  return {
+    src: "/press/shots/" + shotsLang + "/sentence-" + shotsLang + "-" + k + ".png",
+    preview: shot(c.src, lang),
+    alt: shotAlts[k] ?? loc(c.alt ?? c.caption, lang),
+  };
+});
 ---
 <Layout pageKey="press" lang={lang} title={title} desc={t(lang, "press_desc")}>
   <h1>{t(lang, "press_title")} — {loc(sg.name, lang)}</h1>
@@ -68,8 +71,8 @@ const shotsList = shotKeys.map((k) => ({
   <div class="gallery shots">
     {shotsList.map((n) => (
       <figure>
-        <a href={n.src} download><img src={n.src} alt={n.alt} width="1080" height="1920" loading="lazy"></a>
-        <figcaption><a href={n.src} download>{t(lang, "full_size")}</a></figcaption>
+        <a href={n.src} download><img src={n.preview} alt={n.alt} width="1080" height="1920" loading="lazy"></a>
+        <figcaption><a href={n.src} download>{t(lang, "full_size")} (PNG)</a></figcaption>
       </figure>
     ))}
   </div>

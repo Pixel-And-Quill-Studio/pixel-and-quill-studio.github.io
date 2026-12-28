@@ -19,7 +19,7 @@ for L in ['en','fr','es','pt-BR','de','it','ja','ko','pl']:
     c=int(42*(1-r/700)); d.ellipse((150-r,-200-r,150+r,-200+r),fill=(c+11,int(c*.86)+11,int(c*.5)+13))
   base=f'assets/games/sentence/shots/{L.lower()}/'
   if not os.path.isdir(base): base='assets/games/sentence/shots/en/'
-  for x,y,s,n in [(700,95,.5,'loss'),(1060,95,.5,'win'),(880,45,.56,'card')]:
+  for x,y,s,n in [(730,65,.52,'play-01-visiting'),(1030,65,.52,'play-02-choice')]:
     w,h=int(540*s),int(960*s); p=Image.open(base+n+'.webp').convert('RGB').resize((w,h),Image.LANCZOS)
     m=Image.new('L',(w,h),0); ImageDraw.Draw(m).rounded_rectangle((0,0,w-1,h-1),18,fill=255)
     sd=Image.new('RGBA',(w+40,h+40),(0,0,0,0)); ImageDraw.Draw(sd).rounded_rectangle((20,20,w+20,h+20),18,fill=(0,0,0,200)); sd=sd.filter(ImageFilter.GaussianBlur(12))

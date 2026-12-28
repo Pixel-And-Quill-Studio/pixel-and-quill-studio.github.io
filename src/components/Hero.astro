@@ -7,7 +7,7 @@ import { shot } from "../lib/games";
 
 const { g, lang } = Astro.props;
 const pick = (k: string) => g.carousel.find((c: any) => c.src.includes(`/${k}.webp`));
-const phones = [pick("loss"), pick("card"), pick("win")];
+const phones = [pick("play-01-visiting"), pick("play-02-choice")];
 const gp = url(`game:${g.slug}`, lang);
 ---
 <section class="hero-s">
@@ -25,7 +25,7 @@ const gp = url(`game:${g.slug}`, lang);
   </div>
   <div class="phones" aria-hidden="true">
     {phones.map((c: any, i: number) => (
-      <img class={`ph ph${i}`} src={shot(c.src, lang)} alt="" width="540" height="960" loading="eager">
+      <img class={`ph ph${i}`} src={shot(c.src, lang)} alt="" width="1080" height="1920" loading="eager">
     ))}
   </div>
 </section>

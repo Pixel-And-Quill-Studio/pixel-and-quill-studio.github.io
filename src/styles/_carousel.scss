@@ -50,3 +50,13 @@
   color: var(--muted);
   text-align: right;
 }
+
+.carousel.carousel-store {
+  li {
+    flex-basis: min(72vw, 250px);
+  }
+
+  figure {
+    height: 100%;
+  }
+}

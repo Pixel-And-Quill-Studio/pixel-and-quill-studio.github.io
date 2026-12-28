@@ -6,11 +6,11 @@ import { shot } from "../lib/games";
 const { g, lang } = Astro.props;
 ---
 <div class="carousel-wrap">
-  <ul class="carousel" aria-label={t(lang, "screens_gallery")}>
+  <ul class={g.slug === "sentence" ? "carousel carousel-store" : "carousel"} aria-label={t(lang, "screens_gallery")}>
     {g.carousel.map((c: any, i: number) => (
       <li>
         <figure>
-          <img src={shot(c.src, lang)} alt={loc(c.caption, lang)} width="540" height="960" loading={i < 2 ? "eager" : "lazy"}>
+          <img src={shot(c.src, lang)} alt={loc(c.alt ?? c.caption, lang)} width={c.width ?? 540} height={c.height ?? 960} loading={i < 2 ? "eager" : "lazy"} decoding="async">
           <figcaption>{loc(c.caption, lang)}</figcaption>
         </figure>
       </li>

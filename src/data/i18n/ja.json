@@ -113,15 +113,12 @@
   "social_tiktok": "Pixel & Quill StudioのTikTok",
   "social_linkedin": "Pixel & Quill StudioのLinkedIn",
   "press_shot_alt": {
-    "title": "Sentence のタイトル画面",
-    "weekly": "Sentenceのヴァル＝ジーヴル週間チャレンジ画面",
-    "card": "2つの選択肢がある Sentence のイベントカード",
-    "verdict": "Sentence の判決画面",
-    "card2": "Sentence のゲームカード",
-    "loss": "Sentence のゲームオーバー画面",
-    "woman": "Sentence の女性受刑者",
-    "win": "Sentence の釈放画面",
-    "leaderboard": "Sentence の刑務所ごとの世界ランキング"
+    "play-01-visiting": "面会に来た母親が描かれた Sentence のカード",
+    "play-02-choice": "保安責任者が囚人を尋問する Sentence のカード",
+    "play-03-survival": "生存日数と最終スコアを表示する Sentence のゲームオーバー画面",
+    "play-04-weekly": "雪に覆われたヴァル＝ジーヴル刑務所の週間チャレンジ紹介画面",
+    "play-05-character": "Sentence の男性・女性キャラクター選択画面",
+    "play-06-leaderboard": "Sentence のヴァルモン刑務所の世界ランキング"
   },
   "qr_caption": "スキャンしてスマホにインストール",
   "qr_alt": "Google Play の Sentence へのQRコード",

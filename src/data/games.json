@@ -559,101 +559,165 @@
       },
       "carousel": [
         {
-          "src": "assets/games/sentence/shots/{lang2}/card.webp",
+          "src": "assets/games/sentence/shots/{lang2}/play-01-visiting.webp",
+          "width": 1080,
+          "height": 1920,
           "caption": {
-            "en": "Every day, a new card",
-            "fr": "Chaque jour, une nouvelle carte",
-            "es": "Cada día, una carta nueva",
-            "pt-BR": "Todo dia, uma carta nova",
-            "de": "Jeden Tag eine neue Karte",
-            "it": "Ogni giorno, una nuova carta",
-            "ja": "毎日、新しいカード",
-            "ko": "매일 새로운 카드",
-            "pl": "Każdego dnia nowa karta"
+            "en": "Encounters that bring every run to life",
+            "fr": "Des rencontres qui font vivre chaque partie",
+            "es": "Encuentros que dan vida a cada partida",
+            "pt-BR": "Encontros que dão vida a cada partida",
+            "de": "Begegnungen, die jeden Durchgang prägen",
+            "it": "Incontri che danno vita a ogni partita",
+            "ja": "プレイごとに異なる出会い",
+            "ko": "매 플레이마다 새로운 만남",
+            "pl": "Spotkania, które ożywiają każdą rozgrywkę"
+          },
+          "alt": {
+            "en": "Sentence card showing the inmate’s mother during a prison visit",
+            "fr": "Carte de Sentence montrant la mère du détenu au parloir",
+            "es": "Carta de Sentence que muestra a la madre del recluso durante una visita",
+            "pt-BR": "Carta de Sentence mostrando a mãe do detento durante uma visita",
+            "de": "Sentence-Karte mit der Mutter des Häftlings bei einem Besuch",
+            "it": "Carta di Sentence che mostra la madre del detenuto durante un colloquio",
+            "ja": "面会に来た母親が描かれた Sentence のカード",
+            "ko": "면회 온 수감자의 어머니가 그려진 Sentence 카드",
+            "pl": "Karta w Sentence przedstawiająca matkę więźnia podczas widzenia"
           }
         },
         {
-          "src": "assets/games/sentence/shots/{lang2}/weekly.webp",
+          "src": "assets/games/sentence/shots/{lang2}/play-02-choice.webp",
+          "width": 1080,
+          "height": 1920,
           "caption": {
-            "en": "Weekly Challenge at Val-Givre",
-            "fr": "Défi de la semaine à Val-Givre",
-            "es": "Desafío semanal en Val-Givre",
-            "pt-BR": "Desafio semanal em Val-Givre",
-            "de": "Wochenherausforderung in Val-Givre",
-            "it": "Sfida settimanale a Val-Givre",
-            "ja": "ヴァル＝ジーヴルの週間チャレンジ",
-            "ko": "발지브르 주간 챌린지",
-            "pl": "Wyzwanie tygodnia w Val-Givre"
+            "en": "Swipe the card left or right",
+            "fr": "Glisse la carte à gauche ou à droite",
+            "es": "Desliza la carta a la izquierda o a la derecha",
+            "pt-BR": "Deslize a carta para a esquerda ou direita",
+            "de": "Wische die Karte nach links oder rechts",
+            "it": "Scorri la carta a sinistra o a destra",
+            "ja": "カードを左右にスワイプして決断",
+            "ko": "카드를 왼쪽이나 오른쪽으로 넘기세요",
+            "pl": "Przesuń kartę w lewo lub w prawo"
+          },
+          "alt": {
+            "en": "Sentence card in which the head of security questions the inmate",
+            "fr": "Carte de Sentence où le chef de la sécurité interroge le détenu",
+            "es": "Carta de Sentence en la que el jefe de seguridad interroga al recluso",
+            "pt-BR": "Carta de Sentence em que o chefe de segurança interroga o detento",
+            "de": "Sentence-Karte, auf der der Sicherheitschef den Häftling befragt",
+            "it": "Carta di Sentence in cui il capo della sicurezza interroga il detenuto",
+            "ja": "保安責任者が囚人を尋問する Sentence のカード",
+            "ko": "보안 책임자가 수감자를 심문하는 Sentence 카드",
+            "pl": "Karta w Sentence, na której szef ochrony przesłuchuje więźnia"
           }
         },
         {
-          "src": "assets/games/sentence/shots/{lang2}/verdict.webp",
+          "src": "assets/games/sentence/shots/{lang2}/play-03-survival.webp",
+          "width": 1080,
+          "height": 1920,
           "caption": {
-            "en": "Hear your verdict",
-            "fr": "Découvre ton verdict",
-            "es": "Escucha tu veredicto",
-            "pt-BR": "Ouça o seu veredito",
-            "de": "Hör dein Urteil",
-            "it": "Ascolta la sentenza",
-            "ja": "判決を聞こう",
-            "ko": "판결을 들어라",
-            "pl": "Wysłuchaj wyroku"
+            "en": "Keep your four gauges in balance",
+            "fr": "Garde tes quatre jauges en équilibre",
+            "es": "Equilibra tus cuatro indicadores",
+            "pt-BR": "Mantenha seus quatro medidores em equilíbrio",
+            "de": "Halte deine vier Anzeigen im Gleichgewicht",
+            "it": "Mantieni in equilibrio i quattro indicatori",
+            "ja": "4つのゲージのバランスを保とう",
+            "ko": "네 가지 게이지의 균형을 유지하세요",
+            "pl": "Utrzymuj równowagę czterech wskaźników"
+          },
+          "alt": {
+            "en": "Sentence game-over screen showing days survived and the final score",
+            "fr": "Écran de fin de partie de Sentence affichant les jours survécus et le score final",
+            "es": "Pantalla de fin de partida de Sentence con los días sobrevividos y la puntuación final",
+            "pt-BR": "Tela de fim de jogo de Sentence mostrando os dias de sobrevivência e a pontuação final",
+            "de": "Spielende-Bildschirm von Sentence mit überlebten Tagen und Endpunktzahl",
+            "it": "Schermata di fine partita di Sentence con i giorni sopravvissuti e il punteggio finale",
+            "ja": "生存日数と最終スコアを表示する Sentence のゲームオーバー画面",
+            "ko": "생존 일수와 최종 점수를 보여주는 Sentence 게임 오버 화면",
+            "pl": "Ekran końca gry w Sentence pokazujący liczbę dni przetrwania i wynik końcowy"
           }
         },
         {
-          "src": "assets/games/sentence/shots/{lang2}/loss.webp",
+          "src": "assets/games/sentence/shots/{lang2}/play-04-weekly.webp",
+          "width": 1080,
+          "height": 1920,
           "caption": {
-            "en": "One gauge breaks, and it’s over",
-            "fr": "Une jauge cède, et c’est fini",
-            "es": "Un indicador se rompe y se acabó",
-            "pt-BR": "Um medidor quebra e acabou",
-            "de": "Eine Anzeige kippt, und es ist vorbei",
-            "it": "Un indicatore cede, ed è finita",
-            "ja": "ゲージが1つ壊れたら、終わり",
-            "ko": "게이지 하나가 무너지면 끝",
-            "pl": "Jeden wskaźnik pęka i koniec"
+            "en": "Val-Givre, renewed every Monday",
+            "fr": "Val-Givre, renouvelé chaque lundi",
+            "es": "Val-Givre, renovado cada lunes",
+            "pt-BR": "Val-Givre, renovado toda segunda-feira",
+            "de": "Val-Givre, jeden Montag neu",
+            "it": "Val-Givre, rinnovato ogni lunedì",
+            "ja": "毎週月曜日に更新されるヴァル＝ジーヴル",
+            "ko": "매주 월요일 새로워지는 발지브르",
+            "pl": "Val-Givre, odświeżane w każdy poniedziałek"
+          },
+          "alt": {
+            "en": "Introduction to the Weekly Challenge in the snowy Val-Givre prison",
+            "fr": "Présentation du Défi de la semaine dans la prison enneigée de Val-Givre",
+            "es": "Presentación del desafío semanal en la prisión nevada de Val-Givre",
+            "pt-BR": "Apresentação do desafio semanal na prisão nevada de Val-Givre",
+            "de": "Einführung in die Wochenherausforderung im verschneiten Gefängnis Val-Givre",
+            "it": "Presentazione della sfida settimanale nel carcere innevato di Val-Givre",
+            "ja": "雪に覆われたヴァル＝ジーヴル刑務所の週間チャレンジ紹介画面",
+            "ko": "눈 덮인 발지브르 교도소의 주간 챌린지 소개 화면",
+            "pl": "Wprowadzenie do wyzwania tygodnia w zaśnieżonym więzieniu Val-Givre"
           }
         },
         {
-          "src": "assets/games/sentence/shots/{lang2}/win.webp",
+          "src": "assets/games/sentence/shots/{lang2}/play-05-character.webp",
+          "width": 1080,
+          "height": 1920,
           "caption": {
-            "en": "Or walk out a free person",
-            "fr": "Ou sors libre",
-            "es": "O sal en libertad",
-            "pt-BR": "Ou saia em liberdade",
-            "de": "Oder geh als freier Mensch hinaus",
-            "it": "Oppure esci da persona libera",
-            "ja": "あるいは、自由の身で出所する",
-            "ko": "아니면 자유의 몸으로 출소한다",
-            "pl": "Albo wyjdź na wolność"
+            "en": "Eleven inmates, each with their own story",
+            "fr": "Onze détenus, chacun avec son histoire",
+            "es": "Once reclusos, cada uno con su historia",
+            "pt-BR": "Onze detentos, cada um com sua história",
+            "de": "Elf Häftlinge, jeder mit eigener Geschichte",
+            "it": "Undici detenuti, ognuno con la sua storia",
+            "ja": "それぞれに物語を持つ11人の囚人",
+            "ko": "저마다의 사연을 가진 수감자 11명",
+            "pl": "Jedenastu więźniów, każdy z własną historią"
+          },
+          "alt": {
+            "en": "Sentence character selection screen with male and female options",
+            "fr": "Écran de sélection d’un personnage masculin ou féminin dans Sentence",
+            "es": "Pantalla de selección de personaje masculino o femenino en Sentence",
+            "pt-BR": "Tela de seleção de personagem masculino ou feminino em Sentence",
+            "de": "Bildschirm zur Auswahl einer männlichen oder weiblichen Figur in Sentence",
+            "it": "Schermata di selezione di un personaggio maschile o femminile in Sentence",
+            "ja": "Sentence の男性・女性キャラクター選択画面",
+            "ko": "Sentence의 남성 또는 여성 캐릭터 선택 화면",
+            "pl": "Ekran wyboru męskiej lub kobiecej postaci w Sentence"
           }
         },
         {
-          "src": "assets/games/sentence/shots/{lang2}/woman.webp",
+          "src": "assets/games/sentence/shots/{lang2}/play-06-leaderboard.webp",
+          "width": 1080,
+          "height": 1920,
           "caption": {
-            "en": "Play as a man or a woman",
-            "fr": "Joue en homme ou en femme",
-            "es": "Juega como hombre o como mujer",
-            "pt-BR": "Jogue como homem ou como mulher",
-            "de": "Spiele als Mann oder Frau",
-            "it": "Gioca come uomo o come donna",
-            "ja": "男性でも女性でもプレイ可能",
-            "ko": "남성 또는 여성으로 플레이",
-            "pl": "Graj jako mężczyzna lub kobieta"
-          }
-        },
-        {
-          "src": "assets/games/sentence/shots/{lang2}/leaderboard.webp",
-          "caption": {
-            "en": "A world leaderboard for every prison",
-            "fr": "Le classement mondial de chaque prison",
-            "es": "La clasificación mundial de cada prisión",
-            "pt-BR": "A classificação mundial de cada prisão",
-            "de": "Die Weltrangliste jedes Gefängnisses",
-            "it": "La classifica mondiale di ogni carcere",
-            "ja": "刑務所ごとの世界ランキング",
-            "ko": "교도소별 세계 순위",
-            "pl": "Światowy ranking każdego więzienia"
+            "en": "Compare your score in every prison",
+            "fr": "Compare ton score dans chaque prison",
+            "es": "Compara tu puntuación en cada prisión",
+            "pt-BR": "Compare sua pontuação em cada prisão",
+            "de": "Vergleiche deine Punkte in jedem Gefängnis",
+            "it": "Confronta il tuo punteggio in ogni carcere",
+            "ja": "刑務所ごとにスコアを競おう",
+            "ko": "교도소마다 점수를 비교해 보세요",
+            "pl": "Porównuj swój wynik w każdym więzieniu"
+          },
+          "alt": {
+            "en": "World leaderboard for Valmont Prison in Sentence",
+            "fr": "Classement mondial de la prison de Valmont dans Sentence",
+            "es": "Clasificación mundial de la prisión de Valmont en Sentence",
+            "pt-BR": "Classificação mundial da prisão de Valmont em Sentence",
+            "de": "Weltrangliste des Gefängnisses Valmont in Sentence",
+            "it": "Classifica mondiale del carcere di Valmont in Sentence",
+            "ja": "Sentence のヴァルモン刑務所の世界ランキング",
+            "ko": "Sentence의 발몽 교도소 세계 순위표",
+            "pl": "Światowy ranking więzienia Valmont w Sentence"
           }
         }
       ],

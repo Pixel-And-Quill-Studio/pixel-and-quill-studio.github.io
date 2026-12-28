@@ -112,15 +112,12 @@
   "social_tiktok": "Pixel & Quill Studio sur TikTok",
   "social_linkedin": "Pixel & Quill Studio sur LinkedIn",
   "press_shot_alt": {
-    "title": "Écran titre de Sentence",
-    "weekly": "L’écran du Défi de la semaine à Val-Givre dans Sentence",
-    "card": "Une carte d’événement de Sentence, avec deux choix",
-    "verdict": "L’écran du verdict dans Sentence",
-    "card2": "Une carte de Sentence",
-    "loss": "Un écran de fin de partie dans Sentence",
-    "woman": "Une détenue dans Sentence",
-    "win": "Un écran de libération dans Sentence",
-    "leaderboard": "Le classement mondial d’une prison dans Sentence"
+    "play-01-visiting": "Carte de Sentence montrant la mère du détenu au parloir",
+    "play-02-choice": "Carte de Sentence où le chef de la sécurité interroge le détenu",
+    "play-03-survival": "Écran de fin de partie de Sentence affichant les jours survécus et le score final",
+    "play-04-weekly": "Présentation du Défi de la semaine dans la prison enneigée de Val-Givre",
+    "play-05-character": "Écran de sélection d’un personnage masculin ou féminin dans Sentence",
+    "play-06-leaderboard": "Classement mondial de la prison de Valmont dans Sentence"
   },
   "qr_caption": "Scanne pour installer sur ton téléphone",
   "qr_alt": "Code QR vers Sentence sur Google Play",
