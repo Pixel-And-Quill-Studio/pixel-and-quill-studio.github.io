@@ -66,58 +66,24 @@ h1.game-title {
 }
 
 .phones {
-  position: relative;
-  height: 440px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: center;
 
   .ph {
-    position: absolute;
-    width: 190px;
+    display: block;
+    width: 100%;
     height: auto;
-    border-radius: 18px;
-    border: 2px solid var(--gold2);
+    border-radius: 14px;
+    border: 1px solid var(--gold2);
     box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
   }
 
-  .ph0 {
-    left: 0;
-    top: 40px;
-    transform: rotate(-6deg);
-    opacity: 0.9;
-  }
-
-  .ph1 {
-    left: 50%;
-    top: 0;
-    transform: translateX(-50%);
-    width: 220px;
-    z-index: 2;
-  }
-
-  .ph2 {
-    right: 0;
-    top: 40px;
-    transform: rotate(6deg);
-    opacity: 0.9;
-  }
-
   @include below($bp-hero) {
-    height: 300px;
     order: -1;
-    max-width: 360px;
-    margin: 0 auto;
+    max-width: 420px;
+    margin: 0 auto 16px;
     width: 100%;
-
-    .ph {
-      width: 130px;
-    }
-
-    .ph1 {
-      width: 155px;
-    }
-
-    .ph0,
-    .ph2 {
-      top: 30px;
-    }
   }
 }

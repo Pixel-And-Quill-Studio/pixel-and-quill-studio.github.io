@@ -113,15 +113,12 @@
   "social_tiktok": "Pixel & Quill Studio en TikTok",
   "social_linkedin": "Pixel & Quill Studio en LinkedIn",
   "press_shot_alt": {
-    "title": "Pantalla de título de Sentence",
-    "weekly": "La pantalla del Desafío semanal de Val-Givre en Sentence",
-    "card": "Una carta de evento de Sentence, con dos opciones",
-    "verdict": "La pantalla del veredicto en Sentence",
-    "card2": "Una carta de Sentence",
-    "loss": "Una pantalla de fin de partida en Sentence",
-    "woman": "Una reclusa en Sentence",
-    "win": "Una pantalla de puesta en libertad en Sentence",
-    "leaderboard": "La clasificación mundial de una prisión en Sentence"
+    "play-01-visiting": "Carta de Sentence que muestra a la madre del recluso durante una visita",
+    "play-02-choice": "Carta de Sentence en la que el jefe de seguridad interroga al recluso",
+    "play-03-survival": "Pantalla de fin de partida de Sentence con los días sobrevividos y la puntuación final",
+    "play-04-weekly": "Presentación del desafío semanal en la prisión nevada de Val-Givre",
+    "play-05-character": "Pantalla de selección de personaje masculino o femenino en Sentence",
+    "play-06-leaderboard": "Clasificación mundial de la prisión de Valmont en Sentence"
   },
   "qr_caption": "Escanea para instalarlo en tu teléfono",
   "qr_alt": "Código QR de Sentence en Google Play",

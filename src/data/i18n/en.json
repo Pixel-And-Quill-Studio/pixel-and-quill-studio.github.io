@@ -112,15 +112,12 @@
   "social_tiktok": "Pixel & Quill Studio on TikTok",
   "social_linkedin": "Pixel & Quill Studio on LinkedIn",
   "press_shot_alt": {
-    "title": "Sentence title screen",
-    "weekly": "The Val-Givre Weekly Challenge screen in Sentence",
-    "card": "A Sentence event card with two choices",
-    "verdict": "The verdict screen in Sentence",
-    "card2": "A Sentence game card",
-    "loss": "A game-over screen in Sentence",
-    "woman": "A female inmate in Sentence",
-    "win": "A release screen in Sentence",
-    "leaderboard": "The world leaderboard of a prison in Sentence"
+    "play-01-visiting": "Sentence card showing the inmate’s mother during a prison visit",
+    "play-02-choice": "Sentence card in which the head of security questions the inmate",
+    "play-03-survival": "Sentence game-over screen showing days survived and the final score",
+    "play-04-weekly": "Introduction to the Weekly Challenge in the snowy Val-Givre prison",
+    "play-05-character": "Sentence character selection screen with male and female options",
+    "play-06-leaderboard": "World leaderboard for Valmont Prison in Sentence"
   },
   "qr_caption": "Scan to install on your phone",
   "qr_alt": "QR code for Sentence on Google Play",

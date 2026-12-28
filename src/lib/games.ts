@@ -75,7 +75,7 @@ export function pressLang(lang: string): string {
 /** Language code for press-page screenshots, falling back to English. */
 export function pressShotsLang(lang: string): string {
   const l = lang.toLowerCase();
-  const f = `press/shots/${l}/sentence-${l}-title.jpg`;
+  const f = `press/shots/${l}/sentence-${l}-play-01-visiting.png`;
   return fs.existsSync(path.resolve("public", f)) ? l : DEFAULT;
 }
 
