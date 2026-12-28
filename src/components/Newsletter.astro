@@ -20,14 +20,27 @@ const MSG: Record<string, { ok: string; err: string }> = {
   it: { ok: "Grazie! Controlla la tua casella di posta (e lo spam) per confermare l'iscrizione.", err: "Ops, l'iscrizione non è andata a buon fine. Riprova tra un attimo." },
 };
 
+const CAPTCHA: Record<string, { required: string; error: string }> = {
+  fr: { required: "Termine la vérification anti-spam avant d'envoyer le formulaire.", error: "La vérification anti-spam a échoué ou n'a pas pu se charger. Réessaie dans un instant." },
+  en: { required: "Please complete the anti-spam verification before submitting the form.", error: "The anti-spam verification failed or could not load. Please try again in a moment." },
+  es: { required: "Completa la verificación antispam antes de enviar el formulario.", error: "La verificación antispam ha fallado o no se ha podido cargar. Inténtalo de nuevo en un momento." },
+  pt: { required: "Conclua a verificação antispam antes de enviar o formulário.", error: "A verificação antispam falhou ou não pôde ser carregada. Tente novamente em instantes." },
+  de: { required: "Schließe die Anti-Spam-Überprüfung ab, bevor du das Formular absendest.", error: "Die Anti-Spam-Überprüfung ist fehlgeschlagen oder konnte nicht geladen werden. Versuch es gleich noch einmal." },
+  ja: { required: "フォームを送信する前に、スパム対策の確認を完了してください。", error: "スパム対策の確認に失敗したか、読み込めませんでした。少し時間をおいてもう一度お試しください。" },
+  ko: { required: "양식을 제출하기 전에 스팸 방지 인증을 완료해 주세요.", error: "스팸 방지 인증에 실패했거나 인증을 불러올 수 없습니다. 잠시 후 다시 시도해 주세요." },
+  pl: { required: "Przed wysłaniem formularza ukończ weryfikację antyspamową.", error: "Weryfikacja antyspamowa nie powiodła się lub nie udało się jej załadować. Spróbuj ponownie za chwilę." },
+  it: { required: "Completa la verifica antispam prima di inviare il modulo.", error: "La verifica antispam non è riuscita o non è stato possibile caricarla. Riprova tra un attimo." },
+};
+
 const m = MSG[lang.slice(0, 2).toLowerCase()] || MSG.en;
+const c = CAPTCHA[lang.slice(0, 2).toLowerCase()] || CAPTCHA.en;
 const id = compact ? "nl-foot" : "nl-main";
 ---
 {action && (
   <section class={compact ? "newsletter compact" : "newsletter card"} aria-labelledby={`${id}-t`}>
     <p class="nl-title" id={`${id}-t`}>✉ {t(lang, "nl_title")}</p>
     {!compact && <p class="muted">{t(lang, "nl_text")}</p>}
-    <form class="nl-form" data-ok={m.ok} data-err={m.err} method="POST" action={action} accept-charset="utf-8">
+    <form class="nl-form" data-ok={m.ok} data-err={m.err} data-captcha={c.required} data-captcha-error={c.error} data-sitekey={NL.turnstile_sitekey} data-lang={lang} method="POST" action={action} accept-charset="utf-8">
       <div class="nl-row">
         <label class="sr" for={`${id}-e`}>{t(lang, "nl_email")}</label>
         <input id={`${id}-e`} type="email" name="EMAIL" required autocomplete="email" placeholder={t(lang, "nl_email")}>
@@ -36,6 +49,8 @@ const id = compact ? "nl-foot" : "nl-main";
         <input type="checkbox" name="OPT_IN" value="1" required>
         <span>{t(lang, "nl_consent")} <a href={url("privacy", lang)}>{t(lang, "privacy")}</a>.</span>
       </label>
+      <div class="nl-captcha"></div>
+      <input type="hidden" name="cf-turnstile-response" value="">
       <button class="btn gold nl-btn" type="submit">{t(lang, "nl_submit")}</button>
       <p class="nl-msg" role="status" aria-live="polite" hidden></p>
       <input type="hidden" name={NL.language_field} value={lang}>

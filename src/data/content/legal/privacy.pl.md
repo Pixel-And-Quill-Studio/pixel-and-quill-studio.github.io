@@ -4,7 +4,7 @@
 **SIREN:** 131 995 391 — **SIRET:** 131 995 391 00011 — **Kod APE:** 6201Z (programowanie komputerowe)  
 **Adres:** 138 avenue Victor Hugo, 75016 Paris, Francja  
 **Kontakt:** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**Ostatnia aktualizacja:** 15 grudnia 2026
+**Ostatnia aktualizacja:** 28 grudnia 2026
 
 ## 1. Wydawca i zakres
 
@@ -14,7 +14,7 @@ Nie każda gra korzysta ze wszystkich opisanych tu usług. **Usługi rzeczywiśc
 
 ## 2. Czego Pixel & Quill Studio nie robi
 
-- Gry nie wymagają utworzenia konta u wydawcy: Pixel & Quill Studio **nie prowadzi własnego systemu kont** i **nie ma serwera**, który otrzymywałby dane z rozgrywki. Jedyny wyjątek: weryfikacja zakupów opisana w punkcie 4.3.
+- Gry nie wymagają zakładania konta u wydawcy: Pixel & Quill Studio nie ma **własnego systemu kont**. Wydawca utrzymuje jedynie minimalny serwer w Cloudflare Workers i D1 do konkretnych funkcji: weryfikacji i rejestru zakupów (pkt 4.3) oraz, w Sentence, Wyzwania tygodnia i kodów prezentowych (pkt 4.8).
 - Pixel & Quill Studio nie zbiera bezpośrednio **ani prawdziwego nazwiska, ani adresu e-mail, ani dokładnej lokalizacji, ani kontaktów, ani zdjęć**.
 - Pixel & Quill Studio nie sprzedaje Twoich danych.
 
@@ -40,6 +40,8 @@ Twój wybór (akceptacja lub odmowa) jest zapamiętywany w przeglądarce (local 
 
 Jeśli zapiszesz się do newslettera, Twój adres e-mail, język i data zgody są przetwarzane w celu przesyłania wiadomości o grach studia. **Podstawa prawna:** Twoja zgoda (art. 6 ust. 1 lit. a RODO), potwierdzona e-mailem z podwójnym potwierdzeniem. **Podmiot przetwarzający:** Brevo (Sendinblue SAS, 106 boulevard Haussmann, 75008 Paryż, Francja), który przechowuje dane w Unii Europejskiej. Każdy e-mail zawiera **link do wypisania się**, a zgodę można wycofać w każdej chwili, także pisząc na podany powyżej adres kontaktowy. **Okres przechowywania:** do momentu wypisania się; adresy, które nie potwierdzą zapisu, są usuwane po 30 dniach, a dane są usuwane najpóźniej 3 lata po ostatnim kontakcie z newsletterem.
 
+**Ochrona przed spamem (Cloudflare Turnstile):** gdy zaczniesz korzystać z formularza newslettera, ta strona ładuje **Cloudflare Turnstile**, usługę dostarczaną przez **Cloudflare, Inc.**, aby odróżnić ludzi od botów. Cloudflare przetwarza wtedy dane techniczne, w tym Twój adres IP oraz informacje o przeglądarce i urządzeniu. Token weryfikacyjny jest przekazywany do Brevo wraz z prośbą o zapis, a Brevo zleca Cloudflare jego sprawdzenie. **Podstawa prawna:** prawnie uzasadniony interes wydawcy polegający na ochronie formularza przed spamem i nadużyciami (art. 6 ust. 1 lit. f RODO). Dane te mogą być przekazywane poza Unię Europejską, w szczególności do Stanów Zjednoczonych; Cloudflare zabezpiecza takie przekazywanie standardowymi klauzulami umownymi oraz ramami ochrony danych UE–USA. Więcej informacji: [polityka prywatności Cloudflare Turnstile](https://www.cloudflare.com/turnstile-privacy-policy/).
+
 ## 4. Dane przetwarzane w grach
 
 ### 4.1 Zapis lokalny (na Twoim urządzeniu)
@@ -52,7 +54,7 @@ Niektóre gry oferują opcjonalne logowanie do usługi gamingowej platformy, na 
 
 ### 4.3 Zakupy w aplikacji
 
-Zakupy są realizowane przez sklep z aplikacjami (na przykład **Google Play Billing**). **Wydawca nigdy nie otrzymuje Twoich danych płatniczych.** Gra otrzymuje od sklepu wyłącznie potwierdzenie zakupu (identyfikator produktu, token zakupu), aby odblokować treść. W celu przeciwdziałania fałszywym zakupom gra przesyła to potwierdzenie (nazwę aplikacji, identyfikator produktu i token zakupu, bez nazwiska, e-maila i danych płatniczych) do usługi weryfikacyjnej działającej na rzecz wydawcy na **Cloudflare Workers** (Cloudflare, Inc.), która sprawdza je w Google Play, a następnie potwierdza zakup. Wydawca nie przechowuje tych potwierdzeń; Cloudflare przetwarza je, wraz z technicznymi danymi połączenia takimi jak adres IP, wyłącznie w celu wykonania tej kontroli.
+Zakupy realizowane są za pośrednictwem sklepu z aplikacjami (na przykład **Google Play Billing**). **Wydawca nigdy nie otrzymuje Twoich danych bankowych.** Gra otrzymuje ze sklepu wyłącznie potwierdzenie zakupu (identyfikator produktu, token zakupu), aby odblokować zawartość. Aby przeciwdziałać oszukańczym zakupom, zapobiegać ponownemu użyciu zakupu i obsługiwać zwroty, gra przesyła to potwierdzenie (nazwę aplikacji, identyfikator produktu i token zakupu — bez imienia, e-maila ani danych płatniczych) do usługi utrzymywanej dla wydawcy w **Cloudflare Workers** i **Cloudflare D1** (Cloudflare, Inc., baza danych hostowana w regionie **wschodniej Ameryki Północnej**), która sprawdza je w Google Play. Wraz z tym potwierdzeniem gra przesyła **skrót kryptograficzny (hash SHA-256)** technicznego identyfikatora Twojego urządzenia (nigdy oryginalny identyfikator). Aby zapobiegać ponownemu użyciu i śledzić zwroty, **rejestr zakupów** przechowuje wyłącznie **skrót kryptograficzny (hash SHA-256)** tokenu zakupu Google Play (nigdy surowy token), identyfikator produktu, informację, czy produkt jest zużywalny, stan zakupu, skrót technicznego identyfikatora pierwszego urządzenia, które zweryfikowało zakup, daty utworzenia i ostatniej aktualizacji wpisu oraz, w stosownych przypadkach, datę unieważnienia zakupu. Wpisy dotyczące **przedmiotów zużywalnych** są usuwane po **12 miesiącach**; wpisy dotyczące **przedmiotów niezużywalnych** są przechowywane **tak długo, jak istnieje uprawnienie**. Cloudflare przetwarza także techniczne dane połączenia (takie jak adres IP), aby kierować i zabezpieczać żądania. W celu ograniczenia nadużyć serwer przechowuje w Cloudflare D1 **krótkotrwałe liczniki żądań**, przypisane do skrótu Twojego adresu IP i skrótu technicznego identyfikatora Twojego urządzenia, w przedziałach **10-minutowych** (liczba żądań, początek i koniec przedziału). Wygasłe liczniki są usuwane podczas codziennego czyszczenia, **najpóźniej następnego dnia**.
 
 ### 4.4 Reklamy i zgoda
 
@@ -90,13 +92,26 @@ Niektóre gry, w tym **Sentence**, korzystają z **Firebase Crashlytics**, udost
 
 **Kiedy raport jest wysyłany.** Gdy gra ulega awarii (w tym awarii silnika gry), Crashlytics zapisuje raport na urządzeniu, ale go nie wysyła. Raport jest wysyłany dopiero przy kolejnym uruchomieniu, po zakończeniu kroku zgody na reklamy (UMP) i tylko wtedy, gdy zadeklarowany przedział wiekowy to **15 lat lub więcej**. W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii musisz ponadto zaakceptować w formularzu UMP te same cele co przy pomiarze oglądalności (pkt 4.6): przechowywanie informacji na urządzeniu lub dostęp do nich oraz pomiar skuteczności treści. Poza tymi regionami formularz nie jest wyświetlany. Jeśli te warunki nie są spełnione, oczekujące raporty są usuwane z urządzenia bez wysyłania. Awaria, która wystąpiła przed krokiem zgody lub przy wcześniejszym uruchomieniu, może więc zostać wysłana przy późniejszym uruchomieniu, jeśli warunki są wtedy spełnione.
 
-**Co jest wysyłane.** Stan techniczny gry w chwili awarii: ślad wykonania (adresy i nazwy funkcji programu), rodzaj błędu lub sygnału oraz, w przypadku awarii silnika, dane techniczne w formacie minidump, które Google przechowuje tylko na czas ich przetwarzania; data i godzina awarii; identyfikator i wersja aplikacji; system i jego wersja; model urządzenia, architektura procesora, pamięć RAM i miejsce w pamięci masowej; informacja, czy urządzenie ma uprawnienia root, orientacja ekranu i to, czy gra działała w tle. Dochodzą do tego identyfikator instalacji Crashlytics, identyfikator instalacji Firebase i losowy identyfikator sesji, przypisane do instalacji i niepowiązane z kontem. Gdy pomiar oglądalności (pkt 4.6) jest aktywny, do raportu mogą zostać dołączone ostatnie zdarzenia w grze opisane w tym punkcie.
+**Co jest wysyłane.** Stan techniczny gry w chwili awarii: ślad wykonania (adresy i nazwy funkcji programu), rodzaj błędu lub sygnału oraz, w przypadku awarii silnika, dane techniczne w formacie minidump, które Google przechowuje tylko na czas ich przetwarzania; data i godzina awarii; identyfikator i wersja aplikacji; system i jego wersja; model urządzenia, architektura procesora, pamięć RAM i miejsce w pamięci masowej; informacja, czy urządzenie ma uprawnienia root, orientacja ekranu i to, czy gra działała w tle. Dochodzą do tego identyfikator instalacji Crashlytics, identyfikator instalacji Firebase i losowy identyfikator sesji, przypisane do instalacji i niepowiązane z kontem. Gdy pomiar oglądalności (pkt 4.6) jest aktywny, do raportu mogą zostać dołączone ostatnie zdarzenia w grze opisane w tym punkcie. W **Sentence** do Crashlytics przesyłane są również **błędy GDScript** jako błędy niekrytyczne, zawierające wyłącznie **techniczną lokalizację i typ błędu**, na tych samych zasadach wieku (15 lat i więcej) oraz zgody.
 
 **Co nie jest wysyłane.** Gra nie dodaje do raportów żadnego identyfikatora użytkownika, żadnych danych niestandardowych ani żadnego dziennika: ani wpisanej przez Ciebie nazwy więźnia, ani Twojego konta Google lub Gier Play, ani Twojego przedziału wiekowego, ani identyfikatora reklamowego.
 
 **Cele i przechowywanie.** Diagnozowanie i naprawianie awarii oraz mierzenie, jak często występują. Dane te nie są sprzedawane ani wykorzystywane do reklam. Zgodnie z dokumentacją Firebase Crashlytics przechowuje ślady awarii, dane wyodrębnione z minidumpów i powiązane identyfikatory przez 90 dni, a następnie rozpoczyna ich usuwanie.
 
 **Podstawa prawna i wybory.** Tam, gdzie obowiązuje formularz UMP, wysyłanie raportów opiera się na Twojej zgodzie (art. 6 ust. 1 lit. a RODO i przepisy ePrivacy). Ten wybór możesz w każdej chwili zmienić lub wycofać w grze: *Ustawienia → Prywatność i reklamy → Zarządzaj ustawieniami reklam*. Raporty, które nie zostały jeszcze wysłane, są wtedy usuwane najpóźniej przy kolejnym uruchomieniu. Więcej informacji: [Polityka prywatności Google](https://policies.google.com/privacy) oraz [Prywatność i bezpieczeństwo w Firebase](https://firebase.google.com/support/privacy).
+
+### 4.8 Serwer gry: Wyzwanie tygodnia i kody prezentowe (Sentence)
+
+W **Sentence** **Wyzwanie tygodnia** i **kody prezentowe** działają w oparciu o usługę utrzymywaną dla wydawcy w **Cloudflare Workers** i **Cloudflare D1** (Cloudflare, Inc., baza danych hostowana w regionie **wschodniej Ameryki Północnej**).
+
+- **Wyzwanie tygodnia:** gdy bierzesz udział, serwer zapisuje dany tydzień, Twój **identyfikator gracza** wygenerowany przez grę, **skrót (SHA-256) technicznego identyfikatora Twojego urządzenia** (również wtedy, gdy jesteś zalogowany w Google Play Gry), Twój **identyfikator Google Play Gry**, jeśli jesteś zalogowany, Twój **pseudonim** (Twoją nazwę w Google Play Gry, jeśli jest dostępna, a w przeciwnym razie imię Twojej postaci), **wynik** (najlepsza liczba **dni**, liczba **cofnięć**, data wyniku), liczbę **prób**, informację, czy otrzymano nagrodę za 15 dni, oraz **nagrody**. Inni gracze mogą zobaczyć w rankingu Twój pseudonim, identyfikator gracza, wynik i datę wyniku. Każda nagroda zawiera swój identyfikator, Twój identyfikator gracza, tydzień, typ i powód przyznania, przyznane jokery i odznakę oraz daty utworzenia i odbioru. Gdy odbierasz nagrodę, serwer zapisuje również **skrót technicznego identyfikatora urządzenia**, na którym ją odebrano, oraz **jednorazowy identyfikator żądania (nonce)**, aby wydać nagrodę tylko raz. Dane te są usuwane **12 miesięcy po zakończeniu danego tygodnia**.
+- **Kody prezentowe:** gdy realizujesz kod prezentowy, serwer zapisuje wykorzystanie dla **urządzenia** (zahaszowany identyfikator urządzenia) oraz dla **konta Google Play Gry** (gdy jesteś zalogowany), wraz z identyfikatorem wykorzystania, Twoim identyfikatorem gracza, kodem, liczbą przyznanych jokerów, datą realizacji i **jednorazowym identyfikatorem żądania (nonce)**, aby egzekwować limit jednego użycia i wydać nagrodę tylko raz. Dane te są usuwane **12 miesięcy po wygaśnięciu kodu**.
+
+Cloudflare przetwarza również techniczne dane połączenia (takie jak adres IP) w celu kierowania i zabezpieczania żądań.
+
+Cloudflare przetwarza także techniczne dane połączenia (takie jak adres IP), aby kierować i zabezpieczać żądania. W celu ograniczenia nadużyć serwer przechowuje w Cloudflare D1 **krótkotrwałe liczniki żądań**, przypisane do skrótu Twojego adresu IP i skrótu technicznego identyfikatora Twojego urządzenia, w przedziałach **10-minutowych** (liczba żądań, początek i koniec przedziału). Wygasłe liczniki są usuwane podczas codziennego czyszczenia, **najpóźniej następnego dnia**.
+
+Aby zapobiegać oszustwom i nieuczciwej grze, weryfikacja zakupów, Wyzwanie tygodnia i realizacja kodów prezentowych korzystają również z **Google Play Integrity**: gra przesyła token integralności, który serwer przekazuje do zdekodowania firmie Google, wraz z informacjami technicznymi, takimi jak wersja aplikacji. Pozwala to sprawdzić autentyczność aplikacji, integralność urządzenia i licencję aplikacji. Cloudflare Workers przechowuje przez kilka dni dzienniki techniczne, w tym wyniki kontroli integralności podczas weryfikacji zakupów oraz, w przypadku powiadomień o zwrocie lub anulowaniu otrzymanych z Google Play, część skrótu tokenu zakupu.
 
 ## 5. Cele i podstawy prawne (RODO)
 
@@ -111,12 +126,16 @@ Niektóre gry, w tym **Sentence**, korzystają z **Firebase Crashlytics**, udost
 | Pomiar oglądalności strony (Google Analytics 4) | Zgoda (art. 6 ust. 1 lit. a RODO oraz przepisy ePrivacy) |
 | Pomiar oglądalności w grach (Google Analytics dla Firebase) | Zgoda (art. 6 ust. 1 lit. a RODO i przepisy ePrivacy) |
 | Raporty o awariach w grach (Firebase Crashlytics) | Zgoda (art. 6 ust. 1 lit. a RODO i przepisy ePrivacy) |
+| Wyzwanie tygodnia (ranking i nagrody) oraz realizacja kodów prezentowych | Wykonanie umowy (art. 6 ust. 1 lit. b RODO), na Twoje żądanie |
+| Rejestr zakupów (zapobieganie ponownemu użyciu i zwroty) oraz limit użycia kodów prezentowych | Prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO), przeciwdziałanie oszustwom i nadużyciom |
 
 ## 6. Odbiorcy i przekazywanie danych
 
-Jedynymi odbiorcami są usługi platformy i reklamy używane przez daną grę, obecnie usługi **Google** (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob i UMP), a także partnerzy reklamowi AdMob (w grze Sentence: Unity Ads, Meta Audience Network i Liftoff Monetize) w granicach Twojej zgody. Niektóre dane mogą być przekazywane poza Unię Europejską (w szczególności do Stanów Zjednoczonych); Google opiera te transfery na standardowych klauzulach umownych Komisji Europejskiej oraz na unijno-amerykańskim Data Privacy Framework. Jeśli przyszła gra będzie korzystać z innego dostawcy, zostanie to wskazane na stronie gry i w tej polityce. Weryfikację zakupów zapewnia **Cloudflare, Inc.** (Cloudflare Workers), podmiot przetwarzający działający na rzecz wydawcy; Cloudflare opiera transfery poza Unię Europejską na standardowych klauzulach umownych oraz na Data Privacy Framework UE–USA.
+Jedynymi odbiorcami są usługi platformy i reklamy używane przez daną grę, obecnie usługi **Google** (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob i UMP), a także partnerzy reklamowi AdMob (w grze Sentence: Unity Ads, Meta Audience Network i Liftoff Monetize) w granicach Twojej zgody. Niektóre dane mogą być przekazywane poza Unię Europejską (w szczególności do Stanów Zjednoczonych); Google opiera te transfery na standardowych klauzulach umownych Komisji Europejskiej oraz na unijno-amerykańskim Data Privacy Framework. Jeśli przyszła gra będzie korzystać z innego dostawcy, zostanie to wskazane na stronie gry i w tej polityce. Weryfikacja i rejestr zakupów, a także Wyzwanie tygodnia i kody prezentowe w Sentence są obsługiwane przez **Cloudflare, Inc.** (**Cloudflare Workers** i bazę **Cloudflare D1** hostowaną w regionie **wschodniej Ameryki Północnej**), jako podmiot przetwarzający wydawcy; Cloudflare zabezpiecza przekazywanie danych poza Unię Europejską za pomocą standardowych klauzul umownych oraz ram ochrony danych UE–USA (Data Privacy Framework).
 
 Gdy pomiar oglądalności tej strony został zaakceptowany, **Google Ireland Limited / Google LLC** (Google Analytics 4) jest również odbiorcą, na warunkach opisanych w punkcie 3.
+
+Jeśli zapiszesz się do newslettera, odbiorcami są również **Brevo** i **Cloudflare, Inc.** (Cloudflare Turnstile), na warunkach opisanych w pkt 3.
 
 Gdy pomiar oglądalności w grze jest aktywny (pkt 4.6), odbiorcą danych opisanych w tym punkcie jest także **Google Ireland Limited / Google LLC** (Google Analytics dla Firebase), z takimi samymi zabezpieczeniami przekazywania jak wyżej.
 
@@ -127,7 +146,11 @@ Gdy wysyłanie raportów o awariach gry jest dozwolone (pkt 4.7), odbiorcą dany
 - Zapis lokalny: do odinstalowania gry lub wyczyszczenia jej danych.
 - Kopia w zapisie w chmurze (po zalogowaniu): do czasu jej usunięcia z konta platformy (w przypadku Google: w ustawieniach Google Play Games), zgodnie z zasadami platformy.
 - Dane platformy, zakupów i reklam: zgodnie z okresami ustalonymi przez danego dostawcę.
-- Potwierdzenia zakupów przekazywane usłudze weryfikacyjnej: nieprzechowywane przez wydawcę (przetwarzane wyłącznie na czas kontroli).
+- Rejestr zakupów w Cloudflare D1 (skrót tokenu zakupu, identyfikator produktu, informacja o zużywalności, stan, skrót technicznego identyfikatora pierwszego urządzenia, daty utworzenia, aktualizacji i unieważnienia): **12 miesięcy** dla przedmiotów zużywalnych; **tak długo, jak istnieje uprawnienie** dla przedmiotów niezużywalnych.
+- Dane Wyzwania tygodnia w Cloudflare D1 (tydzień, identyfikator gracza, zahaszowany identyfikator urządzenia, identyfikator Google Play Gry po zalogowaniu, pseudonim, wynik, dni, cofnięcia, próby, osiągnięty próg i nagrody, w tym zahaszowany identyfikator urządzenia odbierającego nagrodę i jednorazowy identyfikator żądania): **12 miesięcy po zakończeniu tygodnia**.
+- Wykorzystania kodów prezentowych w Cloudflare D1 (identyfikator wykorzystania, kod, identyfikator gracza, zahaszowany identyfikator urządzenia, identyfikator Google Play Gry po zalogowaniu, jokery, data i jednorazowy identyfikator żądania): **12 miesięcy po wygaśnięciu kodu**.
+- Liczniki ograniczające nadużycia w Cloudflare D1 (skróty adresu IP i identyfikatora urządzenia, liczba żądań, początek i koniec): przedziały **10-minutowe**; wygasłe liczniki są usuwane podczas codziennego czyszczenia, **najpóźniej następnego dnia**.
+- Dzienniki techniczne serwera gry (Cloudflare Workers): kilka dni.
 - E-maile wysyłane do wydawcy: przez czas potrzebny do rozpatrzenia sprawy, a następnie maksymalnie 3 lata.
 - Pliki cookie pomiaru oglądalności (`_ga`, `_ga_*`): maksymalnie 13 miesięcy, tylko jeśli wyrazisz zgodę.
 - Wybór dotyczący pomiaru oglądalności (local storage przeglądarki): 6 miesięcy.
@@ -136,12 +159,13 @@ Gdy wysyłanie raportów o awariach gry jest dozwolone (pkt 4.7), odbiorcą dany
 
 ## 8. Twoje prawa
 
-Zgodnie z RODO i francuską ustawą Informatique et Libertés przysługują Ci prawa dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, sprzeciwu, przenoszenia danych, prawo do wycofania zgody w dowolnej chwili oraz prawo do określenia wskazówek dotyczących Twoich danych po śmierci. Ponieważ wydawca nie przechowuje na serwerze żadnych danych z rozgrywki, większość tych praw realizuje się bezpośrednio:
+Zgodnie z RODO oraz francuską ustawą o ochronie danych przysługują Ci prawa dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, sprzeciwu, przenoszenia danych, prawo do wycofania zgody w dowolnym momencie oraz prawo do określenia wytycznych dotyczących losu danych po śmierci. Większość tych praw możesz wykonać bezpośrednio, a w sprawie danych przechowywanych na serwerze Cloudflare D1 wydawcy możesz poprosić o dostęp lub usunięcie:
 - przez wyczyszczenie danych gry lub jej odinstalowanie (zapis lokalny);
 - w ustawieniach reklamowych gry (reklamy);
 - przez konto platformy, na przykład konto Google (usługi gamingowe, zakupy, identyfikator reklamowy);
 - przez link „Ustawienia plików cookie” na dole każdej strony (pomiar oglądalności).
 - w ustawieniach reklam w grze, jeśli są dostępne w Twoim regionie (pomiar oglądalności i raporty o awariach w grach);
+- pisząc na adres [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com), aby zażądać dostępu lub **usunięcia** danych przechowywanych w Cloudflare D1 (Wyzwanie tygodnia, kody prezentowe lub rejestr zakupów), podając swój **pseudonim z Wyzwania tygodnia** i/lub **identyfikator gracza Google Play Gry** (lub użyty kod i przybliżoną datę), abyśmy mogli zidentyfikować wpisy.
 
 W razie pytań napisz do wydawcy na adres [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com); odpowiedź jest udzielana w ciągu miesiąca. Jeśli uznasz, że Twoje prawa nie są przestrzegane, możesz złożyć skargę do **CNIL** (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07 — [www.cnil.fr](https://www.cnil.fr)) lub do organu ochrony danych w swoim kraju.
 
