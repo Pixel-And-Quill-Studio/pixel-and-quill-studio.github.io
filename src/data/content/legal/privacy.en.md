@@ -4,7 +4,7 @@
 **SIREN:** 131 995 391 — **SIRET:** 131 995 391 00011 — **APE code:** 6201Z (computer programming)  
 **Address:** 138 avenue Victor Hugo, 75016 Paris, France  
 **Contact:** [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com)  
-**Last updated:** December 15, 2026
+**Last updated:** December 28, 2026
 
 ## 1. Publisher and scope
 Pixel & Quill Studio (“the publisher”) is the trade name of Styvens Wentz, an individual entrepreneur (EI). This policy applies to this website and to **all the games published by Pixel & Quill Studio**, present and future. Styvens Wentz EI is the data controller for the processing described below, except where a platform provider (for example Google for Google Play Games, Google Play Billing and AdMob) acts as an independent controller for its own services.
@@ -12,7 +12,7 @@ Pixel & Quill Studio (“the publisher”) is the trade name of Styvens Wentz, a
 Each game does not necessarily use every service described here. **The services actually used by a game, its minimum age and its in-game privacy settings are listed on that game's page**, in the “Good to know” section ([see the games](/games/)).
 
 ## 2. What Pixel & Quill Studio does not do
-- The games do not ask you to create an account with the publisher: Pixel & Quill Studio has **no account system of its own** and **no server** that receives your game data. The only exception is the purchase check described in section 4.3.
+- The games do not ask you to create an account with the publisher: Pixel & Quill Studio has **no account system of its own**. The publisher only operates a minimal server on Cloudflare Workers and D1 for specific features: purchase verification and the anti-reuse purchase ledger (point 4.3), and, in Sentence, the Weekly Challenge and gift codes (point 4.8).
 - Pixel & Quill Studio does not directly collect **your real name, email address, precise location, contacts or photos**.
 - Pixel & Quill Studio does not sell your data.
 
@@ -43,7 +43,7 @@ Your progress, purchases unlocked, settings, the character sex and name you may 
 Some games offer optional sign-in to a platform game service such as **Google Play Games** (achievements, leaderboards, cloud saves). You can always play without signing in. If you sign in, the platform processes your player ID, gamer name, achievements, scores and, where applicable, a copy of your save, under its own rules (for Google: [Google Privacy Policy](https://policies.google.com/privacy)). Where a game provides for it (for example Sentence), this copy also holds your first-launch answers: your **age bracket** (never your year or date of birth), the version of the terms you accepted, and your character’s sex and name. These answers are restored when you sign in with the same account, for example on another device; the age bracket stored in the cloud then takes precedence over the one entered on the device. Your ad consent choice is not part of it: it stays stored on each device.
 
 ### 4.3 In-app purchases
-Purchases are made through the app store (for example **Google Play Billing**). **The publisher never receives your payment details.** The game only receives a confirmation of the purchase (product ID, purchase token) from the store in order to unlock the content. To protect against fraudulent purchases, the game sends this confirmation (app name, product ID and purchase token, with no name, email or payment details) to a verification service operated for the publisher on **Cloudflare Workers** (Cloudflare, Inc.), which checks it with Google Play and confirms the purchase. The publisher does not store these confirmations; Cloudflare processes them, together with technical connection data such as your IP address, only to run this check.
+Purchases are handled through the app store (for example **Google Play Billing**). **The publisher never receives your payment details.** The game only receives the purchase confirmation from the store (product ID, purchase token) to unlock the content. To fight fraudulent purchases, prevent reuse and handle refunds, the game sends this confirmation (app name, product ID and purchase token, with no name, email or payment details) to a service operated for the publisher on **Cloudflare Workers** and **Cloudflare D1** (Cloudflare, Inc., database hosted in the **eastern North America** region), which checks it with Google Play. To prevent reuse and track refunds, a **purchase ledger** stores only a **cryptographic hash** of the Google Play purchase token (never the raw token), the product ID and the purchase state. Entries for **consumables** are deleted after **12 months**; entries for **non-consumables** are kept **while the entitlement exists**. Cloudflare also processes technical connection data (such as your IP address) solely to handle the request.
 
 ### 4.4 Advertising and consent
 Free games may show ads served by **Google AdMob** (for example banners, interstitials and optional rewarded ads). AdMob may process your device's advertising ID, your IP address, technical information (model, OS, language) and ad interaction data, in order to serve and measure ads and to prevent fraud.
@@ -79,13 +79,21 @@ Some games, including **Sentence**, use **Firebase Crashlytics**, provided by **
 
 **When a report is sent.** When a game crashes (including a crash of the game engine), Crashlytics records a report on the device without sending it. The report is only sent at a later launch, once the advertising consent step (UMP) has been completed, and only if the declared age bracket is **15 or older**. In the European Economic Area, the United Kingdom and Switzerland, you must also have accepted, in the UMP form, the same purposes as for audience measurement (section 4.6): storing or accessing information on the device and measuring content performance. Outside these regions, no form is shown. If these conditions are not met, pending reports are deleted from the device without being sent. A crash that happened before the consent step, or during an earlier launch, may therefore be sent at a later launch if the conditions are met by then.
 
-**What is sent.** The technical state of the game at the time of the crash: the execution trace (addresses and names of the program’s functions), the type of error or signal and, for engine crashes, technical data in minidump format that Google only keeps while processing it; the date and time of the crash; the app identifier and version; the system and its version; the device model, processor architecture, memory and storage space; whether the device is rooted, the screen orientation and whether the game was in the background. Added to this are a Crashlytics installation identifier, the Firebase installation identifier and a random session identifier, specific to the installation and not linked to an account. When audience measurement (section 4.6) is active, the latest game events described in that section may accompany the report.
+**What is sent.** The technical state of the game at the time of the crash: the execution trace (addresses and names of the program’s functions), the type of error or signal and, for engine crashes, technical data in minidump format that Google only keeps while processing it; the date and time of the crash; the app identifier and version; the system and its version; the device model, processor architecture, memory and storage space; whether the device is rooted, the screen orientation and whether the game was in the background. Added to this are a Crashlytics installation identifier, the Firebase installation identifier and a random session identifier, specific to the installation and not linked to an account. When audience measurement (section 4.6) is active, the latest game events described in that section may accompany the report. In **Sentence**, **GDScript errors** are also reported to Crashlytics as non-fatal errors, containing only the **technical error location and error type**, under the exact same age (15 and over) and consent rules.
 
 **What is not sent.** The game adds no user ID, no custom data and no log to the reports: not the inmate name you enter, not your Google or Play Games account, not your age bracket, not the advertising ID.
 
 **Purposes and retention.** To diagnose and fix crashes and to measure how often they happen. This data is not sold or used for advertising. According to the Firebase documentation, Crashlytics keeps crash traces, data extracted from minidumps and the associated identifiers for 90 days, then starts deleting them.
 
 **Legal basis and choices.** Where the UMP form applies, sending reports relies on your consent (Art. 6(1)(a) GDPR and ePrivacy rules). You can change or withdraw this choice at any time in the game: *Settings → Privacy & ads → Manage ad choices*. Reports not yet sent are then deleted at the latest at the next launch. More information: [Google Privacy Policy](https://policies.google.com/privacy) and [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
+
+### 4.8 Game server: Weekly Challenge and gift codes (Sentence)
+In **Sentence**, the **Weekly Challenge** and **gift codes** run on a service operated for the publisher on **Cloudflare Workers** and **Cloudflare D1** (Cloudflare, Inc., database hosted in the **eastern North America** region).
+
+- **Weekly Challenge:** when you take part, the server stores your player ID (Google Play Games player ID if signed in, or a technical device identifier), your chosen **nickname**, your **score** (best **days** survived, **undos** used, score timestamp), your number of **attempts**, and your **rewards** (jokers, badges and claim date). These data are deleted **12 months after the end of the week**.
+- **Gift codes:** when you redeem a gift code, the server stores the redemption per **device** (hashed device identifier) and per **Google Play Games account** (when signed in), along with the code, jokers granted and redemption date, to enforce the one-redemption limit. These data are deleted **12 months after the code expires**.
+
+Cloudflare also processes technical connection data (such as your IP address) to route and secure requests.
 
 ## 5. Purposes and legal bases (GDPR)
 | Purpose | Legal basis |
@@ -99,9 +107,11 @@ Some games, including **Sentence**, use **Firebase Crashlytics**, provided by **
 | Audience measurement on the website (Google Analytics 4) | Consent (Art. 6(1)(a) GDPR and ePrivacy rules) |
 | Audience measurement in the games (Google Analytics for Firebase) | Consent (Art. 6(1)(a) GDPR and ePrivacy rules) |
 | Crash reports in the games (Firebase Crashlytics) | Consent (Art. 6(1)(a) GDPR and ePrivacy rules) |
+| Weekly Challenge (leaderboard and rewards) and gift code redemption | Performance of a contract (Art. 6.1.b GDPR), at your request |
+| Purchase ledger (preventing reuse and handling refunds) and gift code redemption limits | Legitimate interest (Art. 6.1.f GDPR), preventing fraud and abuse |
 
 ## 6. Recipients and transfers
-The only recipients are the platform and advertising services used by the game concerned, currently **Google** services (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob and UMP), as well as AdMob's advertising partners (in Sentence: Unity Ads, Meta Audience Network and Liftoff Monetize) to the extent of your consent. Some data may be transferred outside the European Union (notably to the United States); Google safeguards these transfers with the European Commission's standard contractual clauses and the EU–US Data Privacy Framework. If a future game uses another provider, it will be listed on that game's page and in this policy. Purchase checks are handled by **Cloudflare, Inc.** (Cloudflare Workers), acting as the publisher's processor; Cloudflare safeguards transfers outside the European Union with the standard contractual clauses and the EU–US Data Privacy Framework.
+The only recipients are the platform and advertising services used by the game concerned, currently **Google** services (Google Ireland Limited / Google LLC: Play Games, Play Billing, AdMob and UMP), as well as AdMob's advertising partners (in Sentence: Unity Ads, Meta Audience Network and Liftoff Monetize) to the extent of your consent. Some data may be transferred outside the European Union (notably to the United States); Google safeguards these transfers with the European Commission's standard contractual clauses and the EU–US Data Privacy Framework. If a future game uses another provider, it will be listed on that game's page and in this policy. Purchase verification and the purchase ledger, as well as Sentence’s Weekly Challenge and gift codes, are operated by **Cloudflare, Inc.** (**Cloudflare Workers** and **Cloudflare D1** database hosted in the **eastern North America** region), acting as a processor for the publisher; Cloudflare safeguards transfers outside the European Union with Standard Contractual Clauses and the EU–US Data Privacy Framework.
 
 When audience measurement on this website has been accepted, **Google Ireland Limited / Google LLC** (Google Analytics 4) is also a recipient, under the conditions described in section 3.
 
@@ -113,7 +123,9 @@ When sending a game’s crash reports is allowed (section 4.7), **Google Ireland
 - Local save: until you uninstall the game or clear its data.
 - Copy in the cloud save (if you are signed in): until you delete it from your platform account (for Google: Google Play Games settings), under the platform’s rules.
 - Platform, billing and advertising data: according to the retention periods of the provider concerned.
-- Purchase confirmations sent to the verification service: not stored by the publisher (processed only for the time of the check).
+- Purchase ledger on Cloudflare D1 (hash of purchase token, product ID, state): **12 months** for consumables; **while the entitlement exists** for non-consumables.
+- Weekly Challenge data on Cloudflare D1 (nickname, score, days, undos, attempts, rewards): **12 months after the end of the week**.
+- Gift code redemptions on Cloudflare D1 (per device and Google account): **12 months after the code expires**.
 - Emails sent to the publisher: for as long as needed to handle your request, then 3 years at most.
 - Audience-measurement cookies (`_ga`, `_ga_*`): 13 months at most, and only if you have accepted.
 - Audience-measurement choice (browser local storage): 6 months.
@@ -121,12 +133,13 @@ When sending a game’s crash reports is allowed (section 4.7), **Google Ireland
 - Crash reports in the games (Firebase Crashlytics): on the device, until they are sent or deleted at the next launch; at Google, 90 days according to the Firebase documentation.
 
 ## 8. Your rights
-Under the GDPR and the French Data Protection Act, you have the right of access, rectification, erasure, restriction, objection and portability, the right to withdraw your consent at any time, and the right to give instructions on what happens to your data after your death. As the publisher holds no game data about you on any server, most of these rights are exercised directly:
+Under the GDPR and the French Data Protection Act, you have the right of access, rectification, erasure, restriction, objection and portability, the right to withdraw your consent at any time, and the right to set instructions on what happens to your data after your death. Most of these rights can be exercised directly, and you can ask the publisher to access or delete data stored on its Cloudflare D1 server:
 - by clearing the game's data or uninstalling it (local save);
 - from the game's ad settings (ads);
 - via your platform account, for example your Google account (game services, purchases, advertising ID);
 - through the “Cookie settings” link at the bottom of every page of the website (audience measurement).
 - from the game’s ad settings, where they are offered in your region (audience measurement and crash reports in the games);
+- by writing to [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com) to request access to or **deletion** of your data stored on Cloudflare D1 (Weekly Challenge, gift codes or purchase ledger), stating your **Weekly Challenge nickname** and/or your **Google Play Games player ID** (or the gift code used and approximate date) so we can locate your records.
 
 For any question, email the publisher at [contact@pixelandquillstudio.com](mailto:contact@pixelandquillstudio.com); a reply is given within one month. If you believe your rights are not respected, you may lodge a complaint with the **CNIL** (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, France — [www.cnil.fr](https://www.cnil.fr)) or with the data protection authority of your country.
 

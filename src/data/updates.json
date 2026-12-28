@@ -1,6 +1,161 @@
 {
   "releases": [
     {
+      "game": "sentence",
+      "version": "1.2.1",
+      "date": {
+        "fr": "24 décembre 2026",
+        "en": "December 24, 2026",
+        "de": "24. Dezember 2026",
+        "es": "24 de diciembre de 2026",
+        "it": "24 dicembre 2026",
+        "ja": "2026年12月24日",
+        "ko": "2026년 12월 24일",
+        "pl": "24 grudnia 2026",
+        "pt-BR": "24 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Codes cadeaux",
+        "en": "Gift codes",
+        "de": "Geschenkcodes",
+        "es": "Códigos de regalo",
+        "it": "Codici regalo",
+        "ja": "ギフトコード",
+        "ko": "기프트 코드",
+        "pl": "Kody prezentowe",
+        "pt-BR": "Códigos de presente"
+      },
+      "items": {
+        "fr": [
+          "Ajout des codes cadeaux validés par le serveur pour obtenir des jokers gratuits depuis le jeu.",
+          "Chaque code est limité à une utilisation par appareil et par compte Google Play Jeux."
+        ],
+        "en": [
+          "Added server-validated gift codes to claim free jokers in-game.",
+          "Each code is limited to one redemption per device and per Google Play Games account."
+        ],
+        "de": [
+          "Servergeprüfte Geschenkcodes hinzugefügt, mit denen sich im Spiel kostenlose Joker einlösen lassen.",
+          "Jeder Code kann nur einmal pro Gerät und pro Google-Play-Spiele-Konto eingelöst werden."
+        ],
+        "es": [
+          "Se han añadido códigos de regalo validados por el servidor para obtener comodines gratuitos en el juego.",
+          "Cada código está limitado a un uso por dispositivo y por cuenta de Google Play Juegos."
+        ],
+        "it": [
+          "Aggiunti i codici regalo convalidati dal server per ottenere jolly gratuiti nel gioco.",
+          "Ogni codice è limitato a un utilizzo per dispositivo e per account Google Play Giochi."
+        ],
+        "ja": [
+          "ゲーム内で無料ジョーカーを受け取れる、サーバー検証済みのギフトコード機能を追加しました。",
+          "各コードの利用は、1台の端末および1つの Google Play ゲームアカウントにつき1回までです。"
+        ],
+        "ko": [
+          "게임 내에서 무료 조커를 받을 수 있는 서버 검증 기프트 코드 기능을 추가했습니다.",
+          "각 코드는 기기당 1회, Google Play 게임 계정당 1회만 사용할 수 있습니다."
+        ],
+        "pl": [
+          "Dodano kody prezentowe weryfikowane po stronie serwera, pozwalające odebrać darmowe jokery w grze.",
+          "Każdy kod można wykorzystać raz na urządzenie i raz na konto Google Play Gry."
+        ],
+        "pt-BR": [
+          "Adicionados códigos de presente validados pelo servidor para resgatar curingas gratuitos no jogo.",
+          "Cada código é limitado a um uso por dispositivo e por conta do Google Play Jogos."
+        ]
+      }
+    },
+    {
+      "game": "sentence",
+      "version": "1.2.0",
+      "date": {
+        "fr": "24 décembre 2026",
+        "en": "December 24, 2026",
+        "de": "24. Dezember 2026",
+        "es": "24 de diciembre de 2026",
+        "it": "24 dicembre 2026",
+        "ja": "2026年12月24日",
+        "ko": "2026년 12월 24일",
+        "pl": "24 grudnia 2026",
+        "pt-BR": "24 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Démarrage plus rapide, tutoriel et cadeau quotidien",
+        "en": "Faster start, contextual tutorial and daily gift",
+        "de": "Schnellerer Einstieg, kontextbezogenes Tutorial und tägliches Geschenk",
+        "es": "Inicio más rápido, tutorial contextual y regalo diario",
+        "it": "Avvio più rapido, tutorial contestuale e regalo quotidiano",
+        "ja": "よりスムーズな開始、チュートリアル、デイリーギフト",
+        "ko": "더 빨라진 시작, 상황별 튜토리얼 및 일일 선물",
+        "pl": "Szybszy start, samouczek kontekstowy i codzienny prezent",
+        "pt-BR": "Início mais rápido, tutorial contextual e presente diário"
+      },
+      "items": {
+        "fr": [
+          "Parcours d’accueil raccourci au premier lancement : choix rapide de la tranche d’âge, acceptation directe des conditions et création du personnage avec nom facultatif.",
+          "Tutoriel contextuel en 4 conseils pendant les premiers tours (glisser les cartes, surveiller les 4 jauges, tenir jusqu’à la fin de la peine et utiliser un joker).",
+          "Cadeau quotidien : récupère des jokers chaque jour selon ta série, synchronisé sur l’heure du serveur.",
+          "Seconde chance offerte lors de la première défaite : un joker gratuit est proposé pour annuler le dernier choix et poursuivre la partie.",
+          "Nouvelle icône de l’application et ajustements d’interface, dont le détail des remises de peine sur l’écran de fin."
+        ],
+        "en": [
+          "Streamlined first-launch onboarding: quick age-range selection, one-tap terms acceptance and character setup with an optional name.",
+          "Contextual 4-tip tutorial during your first turns (swiping cards, watching the 4 gauges, surviving until the end of your sentence and using a joker).",
+          "Daily gift: claim jokers each day based on your streak, synced with server time.",
+          "Free second chance on your first defeat: a free joker is offered to undo the fatal choice and keep playing.",
+          "New app icon and interface improvements, including sentence-remission details on the end screen."
+        ],
+        "de": [
+          "Verkürzter Einstieg beim ersten Start: schnelle Wahl der Altersgruppe, direkte Zustimmung zu den Bedingungen und Charaktererstellung mit optionalem Namen.",
+          "Kontextbezogenes Tutorial mit 4 Tipps in den ersten Zügen (Karten wischen, die 4 Balken im Blick behalten, bis zum Ende der Haftzeit durchhalten und einen Joker nutzen).",
+          "Tägliches Geschenk: Hol dir jeden Tag Joker entsprechend deiner Serie, synchronisiert mit der Serverzeit.",
+          "Kostenlose zweite Chance bei der allerersten Niederlage: Ein Gratis-Joker erlaubt es, die letzte Entscheidung rückgängig zu machen und weiterzuspielen.",
+          "Neues App-Symbol und Verbesserungen der Benutzeroberfläche, darunter Details zur Strafverkürzung auf dem Endbildschirm."
+        ],
+        "es": [
+          "Inicio simplificado en el primer lanzamiento: selección rápida de franja de edad, aceptación directa de las condiciones y creación de personaje con nombre opcional.",
+          "Tutorial contextual en 4 consejos durante los primeros turnos (deslizar cartas, vigilar los 4 indicadores, aguantar hasta el final de la condena y usar un comodín).",
+          "Regalo diario: recoge comodines cada día según tu racha, sincronizado con la hora del servidor.",
+          "Segunda oportunidad gratuita en la primera derrota: se ofrece un comodín gratis para deshacer la última decisión y seguir jugando.",
+          "Nuevo icono de la aplicación y mejoras de interfaz, incluido el detalle de las reducciones de condena en la pantalla final."
+        ],
+        "it": [
+          "Avvio semplificato al primo accesso: scelta rapida della fascia d’età, accettazione diretta delle condizioni e creazione del personaggio con nome facoltativo.",
+          "Tutorial contestuale in 4 consigli durante i primi turni (scorrere le carte, tenere d’occhio i 4 indicatori, resistere fino a fine pena e usare un jolly).",
+          "Regalo quotidiano: riscatta jolly ogni giorno in base alla tua serie, sincronizzato sull’ora del server.",
+          "Seconda occasione gratuita alla prima sconfitta: viene offerto un jolly gratis per annullare l’ultima scelta e continuare la partita.",
+          "Nuova icona dell’app e miglioramenti all’interfaccia, tra cui il dettaglio degli sconti di pena nella schermata finale."
+        ],
+        "ja": [
+          "初回起動時の導入を短縮：年齢層の素早い選択、ワンタップでの規約同意、名前入力が任意のキャラクター作成に対応しました。",
+          "最初の数ターンで4つのヒントを表示するチュートリアルを追加（カードのスワイプ、4つのゲージ管理、刑期満了までの生存、ジョーカーの使い方）。",
+          "デイリーギフトを追加：サーバー時刻に同期し、連続ログインに応じて毎日ジョーカーを受け取れます。",
+          "初回敗北時のセカンドチャンス：最初のゲームオーバー時に無料ジョーカーで直前の選択を取り消し、プレイを続けられます。",
+          "新しいアプリアイコンとUIの改善（終了画面での減刑内訳の表示など）。"
+        ],
+        "ko": [
+          "첫 실행 온보딩을 간소화했습니다. 연령대 빠른 선택, 원탭 약관 동의, 이름 입력이 선택 사항인 캐릭터 설정이 가능합니다.",
+          "초반 턴에 4가지 팁을 안내하는 상황별 튜토리얼을 추가했습니다(카드 스와이프, 4개 게이지 관리, 형기 종료까지 버티기, 조커 사용).",
+          "일일 선물을 추가했습니다. 서버 시간에 맞춰 연속 출석에 따라 매일 조커를 받을 수 있습니다.",
+          "첫 패배 시 무료 세컨드 찬스를 제공합니다. 무료 조커로 직전 선택을 되돌리고 게임을 이어갈 수 있습니다.",
+          "새 앱 아이콘을 적용하고 종료 화면의 감형 내역 표시 등 인터페이스를 개선했습니다."
+        ],
+        "pl": [
+          "Uproszczone uruchomienie za pierwszym razem: szybki wybór przedziału wiekowego, akceptacja warunków jednym stuknięciem i tworzenie postaci z opcjonalnym imieniem.",
+          "Samouczek kontekstowy z 4 wskazówkami w pierwszych turach (przesuwanie kart, pilnowanie 4 wskaźników, przetrwanie do końca wyroku i użycie jokera).",
+          "Codzienny prezent: odbieraj jokery każdego dnia zgodnie z serią, zsynchronizowany z czasem serwera.",
+          "Darmowa druga szansa przy pierwszej porażce: gra oferuje bezpłatnego jokera, by cofnąć ostatnią decyzję i grać dalej.",
+          "Nowa ikona aplikacji oraz poprawki interfejsu, w tym szczegóły skrócenia wyroku na ekranie końcowym."
+        ],
+        "pt-BR": [
+          "Início simplificado na primeira abertura: seleção rápida da faixa etária, aceitação direta dos termos e criação de personagem com nome opcional.",
+          "Tutorial contextual em 4 dicas durante os primeiros turnos (deslizar cartas, acompanhar os 4 indicadores, resistir até o fim da pena e usar um curinga).",
+          "Presente diário: resgate curingas todos os dias conforme sua sequência, sincronizado com o horário do servidor.",
+          "Segunda chance gratuita na primeira derrota: um curinga grátis é oferecido para desfazer a última escolha e continuar a partida.",
+          "Novo ícone do aplicativo e melhorias na interface, incluindo o detalhamento das remissões de pena na tela final."
+        ]
+      }
+    },
+    {
       "game": "one-last-heist",
       "id": "one-last-heist-preregistration",
       "date": {
