@@ -3,10 +3,27 @@ import { t } from "../lib/i18n";
 import { shot } from "../lib/games";
 
 const { g, lang, heading = true } = Astro.props;
+const media = (src: string) => shot(src, lang) + (g.trailer.version ? "?v=" + g.trailer.version : "");
+const responsive = Boolean(g.trailer.src16 && g.trailer.poster16);
 ---
-<section id="trailer" class="trailer">
+<section id="trailer" class:list={["trailer", { "trailer-responsive": responsive }]}>
   {heading && <h2>{t(lang, "trailer_title")}</h2>}
-  <video controls playsinline preload="none" poster={shot(g.trailer.poster, lang)} width="360" height="640" aria-label={t(lang, "trailer_title")}>
-    <source src={shot(g.trailer.src, lang)} type="video/mp4">
+  {responsive && (
+    <video class="trailer-desktop" controls playsinline preload="none" poster={media(g.trailer.poster16)} width="1920" height="1080" aria-label={t(lang, "trailer_title")}>
+      <source src={media(g.trailer.src16)} type="video/mp4">
+    </video>
+  )}
+  <video class="trailer-mobile" controls playsinline preload="none" poster={media(g.trailer.poster)} width="360" height="640" aria-label={t(lang, "trailer_title")}>
+    <source src={media(g.trailer.src)} type="video/mp4">
   </video>
 </section>
+
+<script>
+  // Pause a trailer when resizing or rotating switches to the other format.
+  const mobile = window.matchMedia("(max-width: 1024px), (pointer: coarse)");
+  mobile.addEventListener("change", () => {
+    document.querySelectorAll<HTMLVideoElement>(".trailer-responsive video").forEach((video) => {
+      if (getComputedStyle(video).display === "none") video.pause();
+    });
+  });
+</script>
