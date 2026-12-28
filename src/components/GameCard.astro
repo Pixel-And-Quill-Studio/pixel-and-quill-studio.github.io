@@ -10,7 +10,7 @@ const gp = url(`game:${g.slug}`, lang);
 const store = playStoreUrl(g, lang);
 ---
 <article class="card game">
-  <img src={`/${g.icon}`} alt={loc(g.name, lang)} width="84" height="84">
+  <img src={`/${g.icon}${g.slug === 'sentence' ? '?v=50821198fa' : ''}`} alt={loc(g.name, lang)} width="84" height="84">
   <div class="game-card-body">
     <h3><a class="plain" href={gp}>{loc(g.name, lang)}</a></h3>
     <p class="sub">{loc(g.subtitle, lang)}</p>
