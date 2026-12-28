@@ -815,7 +815,10 @@
       ],
       "trailer": {
         "src": "assets/games/sentence/trailer-{tlang}.mp4",
-        "poster": "assets/games/sentence/trailer-poster-{tlang}.jpg"
+        "poster": "assets/games/sentence/trailer-poster-{tlang}.jpg",
+        "src16": "press/sentence-trailer-{tlang}-16x9.mp4",
+        "poster16": "assets/games/sentence/trailer-poster-{tlang}-16x9.jpg",
+        "version": "2"
       }
     },
     {

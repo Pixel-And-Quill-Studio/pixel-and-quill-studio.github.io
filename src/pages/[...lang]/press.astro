@@ -33,7 +33,7 @@ const shotsList = sg.carousel.map((c: any) => {
   <h1>{t(lang, "press_title")} — {loc(sg.name, lang)}</h1>
   <p class="lead">{t(lang, "press_intro")}</p>
   <p class="ctas">
-    <a class="btn gold" href={`/press/sentence-press-kit-${kitLang}.zip?v=50821198fa`} download>{t(lang, "dl_kit")}</a>
+    <a class="btn gold" href={`/press/sentence-press-kit-${kitLang}.zip?v=da5c3b2027`} download>{t(lang, "dl_kit")}</a>
     <PlayBadge g={sg} lang={lang} />
   </p>
 
@@ -62,8 +62,8 @@ const shotsList = sg.carousel.map((c: any) => {
   <h2>{t(lang, "dl_trailer")}</h2>
   <Trailer g={sg} lang={lang} heading={false} />
   <p class="links">
-    <a href={pressTrailer16(lang)} download>16:9 (1920×1080)</a>
-    <a href={shot(sg.trailer.src, lang)} download>9:16 (720×1280)</a>
+    <a href={pressTrailer16(lang) + "?v=2"} download>16:9 (1920×1080)</a>
+    <a href={shot(sg.trailer.src, lang) + "?v=2"} download>9:16 (1080×1920)</a>
   </p>
   <div class="ctas"><PlayBadge g={sg} lang={lang} /></div>
 

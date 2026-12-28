@@ -254,6 +254,27 @@ ul.feat {
     margin: 10px auto;
   }
 
+  &.trailer-responsive {
+    .trailer-desktop {
+      width: min(960px, 100%);
+      aspect-ratio: 16 / 9;
+    }
+
+    .trailer-mobile {
+      display: none;
+    }
+
+    @media (max-width: $bp-tablet), (pointer: coarse) {
+      .trailer-desktop {
+        display: none;
+      }
+
+      .trailer-mobile {
+        display: block;
+      }
+    }
+  }
+
   .muted {
     text-align: center;
   }

@@ -28,6 +28,7 @@ $bp-sm: 480px;      // Small phones (wordmark, long word / URL wrapping)
 $bp-md: 640px;      // Mobile layout threshold
 $bp-md-up: 641px;   // Desktop layout threshold
 $bp-hero: 700px;    // Hero & prisons collapse
+$bp-tablet: 1024px; // Vertical trailer on phones and tablets
 $bp-nav: 799px;     // Mobile/tablet hamburger menu threshold
 
 @mixin below($width) {
