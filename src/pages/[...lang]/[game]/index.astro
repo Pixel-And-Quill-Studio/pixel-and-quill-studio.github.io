@@ -45,7 +45,7 @@ const desc = loc(g.pitch, lang);
   <p class="crumb"><a href={url("games", lang)}>{t(lang, "back_games")}</a></p>
 
   <div class="game-head">
-    <img src={`/${g.icon}`} alt={loc(g.name, lang)} width="120" height="120">
+    <img src={`/${g.icon}${g.slug === 'sentence' ? '?v=50821198fa' : ''}`} alt={loc(g.name, lang)} width="120" height="120">
     <div>
       <h1 style="margin:0">{loc(g.name, lang)}</h1>
       <p class="sub">{loc(g.subtitle, lang)}</p>

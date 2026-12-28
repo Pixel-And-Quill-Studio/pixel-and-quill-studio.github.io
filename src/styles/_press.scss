@@ -29,4 +29,8 @@ h2.inline {
     width: auto;
     max-width: 160px;
   }
+
+  img[src^="/press/sentence-icon-512.png"] {
+    border-radius: 20px;
+  }
 }
