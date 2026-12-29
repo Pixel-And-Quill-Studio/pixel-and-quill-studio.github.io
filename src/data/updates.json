@@ -2,6 +2,124 @@
   "releases": [
     {
       "game": "sentence",
+      "version": "1.2.2",
+      "date": {
+        "fr": "29 décembre 2026",
+        "en": "December 29, 2026",
+        "de": "29. Dezember 2026",
+        "es": "29 de diciembre de 2026",
+        "it": "29 dicembre 2026",
+        "ja": "2026年12月29日",
+        "ko": "2026년 12월 29일",
+        "pl": "29 grudnia 2026",
+        "pt-BR": "29 de dezembro de 2026"
+      },
+      "title": {
+        "fr": "Défi de la semaine aux points, couronnes et badge de victoire",
+        "en": "Points-based Weekly Challenge, crowns and victory badge",
+        "de": "Wochen-Challenge nach Punkten, Kronen und Siegesabzeichen",
+        "es": "Desafío semanal por puntos, coronas e insignia de victoria",
+        "it": "Sfida della settimana a punti, corone e badge di vittoria",
+        "ja": "ポイント制のウィークリーチャレンジ、王冠、勝利バッジ",
+        "ko": "포인트제 주간 챌린지, 왕관 및 승리 배지",
+        "pl": "Punktowe Wyzwanie tygodnia, korony i odznaka zwycięstwa",
+        "pt-BR": "Desafio da Semana por pontos, coroas e emblema de vitória"
+      },
+      "items": {
+        "fr": [
+          "Défi de la semaine : le classement se fait désormais aux points, et les joueurs à égalité partagent le même rang.",
+          "Nouveaux paliers de récompense : 1 joker à 25 jours, 2 jokers à 50 jours et 4 jokers à 100 jours.",
+          "Le podium de la semaine précédente offre 10, 6 et 4 jokers, à condition d’avoir atteint au moins 25 jours, et s’affiche avec des couronnes or, argent et bronze.",
+          "Les trois premiers de chaque classement de prison portent aussi une couronne.",
+          "Remporter la victoire à Val-Givre au jour 200 débloque l’Étoile de givre de Val-Givre, un badge permanent affiché à côté de ton pseudo dans les classements.",
+          "Dans les prisons, les remises de peine rapportent plus de points, tandis que chaque jour de peine ajouté en retire.",
+          "Cadeaux quotidiens sur une série de 7 jours, avec un bonus le 7e jour, une publicité facultative pour obtenir un joker supplémentaire et une fenêtre des cadeaux agrandie.",
+          "Boutique plus claire, avec une offre de passage à Premium pour les joueurs qui ont déjà supprimé les publicités, avis de mise à jour dans le jeu, corrections de bugs et améliorations de sécurité."
+        ],
+        "en": [
+          "Weekly Challenge: the leaderboard is now ranked by points, and tied players share the same rank.",
+          "New reward milestones: 1 joker at 25 days, 2 jokers at 50 days and 4 jokers at 100 days.",
+          "Last week’s podium awards 10, 6 and 4 jokers, provided you reached at least 25 days, and is shown with gold, silver and bronze crowns.",
+          "The top three of each prison leaderboard also wear a crown.",
+          "Winning at Val-Givre on day 200 unlocks the Frost Star of Val-Givre, a permanent badge displayed next to your name in the leaderboards.",
+          "In the prisons, sentence remissions now earn more points, while each added sentence day takes some away.",
+          "Daily gifts now follow a 7-day streak, with a bonus on day 7, an optional ad for an extra joker and a larger Gifts window.",
+          "Clearer shop, with an upgrade to Premium for players who already removed ads, an in-game update notice, bug fixes and security improvements."
+        ],
+        "es": [
+          "Desafío semanal: la clasificación ahora se hace por puntos, y los jugadores empatados comparten el mismo puesto.",
+          "Nuevas metas de recompensa: 1 comodín a los 25 días, 2 comodines a los 50 días y 4 comodines a los 100 días.",
+          "El podio de la semana anterior otorga 10, 6 y 4 comodines, siempre que hayas alcanzado al menos 25 días, y se muestra con coronas de oro, plata y bronce.",
+          "Los tres primeros de cada clasificación de prisión también lucen una corona.",
+          "Conseguir la victoria en Val-Givre el día 200 desbloquea la Estrella de escarcha de Val-Givre, una insignia permanente que aparece junto a tu nombre en las clasificaciones.",
+          "En las prisiones, las reducciones de condena ahora dan más puntos, mientras que cada día de condena añadido resta puntos.",
+          "Regalos diarios en una racha de 7 días, con un extra el 7.º día, un anuncio opcional para obtener un comodín adicional y una ventana de regalos más grande.",
+          "Tienda más clara, con una mejora a Premium para quienes ya quitaron los anuncios, aviso de actualización en el juego, corrección de errores y mejoras de seguridad."
+        ],
+        "pt-BR": [
+          "Desafio da Semana: o ranking agora é feito por pontos, e jogadores empatados compartilham a mesma posição.",
+          "Novas metas de recompensa: 1 curinga aos 25 dias, 2 curingas aos 50 dias e 4 curingas aos 100 dias.",
+          "O pódio da semana anterior dá 10, 6 e 4 curingas, desde que você tenha alcançado pelo menos 25 dias, e aparece com coroas de ouro, prata e bronze.",
+          "Os três primeiros de cada ranking de prisão também usam uma coroa.",
+          "Vencer em Val-Givre no dia 200 desbloqueia a Estrela de geada de Val-Givre, um emblema permanente exibido ao lado do seu nome nos rankings.",
+          "Nas prisões, as remissões de pena agora dão mais pontos, enquanto cada dia de pena adicionado tira pontos.",
+          "Presentes diários em uma sequência de 7 dias, com bônus no 7º dia, um anúncio opcional para ganhar um curinga extra e uma janela de presentes ampliada.",
+          "Loja mais clara, com upgrade para Premium para quem já removeu os anúncios, aviso de atualização no jogo, correções de bugs e melhorias de segurança."
+        ],
+        "de": [
+          "Wochen-Challenge: Die Rangliste richtet sich jetzt nach Punkten, und Spieler mit gleichem Punktestand teilen sich denselben Platz.",
+          "Neue Belohnungsstufen: 1 Joker bei 25 Tagen, 2 Joker bei 50 Tagen und 4 Joker bei 100 Tagen.",
+          "Das Podium der Vorwoche bringt 10, 6 und 4 Joker, sofern du mindestens 25 Tage erreicht hast, und wird mit Gold-, Silber- und Bronzekronen angezeigt.",
+          "Auch die besten drei jeder Gefängnis-Rangliste tragen eine Krone.",
+          "Ein Sieg in Val-Givre an Tag 200 schaltet den Froststern von Val-Givre frei, ein dauerhaftes Abzeichen, das neben deinem Namen in den Ranglisten erscheint.",
+          "In den Gefängnissen bringen Straferlasse jetzt mehr Punkte, während jeder zusätzliche Hafttag Punkte abzieht.",
+          "Tägliche Geschenke in einer 7-Tage-Serie, mit Bonus an Tag 7, optionaler Werbung für einen zusätzlichen Joker und einem größeren Geschenkfenster.",
+          "Übersichtlicherer Shop mit einem Premium-Upgrade für Spieler, die Werbung bereits entfernt haben, Update-Hinweis im Spiel, Fehlerbehebungen und Sicherheitsverbesserungen."
+        ],
+        "it": [
+          "Sfida della settimana: la classifica ora si basa sui punti e i giocatori a pari punti condividono la stessa posizione.",
+          "Nuovi traguardi di ricompensa: 1 jolly a 25 giorni, 2 jolly a 50 giorni e 4 jolly a 100 giorni.",
+          "Il podio della settimana precedente assegna 10, 6 e 4 jolly, a condizione di aver raggiunto almeno 25 giorni, ed è mostrato con corone d’oro, d’argento e di bronzo.",
+          "Anche i primi tre di ogni classifica di prigione sfoggiano una corona.",
+          "Vincere a Val-Givre al giorno 200 sblocca la Stella di brina di Val-Givre, un badge permanente mostrato accanto al tuo nome nelle classifiche.",
+          "Nelle prigioni, gli sconti di pena ora danno più punti, mentre ogni giorno di pena aggiunto ne toglie.",
+          "Regali quotidiani su una serie di 7 giorni, con un bonus il 7° giorno, una pubblicità facoltativa per ottenere un jolly extra e una finestra dei regali più grande.",
+          "Negozio più chiaro, con un upgrade a Premium per chi ha già rimosso le pubblicità, avviso di aggiornamento nel gioco, correzioni di bug e miglioramenti della sicurezza."
+        ],
+        "ja": [
+          "ウィークリーチャレンジ：ランキングは獲得ポイントで決まり、同点のプレイヤーは同じ順位になります。",
+          "新しい報酬の到達目標：25日でジョーカー1個、50日で2個、100日で4個を獲得できます。",
+          "前週の上位3名には、25日以上に到達していることを条件に、それぞれ10個、6個、4個のジョーカーが贈られ、金・銀・銅の王冠が表示されます。",
+          "各刑務所のランキングでも、上位3名に王冠が表示されます。",
+          "ヴァル＝ジーヴルで200日目に勝利すると、「ヴァル＝ジーヴルの霜の星」を獲得できます。これはランキングであなたの名前の横にずっと表示される永久バッジです。",
+          "刑務所では、減刑で獲得できるスコアが増え、刑期が追加されるとスコアが減るようになりました。",
+          "デイリーギフトは7日周期になり、7日目にはボーナスがあります。任意の広告を見ると追加のジョーカーを獲得でき、ギフト画面も大きくなりました。",
+          "ショップを見やすく改善し、すでに広告を削除した方向けのプレミアムへのアップグレードを追加しました。ゲーム内でのアップデートのお知らせ、不具合の修正、セキュリティの改善も行いました。"
+        ],
+        "ko": [
+          "주간 챌린지: 이제 순위가 획득 포인트로 결정되며, 동점인 플레이어는 같은 순위를 공유합니다.",
+          "새로운 보상 단계: 25일에 조커 1개, 50일에 조커 2개, 100일에 조커 4개를 받습니다.",
+          "지난주 상위 3위에게는 최소 25일에 도달한 경우 각각 조커 10개, 6개, 4개가 주어지며, 금·은·동 왕관이 표시됩니다.",
+          "각 교도소 순위의 상위 3위에게도 왕관이 표시됩니다.",
+          "발지브르에서 200일 차에 승리하면 '발지브르의 서리별'을 획득합니다. 순위에서 이름 옆에 계속 표시되는 영구 배지입니다.",
+          "교도소에서는 이제 감형으로 더 많은 점수를 얻고, 형량이 추가될 때마다 점수가 줄어듭니다.",
+          "일일 선물은 7일 주기로 진행되며, 7일 차 보너스와 추가 조커를 받을 수 있는 선택형 광고가 있고, 선물 창이 더 커졌습니다.",
+          "상점을 더 보기 쉽게 개선하고, 이미 광고를 제거한 플레이어를 위한 프리미엄 업그레이드를 추가했습니다. 게임 내 업데이트 알림, 버그 수정 및 보안 개선도 포함됩니다."
+        ],
+        "pl": [
+          "Wyzwanie tygodnia: ranking jest teraz ustalany według punktów, a gracze z takim samym wynikiem zajmują to samo miejsce.",
+          "Nowe progi nagród: 1 joker za 25 dni, 2 jokery za 50 dni i 4 jokery za 100 dni.",
+          "Podium poprzedniego tygodnia daje 10, 6 i 4 jokery, pod warunkiem osiągnięcia co najmniej 25 dni, i jest oznaczone złotą, srebrną i brązową koroną.",
+          "Trzej najlepsi w rankingu każdego więzienia również noszą koronę.",
+          "Zwycięstwo w Val-Givre w 200. dniu odblokowuje Gwiazdę szronu Val-Givre, stałą odznakę wyświetlaną obok twojej nazwy w rankingach.",
+          "W więzieniach skrócenie kary daje teraz więcej punktów, a każdy dodany dzień kary je odbiera.",
+          "Codzienne prezenty w cyklu 7 dni, z bonusem 7. dnia, opcjonalną reklamą za dodatkowego jokera i większym oknem prezentów.",
+          "Czytelniejszy sklep z możliwością przejścia na Premium dla graczy, którzy już usunęli reklamy, alert o aktualizacji w grze, poprawki błędów i ulepszenia zabezpieczeń."
+        ]
+      }
+    },
+    {
+      "game": "sentence",
       "version": "1.2.1",
       "date": {
         "fr": "24 décembre 2026",
